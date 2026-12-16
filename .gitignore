@@ -6,4 +6,31 @@ node_modules/
 !.env.example
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+*.log
+.npm/
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
 autopilot-work/
+/tmp/
+/output/
+/renders/
+
+# README showcase demos (outside skill design references)
+assets/readme/*.mp4
+
+# Historical / regression / counterexample MP4s (non-primary design references)
+skills/directing-stickman-videos/styles/b5-avatar-explainer/assets/b5/local-baselines/jensen-v13/approved-sample.mp4
+skills/directing-stickman-videos/styles/b10-slice-of-life/assets/b10/dark-v18/reference.mp4
+skills/directing-stickman-videos/styles/b10-slice-of-life/assets/b10/dark-v19/reference.mp4
+skills/directing-stickman-videos/styles/b10-slice-of-life/assets/b10/landscape-dark-v1/reference.mp4
+skills/directing-stickman-videos/styles/b10-slice-of-life/assets/b10/landscape-dark-v2/reference.mp4
+skills/directing-stickman-videos/styles/b10-slice-of-life/assets/b10/landscape-dark-v3/reference.mp4
+skills/directing-stickman-videos/styles/b10-slice-of-life/assets/b10/landscape-dark-v4/reference.mp4
