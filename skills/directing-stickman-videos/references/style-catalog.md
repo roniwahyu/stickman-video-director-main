@@ -12,11 +12,11 @@ Scope: the matrix and formulas below describe **A1–A5 only**. A6 uses [Amber N
 | Style Key | Style Name | Visual Theme | Best For | Character Design |
 |---|---|---|---|---|
 | **Style 1** | Classic Minimalist (Light / Dark) | Pure white or black canvas, monochrome lines, up to 3 saturated accent colors | High-density explainers, pure logic, mental models, fast-paced cognitive concepts | Hollow circle head, single-line body, no clothing, occasional simple line expressions |
-| **Style 2A** | Modern Beanie - Studio Tech (极简科技风) | Pure white high-key studio, subtle light-gray perspective grid, glowing cyan/blue glass UI | Tech tutorials, AI tool breakdowns, career insights, methodology breakthroughs | Red beanie (no pom-pom), yellow t-shirt, black stick limbs, smooth 2D animation |
-| **Style 2B** | Modern Beanie - Cinematic Story (彩色故事风) | Full-color narrative environments, cinematic lighting & depth (warm room, dusk, desert, summit) | Emotional storytelling, personal growth, motivational journeys, narrative hooks | Same red beanie & yellow t-shirt figure staged inside rich environmental lighting |
-| **Style 3** | Prehistoric Hand-Drawn / Dark Comedy (史前手绘 / 黑色幽默) | Earthy prehistoric environments, warm fire accents, subtle paper texture | Satirical stories, visual analogies, ironic callbacks | White filled heads, expressive cartoon faces, black stick limbs, variable story-specific cast |
-| **Style 4** | Cozy Storytelling (治愈故事风) | Full-color 2D cartoon locations, gentle atmospheric light, varied cinematic shots | Relatable life stories, emotional growth, educational storytelling | White filled round head and slim torso, dark stick limbs, simple expressive face |
-| **Style 5** | Historical Cartoon (历史卡通风) | Full-color painterly historical settings, clean cel shading, era-specific wardrobe and props | History explainers, historical daily life, civilization stories and historical comedy | White filled round heads with connected short white necks, expressive individual faces, solid black oval eyes, thin black exposed limbs and small solid black mitten-shaped palms continuous with the wrists, one subtle integrated thumb lobe, no individual fingers, finger separations, white fills or gloves |
+| **Style 2A** | Modern Beanie - Studio Tech (Minimalist Tech) | Pure white high-key studio, subtle light-gray perspective grid, glowing cyan/blue glass UI | Tech tutorials, AI tool breakdowns, career insights, methodology breakthroughs | Red beanie (no pom-pom), yellow t-shirt, black stick limbs, smooth 2D animation |
+| **Style 2B** | Modern Beanie - Cinematic Story | Full-color narrative environments, cinematic lighting & depth (warm room, dusk, desert, summit) | Emotional storytelling, personal growth, motivational journeys, narrative hooks | Same red beanie & yellow t-shirt figure staged inside rich environmental lighting |
+| **Style 3** | Prehistoric Hand-Drawn / Dark Comedy | Earthy prehistoric environments, warm fire accents, subtle paper texture | Satirical stories, visual analogies, ironic callbacks | White filled heads, expressive cartoon faces, black stick limbs, variable story-specific cast |
+| **Style 4** | Cozy Storytelling | Full-color 2D cartoon locations, gentle atmospheric light, varied cinematic shots | Relatable life stories, emotional growth, educational storytelling | White filled round head and slim torso, dark stick limbs, simple expressive face |
+| **Style 5** | Historical Cartoon | Full-color painterly historical settings, clean cel shading, era-specific wardrobe and props | History explainers, historical daily life, civilization stories and historical comedy | White filled round heads with connected short white necks, expressive individual faces, solid black oval eyes, thin black exposed limbs and small solid black mitten-shaped palms continuous with the wrists, one subtle integrated thumb lobe, no individual fingers, finger separations, white fills or gloves |
 
 For Style 3 read `prehistoric-dark-comedy.md`. It overrides this catalog's generic motion and piano rules. Fix the drawing grammar across stories, not one universal face; fix each approved character within a story.
 
@@ -76,9 +76,9 @@ Never shorten it to "the same character", an ellipsis or a previous-clip referen
 
 ---
 
-### Sub-Style 2A: Modern Studio Tech (极简科技风)
+### Sub-Style 2A: Modern Studio Tech (Minimalist Tech)
 
-**In Plain Language**: Apple 发布会式极简科技风。纯白亮面高光空间 + 极淡浅灰透视地砖网格 + 悬浮青蓝半透明玻璃 UI/微光质感。
+**In Plain Language**: Apple-keynote-style Minimalist Tech. A pure white high-gloss highlight space + a very faint light-gray perspective floor-tile grid + floating cyan-blue translucent glass UI with a subtle glow.
 
 #### Environment Specification
 ```text
@@ -103,9 +103,9 @@ Negative constraints: strictly minimalist studio aesthetic, no circuit board tex
 
 ---
 
-### Sub-Style 2B: Cinematic Story (彩色故事风)
+### Sub-Style 2B: Cinematic Story
 
-**In Plain Language**: Pixar 故事短片风。全彩沉浸式场景（暖光台灯卧室、黄昏窗前、荒野公路、云端山顶）+ 电影叙事光影。
+**In Plain Language**: Pixar short-film style. Full-color immersive scenes (a bedroom with a warm desk lamp, a window at dusk, a desert highway, a mountain summit above the clouds) + cinematic narrative lighting.
 
 #### Environment Specification
 ```text
@@ -125,14 +125,14 @@ Negative constraints: no photorealistic human skin or faces, no 3D humanoid CGI 
 
 ### Bundled Reference Images & 15s Flow Stability (2026-12-11 Verified)
 
-- **Default Flow workflow with bundled Zeke references (`2A` & `2B`)**: Attach [zeke-2a-style.jpg](../assets/a2/zeke-2a-style.jpg) (for Sub-Style 2A) or [zeke-2b-style.jpg](../assets/a2/zeke-2b-style.jpg) (for Sub-Style 2B) in Flow **Ingredients (`素材`)** rather than as a start frame. Open the prompt with an explicit scene-isolation line stating that the attached image locks only Zeke's exact tall slim 2D stick-figure proportions, bright red ribbed beanie, round white face, yellow t-shirt, slender black stick limbs, and clean 2D drawing style—starting directly in the new scene below (explicitly excluding the reference glass bridge, dark cave, or backpack). Text-only generation remains available by repeating the verbatim Character DNA Anchor above.
+- **Default Flow workflow with bundled Zeke references (`2A` & `2B`)**: Attach [zeke-2a-style.jpg](../assets/a2/zeke-2a-style.jpg) (for Sub-Style 2A) or [zeke-2b-style.jpg](../assets/a2/zeke-2b-style.jpg) (for Sub-Style 2B) in Flow **Ingredients** rather than as a start frame. Open the prompt with an explicit scene-isolation line stating that the attached image locks only Zeke's exact tall slim 2D stick-figure proportions, bright red ribbed beanie, round white face, yellow t-shirt, slender black stick limbs, and clean 2D drawing style—starting directly in the new scene below (explicitly excluding the reference glass bridge, dark cave, or backpack). Text-only generation remains available by repeating the verbatim Character DNA Anchor above.
 - **Explicit 2D video opener & flat 2B scenery lock**: Always open prompts with `2D stickman vector-animated video` (never bare `video`). For Sub-Style 2B, specify `flat 2D cel-shaded vector scenery with clean black ink outlines and solid flat color blocks` rather than photorealistic or volumetric depth-of-field phrasing that can pull live-action environments.
 - **Closing beat framing (`11.5–15s`)**: Keep the final beats in stable `medium-wide` framing so Zeke's tall slim proportions hold cleanly without leg stretching or face loss.
 - **Policy-safe staging**: Avoid combining despair or failure narration with high rooftops, ledges, cliffs, or railings (which can trigger Flow content-policy false positives); use grounded everyday locations such as desks, studios, or trails.
 
 ---
 
-## 4. Style 4: Cozy Storytelling (治愈故事风)
+## 4. Style 4: Cozy Storytelling
 
 Minimalist expressive characters inside colorful cartoon worlds: an office, a metro platform, a street-side cafe, a park or another story-appropriate setting. Use close action inserts, wide establishing views, lateral tracking and motivated location cuts. Warmth belongs to the visual treatment; preserve the source's conflict and meaning rather than making every topic cheerful.
 
@@ -142,7 +142,7 @@ Use the full character anchor, prop-state rules and acceptance checklist in `coz
 
 ---
 
-## 5. Style 5: Historical Cartoon (历史卡通风)
+## 5. Style 5: Historical Cartoon
 
 Expressive stick-figure characters in historical costume, staged in colorful painted landscapes and architecture. Use wide establishing views, readable character actions, reaction close-ups and motivated cuts. Design the cast for the story: a Roman soldier, an Edo-period student or an Egyptian temple attendant need different wardrobe and props, not different drawing grammar.
 

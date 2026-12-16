@@ -6,51 +6,51 @@ All examples follow the shared `voice-continuity.md` contract. Freeze one comple
 
 ## User source
 
-“你是不是也经常这样？明明什么都还没做，但感觉自己已经累坏了。还没迈出第一步，你的脑子里就已经提前演练了一百种失败的结局。别让想太多毁掉你的生活。”
+“Do you ever feel this way? You have not done anything yet, but you already feel completely exhausted. Before you have even taken the first step, your mind has already rehearsed a hundred different ways to fail. Stop letting overthinking ruin your life.”
 
 ## Required setup
 
-Assistant: “请选择视频尺寸（16:9 或 9:16）、目标时长（如 30s、60s，默认 60s），以及画风/主题（白底黑火柴人或黑底白火柴人）。”
+Assistant: “Please choose the video size (16:9 or 9:16), the target duration (such as 30s or 60s, default 60s), and the style/theme (black stickman on white background or white stickman on black background).”
 
-User: “16:9，60秒，黑底白火柴人。”
+User: “16:9, 60 seconds, white stickman on black background.”
 
-## Phase A — 导演预案
+## Phase A — Director's Proposal
 
 **English title:** *Stop Letting Overthinking Ruin Your Life*
-**中文标题：**《别让“想太多”毁了你》
+**Alternate title:** “Stop Letting ‘Overthinking’ Ruin You”
 
-**核心观点：** 焦虑往往不是由现实造成，而是由尚未发生的失败想象造成；打破内耗最有效的方法，是立即完成一个微小行动。
+**Core idea:** Anxiety is usually caused not by reality but by imagined failures that have not happened yet; the most effective way to break inner friction is to complete one tiny action immediately.
 
-**Hook：** 事情还没开始，大脑已经背上了一百种想象中的灾难。
+**Hook:** Before the task has even begun, the brain is already carrying a hundred imagined disasters.
 
-**画面规格：** 16:9 横屏、黑色背景、白色火柴人。使用左—中—右横向调度、侧向跟拍、水平匹配剪辑和有意识的负空间。
+**Picture specification:** 16:9 landscape, black background, white stickman. Use left–center–right horizontal staging, lateral tracking, horizontal match cuts and deliberate negative space.
 
-**旁白：** 成年女性；自然美式英语；清晰温暖的中高音、轻柔前向共鸣，不沙哑、不气声；明快自然、音高变化受控、语速稳定，近距离干声录音。全片固定此声音，情绪递进由画面和音乐承担；约 144 词；约 60 秒。
+**Narration:** Adult female; natural American English; a clear, warm mid-high register with a light forward resonance, not hoarse and not breathy; bright and natural, with controlled pitch movement, a steady pace and a close dry recording. This voice stays fixed for the whole film, and emotional progression is carried by picture and music; about 144 words; about 60 seconds.
 
-**强调色：**
+**Accent colors:**
 
-- 高饱和焦虑紫：思想风暴和灾难想象
-- 鲜明危险红：拒绝、牢笼和束缚
-- 温暖行动金：道路、能量和成长
+- Highly saturated anxiety purple: thought storms and disaster fantasies
+- Vivid danger red: rejection, cages and restraint
+- Warm action gold: paths, energy and growth
 
-**BGM：** 前半段为 72 BPM 的低沉循环钢琴，加入时钟、心跳和低频；约 0:35 开始蓄力，0:40 切换到 108 BPM 的鼓点、弦乐和明亮合成器。
+**BGM:** The first half is a low 72 BPM looping piano with clock, heartbeat and low frequencies added; it starts building at about 0:35, and at 0:40 it switches to 108 BPM drums, strings and bright synths.
 
-**情绪曲线：** 疲惫 → 恐惧升级 → 被困 → 认知反转 → 爆发行动 → 释放与成长。
+**Emotional curve:** Exhaustion → escalating fear → trapped → cognitive reversal → explosive action → release and growth.
 
-| 时间 | 叙事目的 | 火柴人场景 | 动作、镜头与转场 | English VO | 中文参考 | BGM / SFX |
+| Time | Narrative purpose | Stickman scene | Action, camera and transitions | English VO | Reference translation | BGM / SFX |
 |---|---|---|---|---|---|---|
-| 0–10s | 强 Hook，引发共鸣 | **0–3s：** A 在画面偏左独自站立，右侧出现紫色思想点。**3–7s：** 紫点分裂成巨型线团，右上时钟倒转，右下电池耗尽。**7–10s：** 线团从右向左压向 A 并填满镜头。 | 横向推近、线团旋转、时钟倒转、电池动画、地面压力波和满屏遮挡转场。下一段从同一紫色线团内部穿出。 | Do you ever feel exhausted before you have even begun? Nothing has happened yet, but your mind is already carrying a hundred imaginary disasters. | 你是否还没开始，就已经感到精疲力尽？明明什么都没发生，大脑却已经背上了一百种想象中的灾难。 | 循环钢琴、时钟滴答、电流脉冲、电量耗尽声和低频上升。 |
-| 10–20s | 展示灾难化想象 | **0–3s：** 镜头穿过线团，出现 A 摔倒的想象气泡。**3–7s：** 横向掠过人群指责、邮件红叉和巨大拒绝印章。**7–10s：** 气泡折叠成红色牢笼并迅速收紧。 | 横向穿越、气泡弹出、印章撞击、面板折叠、牢笼闭合和红色栏杆向下延伸。下一段将栏杆变成藤蔓。 | Before the first step, you picture failure, judgment, rejection, and every possible way things could go wrong. Your thoughts turn possibilities into prisons. | 还没迈出第一步，你已经想象了失败、评判、拒绝，以及所有可能出错的方式。你的思想把可能性变成了牢笼。 | 风声、摔倒声、人群低语、印章声和金属重击。 |
-| 20–30s | 将焦虑具象化为束缚 | **0–3s：** 红色栏杆变成藤蔓缠住 A。**3–7s：** 地面变为向左移动的跑步机，A 努力向右却留在原地，紫色疑虑螺旋增加。**7–10s：** 一道金光横切全屏并停止旋转。 | 低机位推近、藤蔓收紧、横向跑步机、俯视旋转、疑虑漩涡和金色切割光。下一段将金光变成道路。 | Then come the questions: What if I fail? What will people think? The more you search for certainty, the tighter fear wraps around your feet. | 接着问题不断出现：“如果失败怎么办？”“别人会怎么看？”你越想找到绝对确定，恐惧就把双脚缠得越紧。 | 心跳加速、藤蔓摩擦、跑步机空转、焦虑低语和清脆切割声。 |
-| 30–40s | 认知反转 | **0–3s：** 金光变成横向道路，B 从左向右奔跑。**3–7s：** B 摔倒、散开、重新组合并继续跑。**7–10s：** A 身后的紫色灾难画框破碎，大片碎片横扫镜头。 | 侧向跟拍、摔倒拆解、快速重组、玻璃破碎、A 抬头和碎片擦镜。下一段从碎片后揭示 A 抓住藤蔓。 | But reality is rarely what hurts you most. It is the future your mind keeps inventing. Action does not require confidence; confidence follows action. | 真正伤害你的很少是现实，而是大脑不断虚构的未来。行动不需要先有自信；自信是在行动之后产生的。 | 钢琴转暖、跑步声、重组卡扣、玻璃破碎和上升脉冲。 |
-| 40–50s | 行动爆发 | **0–3s：** 碎片移开，A 抓住藤蔓，金色能量沿双臂流动。**3–7s：** A 扯断藤蔓，碎片向右爆开。**7–10s：** 发送图标、空白文档和金色行动路径通过匹配剪辑连接，A 抬起右脚。 | 快速推近、镜头震动、能量传播、藤蔓爆裂、三次匹配剪辑和悬停脚步。下一段由同一只脚落地。 | So interrupt the loop. Choose one tiny move and do it now. Send the message, open the document, take the first imperfect step. | 打断这个循环。现在就选择一个微小动作：发出消息、打开文档，迈出并不完美的第一步。 | BGM 切到 108 BPM；能量声、断裂声、发送提示、键盘声和蓄力脚步。 |
-| 50–60s | 释放、成长与 CTA | **0–3s：** 右脚落地产生金色冲击波，紫色线团炸成金星。**3–7s：** 地面折成由左下通往右上的山路，A 开始攀登，紫色影子消散。**7–10s：** 镜头拉远，A 走向金色地平线，中心右侧保留干净留白。 | 落脚冲击、满屏波纹、星点粒子、纸张折山、对角跟拍和远景拉出。最后保持金色道路与后期 CTA 安全区。 | The moment you move, fear loses power. Stop waiting to feel ready. Try, make mistakes, grow—and prove your thoughts do not control your life. | 当你开始行动，恐惧就会失去力量。别再等待准备好的感觉。去尝试、去犯错、去成长，证明思想无法控制你的人生。 | 强鼓点、冲击波、星光、折纸、攀爬脚步和坚定收束音。 |
+| 0–10s | Strong hook that creates resonance | **0–3s:** A stands alone left of center, and a purple thought dot appears on the right. **3–7s:** The purple dot splits into a giant tangle of lines, a clock runs backward at the top right and a battery drains at the bottom right. **7–10s:** The tangle presses from right to left onto A and fills the frame. | Lateral push-in, rotating tangle, reversed clock, battery animation, ground pressure wave and a full-frame occlusion transition. The next segment emerges from inside the same purple tangle. | Do you ever feel exhausted before you have even begun? Nothing has happened yet, but your mind is already carrying a hundred imaginary disasters. | Do you already feel exhausted before you have even begun? Nothing has happened yet, but your mind is already carrying a hundred imaginary disasters. | Looping piano, clock ticking, electric pulses, battery-drain sound and a rising low end. |
+| 10–20s | Show the catastrophizing imagination | **0–3s:** The camera passes through the tangle and an imagined bubble of A falling appears. **3–7s:** It sweeps laterally past accusing crowds, red crosses on emails and a huge rejection stamp. **7–10s:** The bubble folds into a red cage and tightens quickly. | Lateral travel, bubble pop-up, stamp impact, panel folding, cage closing and red bars extending downward. The next segment turns the bars into vines. | Before the first step, you picture failure, judgment, rejection, and every possible way things could go wrong. Your thoughts turn possibilities into prisons. | Before you have taken the first step, you have already imagined failure, judgment, rejection and every possible way things could go wrong. Your thoughts turn possibilities into prisons. | Wind, a falling thud, crowd murmurs, a stamp sound and a heavy metal hit. |
+| 20–30s | Turn anxiety into visible restraint | **0–3s:** The red bars become vines that wrap around A. **3–7s:** The ground becomes a treadmill moving left; A pushes right but stays in place, and purple spirals of doubt multiply. **7–10s:** A golden light cuts across the full frame and stops the rotation. | Low camera position push-in, tightening vines, a lateral treadmill, a top-down rotation, a doubt vortex and a golden cutting light. The next segment turns the golden light into a road. | Then come the questions: What if I fail? What will people think? The more you search for certainty, the tighter fear wraps around your feet. | Then the questions keep coming: “What if I fail?” “What will people think?” The more you search for absolute certainty, the tighter fear wraps around your feet. | Accelerating heartbeat, vine friction, a treadmill spinning empty, anxious whispers and a crisp cutting sound. |
+| 30–40s | Cognitive reversal | **0–3s:** The golden light becomes a horizontal road and B runs from left to right. **3–7s:** B falls, scatters, reassembles and keeps running. **7–10s:** The purple disaster frame behind A shatters and large shards sweep across the frame. | Lateral tracking, fall break-apart, quick reassembly, glass shattering, A looking up and shards wiping the lens. The next segment reveals A grabbing the vines behind the shards. | But reality is rarely what hurts you most. It is the future your mind keeps inventing. Action does not require confidence; confidence follows action. | What really hurts you is rarely reality; it is the future your mind keeps inventing. Action does not require confidence first; confidence comes after action. | The piano turns warmer, running footsteps, reassembly clicks, glass shattering and a rising pulse. |
+| 40–50s | Action breaks out | **0–3s:** The shards move away, A grabs the vines and golden energy flows along both arms. **3–7s:** A tears the vines apart and the shards burst to the right. **7–10s:** A send icon, a blank document and a golden action path connect through match cuts, and A lifts the right foot. | Fast push-in, camera shake, energy spreading, vines bursting, three match cuts and a hovering step. The next segment starts from that same foot landing. | So interrupt the loop. Choose one tiny move and do it now. Send the message, open the document, take the first imperfect step. | Interrupt the loop. Choose one tiny action now: send the message, open the document, take the imperfect first step. | BGM switches to 108 BPM; energy sound, snapping, a send chime, keyboard sound and a gathering step. |
+| 50–60s | Release, growth and CTA | **0–3s:** The right foot lands and produces a golden shockwave, and the purple tangle bursts into gold stars. **3–7s:** The ground folds into a mountain path running from bottom left to top right, A starts to climb and the purple shadow dissolves. **7–10s:** The camera pulls back, A walks toward the golden horizon and clean white space is kept to the right of center. | Landing impact, full-frame ripples, star particles, a paper-folded mountain, diagonal tracking and a wide pull-out. Finally keep the golden road and the post-production CTA safe area. | The moment you move, fear loses power. Stop waiting to feel ready. Try, make mistakes, grow—and prove your thoughts do not control your life. | The moment you start acting, fear loses its power. Stop waiting to feel ready. Try, make mistakes, grow, and prove that your thoughts cannot control your life. | Strong drums, shockwave, starlight, paper folding, climbing footsteps and a firm closing sound. |
 
-**可选后期文字叠加：** Clip 2 在安全区加入 “WHAT IF?”；Clip 6 在中心右侧加入 “STOP OVERTHINKING. START MOVING.”。两处文字均在剪辑阶段添加，不进入视频生成提示词。
+**Optional post-production text overlay:** Clip 2 adds “WHAT IF?” in the safe area; Clip 6 adds “STOP OVERTHINKING. START MOVING.” to the right of center. Both texts are added during editing and do not go into the video-generation prompts.
 
-Assistant: “请确认当前导演预案，或指定要修改的场景、旁白、尺寸、主题、配色、声音或语气。确认后我再交付本例的六条独立视频提示词；是否需要帮你在内置浏览器里做少量低分辨率测试，可以在拿到提示词后再决定。”
+Assistant: “Please confirm the current director's proposal, or specify the scenes, narration, size, theme, palette, voice or tone you want changed. After confirmation I will deliver the six standalone video prompts for this example; whether you need me to run a small number of low-resolution tests in the built-in browser can be decided after you have the prompts.”
 
-User: “确认。”
+User: “Confirmed.”
 
 ## English VO transcript
 

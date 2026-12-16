@@ -1,0 +1,736 @@
+{
+  "version": 1,
+  "skill": "directing-stickman-videos",
+  "note": "Paths are relative to the skill root (this file lives in styles/). Modules index the existing references/, scripts/, assets/, examples/ and tests/ files; nothing is moved.",
+  "shared": {
+    "core": {
+      "title": "Core guidance (both engines)",
+      "references": [
+        "references/mode-execution-boundaries.md",
+        "references/getting-started.md",
+        "references/style-selection.md",
+        "references/narrative-blueprints.md",
+        "references/recommended-api-providers.md",
+        "references/installation-troubleshooting.md",
+        "references/thumbnail-publishing-kit.md",
+        "references/youtube-title-formats.md"
+      ],
+      "scripts": [
+        "scripts/style-index.mjs",
+        "scripts/apimart-image.mjs",
+        "scripts/gemini-media.mjs"
+      ],
+      "assets": [
+        "assets/style-previews"
+      ],
+      "tests": [
+        "tests/runtime.test.mjs",
+        "tests/narrative-blueprints.test.mjs",
+        "tests/provider-routing.test.mjs",
+        "tests/apimart-provider.test.mjs",
+        "tests/helpers/reference-review.mjs"
+      ]
+    },
+    "a-workflow": {
+      "title": "A · Model Engine workflow",
+      "references": [
+        "references/a-production-and-review.md",
+        "references/a-audio-timeline-and-review.md",
+        "references/voice-continuity.md",
+        "references/voice-continuity-es.md",
+        "references/storyboard-template.md",
+        "references/examples.md"
+      ],
+      "scripts": [],
+      "assets": [],
+      "tests": []
+    },
+    "a1-a5-catalog": {
+      "title": "A1–A5 catalog and prompt contract",
+      "references": [
+        "references/a1-a5-direction.md",
+        "references/style-catalog.md",
+        "references/omni-flash-prompt-contract.md"
+      ],
+      "scripts": [],
+      "assets": [],
+      "tests": []
+    },
+    "b-runtime": {
+      "title": "B · Code Engine runtime",
+      "references": [
+        "references/autopilot.md",
+        "references/autopilot-runtime.md",
+        "references/autopilot-sound-system.md",
+        "references/autopilot-production-qa.md",
+        "references/b-audio-library.md",
+        "references/b-delivery-completeness.md",
+        "references/music-sourcing-and-license.md"
+      ],
+      "scripts": [
+        "scripts/autopilot.mjs",
+        "scripts/autopilot-core.mjs",
+        "scripts/autopilot-render.mjs",
+        "scripts/b-code-motion-kit.mjs",
+        "scripts/b-delivery-completeness.mjs",
+        "scripts/b-style-motion-geometry.mjs",
+        "scripts/b-style-portrait.mjs",
+        "scripts/b-style-portrait-paint.mjs",
+        "scripts/b-style-quality.mjs",
+        "scripts/b-style-reference-review.mjs",
+        "scripts/b-style-workflow.mjs",
+        "scripts/audio-library.mjs",
+        "scripts/b-audio-mixer.mjs",
+        "scripts/edge-tts-narrate.mjs",
+        "scripts/align_captions.py",
+        "scripts/canonical-json.mjs",
+        "scripts/file-sha256.mjs"
+      ],
+      "assets": [
+        "assets/fonts",
+        "assets/b-audio-library"
+      ],
+      "tests": [
+        "tests/audio-bed-coverage.test.mjs",
+        "tests/audio-library.test.mjs",
+        "tests/b-delivery-completeness.test.mjs",
+        "tests/b-style-motion-windows.test.mjs",
+        "tests/b-style-portrait.test.mjs",
+        "tests/b-style-portrait-cache.test.mjs",
+        "tests/b-style-portrait-paint.test.mjs",
+        "tests/b-style-portrait-scope.test.mjs",
+        "tests/b-style-quality.test.mjs",
+        "tests/b-style-reference-cli.test.mjs",
+        "tests/b-style-reference-review.test.mjs",
+        "tests/b-style-workflow.test.mjs"
+      ]
+    },
+    "b-code-playbook": {
+      "title": "B1–B9 cross-platform code playbook",
+      "references": [
+        "references/cross-platform-code-animation.md",
+        "references/b-style-installed-workflow.md"
+      ],
+      "scripts": [],
+      "assets": [],
+      "tests": []
+    },
+    "b6-b8-stage": {
+      "title": "B6/B8 shared stage engine",
+      "references": [
+        "references/b6-b8-cross-platform-production.md"
+      ],
+      "scripts": [
+        "scripts/b6_b8_youtube_stage_engine.py",
+        "scripts/b6_b8_plate_compositor.py"
+      ],
+      "assets": [],
+      "tests": [
+        "tests/b6-b8-plate-compositor.test.mjs",
+        "tests/b6_b8_plate_compositor_test.py"
+      ]
+    }
+  },
+  "styles": [
+    {
+      "id": "A1",
+      "slug": "a1-classic-minimal",
+      "name": "Classic Minimalist (Light / Dark)",
+      "engine": "A",
+      "aliases": ["Style 1", "Classic Minimalist", "minimal line art"],
+      "summary": "Monochrome line-art stickman on a pure white or pitch-black canvas with up to three accent colors. Prompt-first Model Engine route.",
+      "preview": "assets/style-previews/a1.jpg",
+      "entry": "references/a1-prompt-structure.md",
+      "references": [
+        "references/a1-prompt-structure.md"
+      ],
+      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
+      "scripts": [],
+      "assets": [],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "A2",
+      "slug": "a2-modern-beanie",
+      "name": "Modern Beanie Zeke (2A Studio Tech / 2B Cinematic Story)",
+      "engine": "A",
+      "aliases": ["Style 2", "Style 2A", "Style 2B", "Modern Beanie Zeke"],
+      "summary": "Red-beanie, yellow-tee stickman staged either in a white studio-tech space with glass UI (2A) or in full-color cinematic scenes (2B).",
+      "preview": "assets/style-previews/a2.jpg",
+      "entry": "references/style-catalog.md",
+      "references": [],
+      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
+      "scripts": [],
+      "assets": [
+        "assets/a2"
+      ],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "A3",
+      "slug": "a3-prehistoric-dark-comedy",
+      "name": "Prehistoric Hand-Drawn / Dark Comedy",
+      "engine": "A",
+      "aliases": ["Style 3", "Prehistoric Hand-Drawn", "Dark Comedy"],
+      "summary": "Earthy prehistoric world with white filled heads, expressive faces and dark-comedy beats; overrides the generic A1–A5 motion and music rules.",
+      "preview": "assets/style-previews/a3.jpg",
+      "entry": "references/prehistoric-dark-comedy.md",
+      "references": [
+        "references/prehistoric-dark-comedy.md"
+      ],
+      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
+      "scripts": [],
+      "assets": [],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "A4",
+      "slug": "a4-cozy-storytelling",
+      "name": "Cozy Storytelling",
+      "engine": "A",
+      "aliases": ["Style 4", "Cozy Storytelling"],
+      "summary": "Minimal expressive stickman cast inside colorful cartoon locations with gentle light; each narrative segment normally establishes a new location.",
+      "preview": "assets/style-previews/a4.jpg",
+      "entry": "references/cozy-storytelling.md",
+      "references": [
+        "references/cozy-storytelling.md"
+      ],
+      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
+      "scripts": [],
+      "assets": [],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "A5",
+      "slug": "a5-historical-cartoon",
+      "name": "Historical Cartoon",
+      "engine": "A",
+      "aliases": ["Style 5", "Historical Cartoon"],
+      "summary": "Stickman cast in era-specific costume inside painted historical settings; freeze the drawing grammar and change the era pack per story.",
+      "preview": "assets/style-previews/a5.jpg",
+      "entry": "references/historical-cartoon.md",
+      "references": [
+        "references/historical-cartoon.md"
+      ],
+      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
+      "scripts": [],
+      "assets": [],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "A6",
+      "slug": "a6-amber-noir",
+      "name": "Amber Noir",
+      "engine": "A",
+      "aliases": ["Amber Noir"],
+      "summary": "Reference-guided amber-noir look with Gemini Puck narration and its own finishing pass; bypasses the A1–A5 direction reference.",
+      "preview": "assets/style-previews/a6.jpg",
+      "entry": "references/amber-noir.md",
+      "references": [
+        "references/amber-noir.md",
+        "references/a6-reference-prompts.md",
+        "references/a6-finishing.md"
+      ],
+      "sharedGroups": ["core", "a-workflow"],
+      "scripts": [
+        "scripts/a6_reference_check.py",
+        "scripts/a6_finish.py"
+      ],
+      "assets": [
+        "assets/a6"
+      ],
+      "examples": [],
+      "tests": [
+        "tests/test_a6_references.py",
+        "tests/fixtures/a6-coastal-station.plan.json",
+        "tests/fixtures/a6-night-library.plan.json"
+      ]
+    },
+    {
+      "id": "A7",
+      "slug": "a7-rubber-hose",
+      "name": "Rubber Hose Animation",
+      "engine": "A",
+      "aliases": ["Rubber Hose Animation"],
+      "summary": "1930s ink-and-paint rubber-hose animation driven by frozen four-block prompts, reference material and actual-output acceptance.",
+      "preview": "assets/style-previews/a7.jpg",
+      "entry": "references/rubber-hose.md",
+      "references": [
+        "references/rubber-hose.md",
+        "references/a7-prompt-contract.md",
+        "references/a7-acceptance.md"
+      ],
+      "sharedGroups": ["core", "a-workflow"],
+      "scripts": [],
+      "assets": [
+        "assets/a7"
+      ],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "A8",
+      "slug": "a8-ghibli",
+      "name": "Studio Ghibli Style",
+      "engine": "A",
+      "aliases": ["Studio Ghibli Style"],
+      "summary": "Hand-painted Ghibli-style look; start text-to-video and continue scenes by reusing the last approved frame as the next start frame.",
+      "preview": "assets/style-previews/a8.jpg",
+      "entry": "references/a8-production-guide.md",
+      "references": [
+        "references/a8-production-guide.md",
+        "references/a8-summer-two-roles-prompts.md"
+      ],
+      "sharedGroups": ["core", "a-workflow"],
+      "scripts": [],
+      "assets": [
+        "assets/a8"
+      ],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "A9",
+      "slug": "a9-voxel-sandbox",
+      "name": "Voxel Sandbox",
+      "engine": "A",
+      "aliases": ["Voxel Sandbox"],
+      "summary": "Voxel sandbox look with its own production and acceptance reference.",
+      "preview": "assets/style-previews/a9.jpg",
+      "entry": "references/a9-voxel-sandbox.md",
+      "references": [
+        "references/a9-voxel-sandbox.md"
+      ],
+      "sharedGroups": ["core", "a-workflow"],
+      "scripts": [],
+      "assets": [],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "A10",
+      "slug": "a10-paper-stop-motion",
+      "name": "Paper Stop Motion",
+      "engine": "A",
+      "aliases": ["Paper Stop Motion"],
+      "summary": "Paper stop-motion look with a prompt preflight check before generation.",
+      "preview": "assets/style-previews/a10.jpg",
+      "entry": "references/a10-paper-stop-motion.md",
+      "references": [
+        "references/a10-paper-stop-motion.md",
+        "references/a10-character.txt"
+      ],
+      "sharedGroups": ["core", "a-workflow"],
+      "scripts": [
+        "scripts/a10-prompt-preflight.py"
+      ],
+      "assets": [],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "B1",
+      "slug": "b1-minimal-line-art",
+      "name": "Minimal Line Art",
+      "engine": "B",
+      "aliases": ["Minimal Line Art", "minimal hand-drawn"],
+      "summary": "Minimal hand-drawn line art rendered locally by the Code Engine, with a handwritten hierarchy and sequential element builds.",
+      "preview": "assets/style-previews/b1.jpg",
+      "entry": "references/b1-minimal-handdrawn.md",
+      "references": [
+        "references/b1-minimal-handdrawn.md",
+        "references/b1-production-qa.md",
+        "references/b1-b2-b3-native-portrait.md",
+        "references/b1-b2-b3-reference-acceptance.md"
+      ],
+      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "scripts": [
+        "scripts/b1-ui-kit.mjs"
+      ],
+      "assets": [
+        "assets/b1"
+      ],
+      "examples": [
+        "examples/b1"
+      ],
+      "tests": []
+    },
+    {
+      "id": "B2",
+      "slug": "b2-colorful-handdrawn",
+      "name": "Colorful Hand-Drawn",
+      "engine": "B",
+      "aliases": ["Colorful Hand-Drawn"],
+      "summary": "Colorful hand-drawn explainer look rendered locally by the Code Engine.",
+      "preview": "assets/style-previews/b2.jpg",
+      "entry": "references/b2-colorful-handdrawn.md",
+      "references": [
+        "references/b2-colorful-handdrawn.md",
+        "references/b1-b2-b3-native-portrait.md",
+        "references/b1-b2-b3-reference-acceptance.md"
+      ],
+      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "scripts": [],
+      "assets": [
+        "assets/b2"
+      ],
+      "examples": [],
+      "tests": []
+    },
+    {
+      "id": "B3",
+      "slug": "b3-retro-tv",
+      "name": "Retro TV / Semantic Motion",
+      "engine": "B",
+      "aliases": ["Retro TV", "CRT", "semantic motion"],
+      "summary": "Retro CRT television look with semantic lines and purposeful motion; pure code with no API image generation.",
+      "preview": "assets/style-previews/b3.jpg",
+      "entry": "references/b3-television.md",
+      "references": [
+        "references/b3-television.md",
+        "references/b3-semantic-motion.md",
+        "references/b1-b2-b3-native-portrait.md",
+        "references/b1-b2-b3-reference-acceptance.md"
+      ],
+      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "scripts": [
+        "scripts/b3-graphics.mjs",
+        "scripts/b3-semantic-motion.mjs",
+        "scripts/b3_crt_engine.py"
+      ],
+      "assets": [
+        "assets/b3"
+      ],
+      "examples": [],
+      "tests": [
+        "tests/b3-reference-pack.test.mjs",
+        "tests/b3-runtime.test.mjs",
+        "tests/b3-semantic-motion.test.mjs"
+      ]
+    },
+    {
+      "id": "B4",
+      "slug": "b4-survival-thriller",
+      "name": "Survival Thriller",
+      "engine": "B",
+      "aliases": ["Survival Thriller"],
+      "summary": "Survival thriller with story-specific artwork, a three-second shot limit, white-glove drawing lock and independent picture/text reviews per language and ratio.",
+      "preview": "assets/style-previews/b4.jpg",
+      "entry": "references/b4-survival-storytelling.md",
+      "references": [
+        "references/b4-survival-storytelling.md",
+        "references/b4-asset-origin.md",
+        "references/b4-picture-animation.md",
+        "references/b4-audio-direction.md",
+        "references/b4-opening-direction.md",
+        "references/b4-typography-acceptance.md",
+        "references/b4-repeatability-check.md"
+      ],
+      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "scripts": [
+        "scripts/b4-runtime.mjs",
+        "scripts/b4-opening.mjs",
+        "scripts/b4-opening-visual-check.mjs",
+        "scripts/b4-opening-audio-check.mjs",
+        "scripts/b4-picture-review.mjs",
+        "scripts/b4-production-check.mjs",
+        "scripts/b4-typography-review.mjs",
+        "scripts/b4-style-lock.mjs",
+        "scripts/b4-lock-region.mjs",
+        "scripts/b4-asset-origin.mjs",
+        "scripts/b4-font-coverage.mjs"
+      ],
+      "assets": [
+        "assets/b4"
+      ],
+      "examples": [],
+      "tests": [
+        "tests/b4-runtime.test.mjs",
+        "tests/b4-portrait-runtime.test.mjs",
+        "tests/b4-opening-runtime.test.mjs",
+        "tests/b4-opening-policy.test.mjs",
+        "tests/b4-opening-audio-check.test.mjs",
+        "tests/b4-audio-policy.test.mjs",
+        "tests/b4-picture-review.test.mjs",
+        "tests/b4-production-check.test.mjs",
+        "tests/b4-typography-review.test.mjs",
+        "tests/b4-typography-scope.test.mjs",
+        "tests/b4-style-lock.test.mjs",
+        "tests/b4-asset-origin.test.mjs"
+      ]
+    },
+    {
+      "id": "B5",
+      "slug": "b5-avatar-explainer",
+      "name": "Avatar Explainer",
+      "engine": "B",
+      "aliases": ["Avatar Explainer", "CrazyMei"],
+      "summary": "Avatar explainer built on the CrazyMei/Spider drawing standard, event-relay motion and semantic captions; code-authored, not manifest-rendered.",
+      "preview": "assets/style-previews/b5.jpg",
+      "entry": "references/b5-character-explainer.md",
+      "references": [
+        "references/b5-character-explainer.md",
+        "references/b5-first-preview.md",
+        "references/b5-mei-filled-example.md",
+        "references/b5-mei-original-prompt.md",
+        "references/b5-mei-scene-template.md",
+        "references/b5-crazymei-directing-structure.md",
+        "references/b5-left-stage-motion.md",
+        "references/b5-art-kit.md",
+        "references/b5-avatar-motion.md",
+        "references/b5-accepted-baselines.md",
+        "references/b5-production-gate.md",
+        "references/b5-sound-qa.md",
+        "references/b5-v5-causal-workflow.md",
+        "references/b5-visual-acceptance.md"
+      ],
+      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "scripts": [
+        "scripts/character-explainer.mjs",
+        "scripts/b5-art-kit.cjs",
+        "scripts/b5-caption-rig-kit.mjs",
+        "scripts/b5-preview-gate.mjs",
+        "scripts/b5-png-review-gate.mjs",
+        "scripts/b5-png-revision.mjs",
+        "scripts/b5-production-quality.mjs",
+        "scripts/b5-reference-study.mjs",
+        "scripts/b5-visual-review.mjs"
+      ],
+      "assets": [
+        "assets/b5"
+      ],
+      "examples": [
+        "examples/b5-causal-interruption",
+        "examples/b5-mei-event-relay"
+      ],
+      "tests": [
+        "tests/character-explainer.test.mjs",
+        "tests/b5-art-init.test.mjs",
+        "tests/b5-art-kit.test.cjs",
+        "tests/b5-example-verifier.test.mjs",
+        "tests/b5-first-entry-template.test.mjs",
+        "tests/b5-left-stage-contract.test.mjs",
+        "tests/b5-local-baseline.test.mjs",
+        "tests/b5-png-review-gate.test.mjs",
+        "tests/b5-preview-gate.test.mjs",
+        "tests/b5-production-quality.test.mjs",
+        "tests/b5-reference-study.test.mjs",
+        "tests/b5-visual-review.test.mjs",
+        "tests/b5-windows-paths.test.mjs",
+        "tests/helpers/b5-png-review-fixture.mjs",
+        "tests/helpers/b5-rehearsal-fixture.mjs"
+      ]
+    },
+    {
+      "id": "B6",
+      "slug": "b6-dynamic-meme",
+      "name": "Dynamic Meme",
+      "engine": "B",
+      "aliases": ["Dynamic Meme"],
+      "summary": "Dynamic meme look with a 2.5D stage camera, oversized head above stick arms and ArchivoBlack captions; shares the stage engine with B8.",
+      "preview": "assets/style-previews/b6.jpg",
+      "entry": "references/b6-dynamic-meme.md",
+      "references": [
+        "references/b6-dynamic-meme.md",
+        "references/b6-installed-production.md",
+        "references/b6-character-binding.md",
+        "references/b6-character-preflight.md",
+        "references/b6-art-direction.md",
+        "references/b6-actions.md",
+        "references/b6-code-runtime.md",
+        "references/b6-puppet-api.md",
+        "references/b6-native-formats.md",
+        "references/b6-motion-review.md",
+        "references/b6-sample-1-acceptance.md",
+        "references/b6-fast-iteration.md",
+        "references/b6-hong-kong-v90.md"
+      ],
+      "sharedGroups": ["core", "b-runtime", "b-code-playbook", "b6-b8-stage"],
+      "scripts": [
+        "scripts/b6-dynamic-meme.mjs",
+        "scripts/b6-production.mjs",
+        "scripts/b6-scene.mjs",
+        "scripts/b6-fonts.mjs",
+        "scripts/b6-hong-kong.mjs",
+        "scripts/b6_puppet.py",
+        "scripts/b6_production.py",
+        "scripts/b6_production_example.py",
+        "scripts/b6_motion_review.py",
+        "scripts/b6_asset_roles.py",
+        "scripts/b6_actions.py",
+        "scripts/b6_caption.py",
+        "scripts/b6_character_preflight.py",
+        "scripts/b6_character_example.py",
+        "scripts/b6_hong_kong.py",
+        "scripts/b6_iteration.py",
+        "scripts/b6_space.py"
+      ],
+      "assets": [
+        "assets/b6"
+      ],
+      "examples": [],
+      "tests": [
+        "tests/b6-runtime.test.mjs",
+        "tests/b6-production.test.mjs",
+        "tests/b6-fonts.test.mjs",
+        "tests/b6-hong-kong.test.mjs",
+        "tests/b6_puppet_test.py",
+        "tests/b6_production_test.py",
+        "tests/b6_motion_review_test.py",
+        "tests/b6_actions_test.py",
+        "tests/b6_caption_test.py",
+        "tests/b6_character_preflight_test.py",
+        "tests/b6_helper_trust_test.py",
+        "tests/b6_hong_kong_test.py",
+        "tests/b6_iteration_test.py",
+        "tests/b6_resource_paths_test.py",
+        "tests/b6_space_test.py",
+        "tests/b6_speed_workflow_test.py",
+        "tests/b6_test_fonts.py"
+      ]
+    },
+    {
+      "id": "B7",
+      "slug": "b7-pixel-theater",
+      "name": "Pixel Theater",
+      "engine": "B",
+      "aliases": ["Pixel Theater"],
+      "summary": "Pixel theater with preserved pixel geometry, causal contact and story-led sound; pure code, never an image-generation fallback.",
+      "preview": "assets/style-previews/b7.jpg",
+      "entry": "references/b7-pixel-theater.md",
+      "references": [
+        "references/b7-pixel-theater.md",
+        "references/b7-native-portrait.md",
+        "references/b7-review.md"
+      ],
+      "sharedGroups": ["core", "b-runtime"],
+      "scripts": [
+        "scripts/b7-review.mjs",
+        "scripts/b7_pure_pixel_kit.py",
+        "scripts/b7_pixel_primitives.py",
+        "scripts/b7_reflective_ending.py"
+      ],
+      "assets": [
+        "assets/b7"
+      ],
+      "examples": [],
+      "tests": [
+        "tests/b7-review.test.mjs",
+        "tests/b7-reference-pack.test.mjs",
+        "tests/b7_pixel_primitives_test.py",
+        "tests/b7_reflective_ending_test.py"
+      ]
+    },
+    {
+      "id": "B8",
+      "slug": "b8-greek-mythology",
+      "name": "Greek Mythology",
+      "engine": "B",
+      "aliases": ["Greek Mythology"],
+      "summary": "Greek mythology six-beat cinema with the Olympian pantheon cast, whole-cel checks and a portable approved replay; shares the stage engine with B6.",
+      "preview": "assets/style-previews/b8.jpg",
+      "entry": "references/b8-greek-mythology.md",
+      "references": [
+        "references/b8-greek-mythology.md",
+        "references/b8-approved-standard.md",
+        "references/b8-visual-quality-gates.md",
+        "references/b8-installed-workflow.md",
+        "references/b8-local-delivery.md",
+        "references/b8-director-proposal-board.md",
+        "references/b8-inspiration-source.md"
+      ],
+      "sharedGroups": ["core", "b-runtime", "b6-b8-stage"],
+      "scripts": [
+        "scripts/b8-workflow.mjs",
+        "scripts/b8_workflow.py",
+        "scripts/b8_scene.py",
+        "scripts/b8_portable.py",
+        "scripts/b8_cinema_presentation_engine.py",
+        "scripts/b8_captions.py",
+        "scripts/b8_drawing_jobs.py",
+        "scripts/b8_midas_replay.py",
+        "scripts/b8_visual_review.py",
+        "scripts/_b8_midas_intro.py",
+        "scripts/check-b8-character-contract.mjs",
+        "scripts/check-b8-evidence.mjs",
+        "scripts/check-b8-reference-pack.mjs",
+        "scripts/test-b8.mjs",
+        "scripts/requirements-b8.txt"
+      ],
+      "assets": [
+        "assets/b8"
+      ],
+      "examples": [
+        "examples/b8"
+      ],
+      "tests": [
+        "tests/b8-character-contract.test.mjs",
+        "tests/b8-evidence-check.test.mjs",
+        "tests/b8-reference-pack.test.mjs",
+        "tests/b8_workflow_test.py",
+        "tests/b8_scene_test.py",
+        "tests/b8_portable_test.py",
+        "tests/b8_captions_test.py",
+        "tests/b8_drawing_jobs_test.py",
+        "tests/b8_installation_test.py"
+      ]
+    },
+    {
+      "id": "B9",
+      "slug": "b9-whiteboard-live-sketch",
+      "name": "Whiteboard Live Sketch",
+      "engine": "B",
+      "aliases": ["Whiteboard Animation", "Live Sketch"],
+      "summary": "Whiteboard animation on a pure-white canvas authored as editable strokes with a single-pen queue; project-local code, no shared --style B9 command.",
+      "preview": "assets/style-previews/b9.jpg",
+      "entry": "references/b9-live-sketch.md",
+      "references": [
+        "references/b9-live-sketch.md",
+        "references/b9-live-sketch-acceptance.md",
+        "references/b9-live-sketch-review-template.json",
+        "references/b9-inspiration-source.json"
+      ],
+      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "scripts": [
+        "scripts/b9_sketch_kit.py",
+        "scripts/b9_check_stroke_schedule.py"
+      ],
+      "assets": [
+        "assets/b9"
+      ],
+      "examples": [],
+      "tests": [
+        "tests/b9_stroke_schedule_test.py"
+      ]
+    },
+    {
+      "id": "B10",
+      "slug": "b10-slice-of-life",
+      "name": "Slice of Life",
+      "engine": "B",
+      "aliases": ["Slice of Life"],
+      "summary": "Slice-of-life scenes in dark or warm palettes with semantic captions, Foley and music; action/caption timeline with no narration by default.",
+      "preview": "assets/style-previews/b10.jpg",
+      "entry": "references/b10-scene-storytelling.md",
+      "references": [
+        "references/b10-scene-storytelling.md",
+        "references/b10-installed-workflow.md",
+        "references/b10-scene-storytelling-acceptance.md",
+        "references/b10-scene-storytelling-review-template.json",
+        "references/b10-performance-direction.md"
+      ],
+      "sharedGroups": ["core", "b-runtime"],
+      "scripts": [],
+      "assets": [
+        "assets/b10"
+      ],
+      "examples": [],
+      "tests": []
+    }
+  ]
+}

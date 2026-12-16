@@ -1,49 +1,49 @@
-# B8 本地独立交付
+# B8 Local Standalone Delivery
 
-适用于已有 B8 `project.json` 和项目本地 `b8/` 运行时的工程。旧项目先核对入口与数据兼容性，不为打包重建工程或使旧批准失效。沿用[已确认样片标准](b8-approved-standard.md)、原文原速完整音轨、有效素材和批准；不为打包另做测试片、重渲染或生成媒体。制作和审查步骤见[安装后流程](b8-installed-workflow.md)。导出不发布，也不扩大制作、付费或发布授权。
+Applies to projects that already have a B8 `project.json` and a project-local `b8/` runtime. For older projects, first check entry points and data compatibility; do not rebuild the project for packaging or invalidate old approvals. Reuse the [approved sample standard](b8-approved-standard.md), the original full-speed audio track, valid assets and approvals; do not make a separate test film, re-render or generate media for packaging. See the [installed workflow](b8-installed-workflow.md) for production and review steps. Exporting does not publish, and does not expand production, paid or publishing authorization.
 
-## 从现有工程导出
+## Export from an existing project
 
-从 Skill 根目录执行，或使用该脚本的绝对路径：
+Run from the Skill root directory, or use the absolute path of the script:
 
 ```sh
 node scripts/autopilot.mjs deliver /absolute/project --output /absolute/new-delivery --film outputs/film-v1.mp4 --review /absolute/project/outputs/film-v1.report.json
 ```
 
-实际接口为 `deliver PROJECT --output NEW_DIR [--film PROJECT_RELATIVE_MP4] [--review REPORT]`。使用原工程外的新输出目录，两者不能互相包含，保留原工程和旧交付；指定 `--film` 时使用工程内相对路径，报告须位于工程内并对应实际视频与审查范围，不用旧报告冒充当前成片。交付前先执行现有 `validate PROJECT --review REPORT` 只读终检，修复实际文件、指纹或审查记录的失败项。
+The actual interface is `deliver PROJECT --output NEW_DIR [--film PROJECT_RELATIVE_MP4] [--review REPORT]`. Use a new output directory outside the original project; neither may contain the other, and keep the original project and old deliveries. When specifying `--film`, use a project-relative path; the report must be inside the project and correspond to the actual video and review scope, and you must not pass off an old report as the current finished video. Before delivery, first run the existing `validate PROJECT --review REPORT` read-only final check, and fix failures in actual files, fingerprints or review records.
 
-导出目录包含：
+The export directory contains:
 
-| 路径 | 用途 |
+| Path | Purpose |
 |---|---|
-| `index.html` | 本地交付入口，打开查看成片、相关文件与已记录审查状态。 |
-| `delivery-manifest.json` | 交付文件清单、指纹及来源/审查信息。 |
-| `project/` | 完整独立工程副本，保留计划、素材、声音、字幕、参考、报告与项目本地 `b8/` 运行时。 |
+| `index.html` | Local delivery entry; open it to view the finished video, related files and the recorded review status. |
+| `delivery-manifest.json` | Delivery file list, fingerprints and source/review information. |
+| `project/` | Complete standalone project copy, keeping the plan, assets, sound, captions, references, reports and the project-local `b8/` runtime. |
 
-交付包内运行素材与入口使用可随目录搬迁的相对关系。已哈希的计划、报告保留原文，不为美化路径改写而破坏证据；其中旧绝对 `output` 可以只是历史描述，不能因此误判依赖外部文件。真正参与运行而位于工程外的依赖必须先整理到工程内，并按受影响范围核对指纹与批准；不能靠把路径字段改成相对形式假装已经独立。
+Inside the delivery package, runtime assets and entry points use relative relationships that survive moving the directory. Hashed plans and reports keep their original text; do not rewrite paths for cosmetic reasons and destroy evidence. Old absolute `output` values in them may simply be historical descriptions and must not be misread as a dependency on external files. Dependencies that actually take part in running and live outside the project must first be moved into the project, with fingerprints and approvals checked across the affected scope; you cannot fake independence by rewriting path fields into relative form.
 
-## 在接收环境继续运行
+## Continue running in the receiving environment
 
-复制整个交付目录，保留 `project/` 的完整结构。使用该环境已配置 B8 依赖的 Python：
+Copy the whole delivery directory, preserving the complete structure of `project/`. Use the Python in that environment that already has the B8 dependencies configured:
 
 ```sh
 python3 /absolute/new-delivery/project/b8/run.py doctor
 python3 /absolute/new-delivery/project/b8/run.py validate
 ```
 
-`run.py` 默认定位同一工程，支持现有制作命令和参数；渲染脚本、字体、`requirements.txt` 与 `runtime-manifest.json` 随项目保留，不依赖原安装路径。Python、Pillow、NumPy、SciPy 和 FFmpeg/FFprobe 仍是接收环境依赖，按获准方式配置。doctor 只检查本地渲染环境，不调用生成，也不核验绘图工具或画风。新绘图需求由当前代理实际核对可用工具及参考图能力，沿用已有审批边界。
+`run.py` locates the same project by default and supports the existing production commands and arguments; render scripts, fonts, `requirements.txt` and `runtime-manifest.json` are kept with the project and do not depend on the original install path. Python, Pillow, NumPy, SciPy and FFmpeg/FFprobe remain receiving-environment dependencies and are configured in the approved way. doctor only checks the local rendering environment; it does not call generation, and does not verify drawing tools or style. For new drawing needs, the current agent actually checks the available tools and their reference image capability, keeping the existing approval boundaries.
 
-搬移后若要继续绘图，先从当前工程重新导出 prompts，再把其中当前有效的 `reference_paths` 附给绘图工具。旧 `outputs/drawing-prompts.json` 可能保留原位置的绝对附图路径；它属于历史导出，不是运行器的输入依赖，不直接沿用旧路径，也不改写已被审片报告哈希绑定的文件。选择尚不存在的输出文件名，例如：
+To continue drawing after relocation, first re-export prompts from the current project, then attach the currently valid `reference_paths` in them to the drawing tool. The old `outputs/drawing-prompts.json` may keep absolute attached-image paths from the original location; it is a historical export, not an input dependency of the runner, so do not reuse the old paths directly, and do not rewrite a file already bound by a review report hash. Choose an output file name that does not exist yet, for example:
 
 ```sh
 python3 /absolute/new-delivery/project/b8/run.py prompts --output outputs/drawing-prompts-relocated-v1.json
 ```
 
-此命令只根据项目内相对素材、角色与共同画风参考重新导出绘图任务，不生成图片、不重建视觉标准，也不替代或新增用户批准。交付清单中的 `historical_locations` 单列旧绝对位置；`input_dependencies` 仅列本工程内经哈希核对的实际输入。
+This command only re-exports drawing tasks from the in-project relative assets, characters and shared style references; it does not generate images, does not rebuild the visual standard, and does not replace or add user approvals. `historical_locations` in the delivery manifest lists old absolute locations separately; `input_dependencies` lists only the actual inputs inside this project that were hash-checked.
 
-## 交付核对与状态
+## Delivery check and status
 
-- 核对 manifest 中列出的文件与 SHA-256、实际成片和报告对应关系，打开 `index.html`，确认移动后的相对媒体链接有效。打包与文件检查不等于视觉、听音或用户验收。
-- 有旁白或仅配置完整 master 的有声工程都须核对完整已确认脚本及对齐字幕。字体指纹、真实 cmap 字形覆盖、安全区与无重叠时序是代码检查；语义断句、实际语音停顿、阅读速度及编码画面的可读性仍须实际审阅。
-- 保留逐镜视觉审查、完整正常速度回放、实际听音与用户验收各自的真实状态。显式 failed 先修，未完成保持 pending；导出包、代理写记录或用户认可某个画面都不能补签其他验收。
-- 给用户成片预览或文件链接时，同时给经核实存在的视频所在文件夹绝对路径链接，并附交付包文件夹入口。保留旧版本，不将本地打包说成已发布。
+- Check the files listed in the manifest and their SHA-256, and the correspondence between the actual finished video and the report; open `index.html` and confirm the relative media links still work after the move. Packaging and file checks are not visual review, listening review or user acceptance.
+- Any sound project with narration or with only a complete master configured must check the complete confirmed script and the aligned captions. Font fingerprints, real cmap glyph coverage, safe areas and non-overlapping timing are code checks; semantic line breaks, actual speech pauses, reading speed and the readability of the encoded picture still require actual review.
+- Preserve the true status of each of per-shot visual review, complete normal-speed playback, actual listening and user acceptance. Explicit failures are fixed first, and unfinished items stay pending; an export package, an agent-written record or a user approving one picture cannot back-fill other acceptances.
+- When giving the user a finished video preview or file link, also give an absolute-path link to the folder containing the verified existing video, and include the delivery package folder entry. Keep old versions, and do not describe local packaging as published.

@@ -1,6 +1,6 @@
 # Contributing to Stickman Video Director
 
-[🇺🇸 English](#english) · [🇨🇳 简体中文](#中文)
+[🇺🇸 English](#english) · [🇨🇳 Simplified Chinese](#中文)
 
 <a id="english"></a>
 
@@ -101,28 +101,28 @@ These rules come from how the project already works. Please follow them so your 
 
 <a id="中文"></a>
 
-## 中文
+## Chinese
 
-感谢你的帮助！贡献不一定要写代码：报告问题、建议画风、分享作品、改进文档和翻译都很有价值。
+Thanks for your help! Contributing does not require writing code: reporting problems, suggesting styles, sharing your work, and improving documentation and translations are all valuable.
 
-**参与方式**
+**Ways to contribute**
 
-- 报告问题或安装问题、提出功能建议：[新建 issue](https://github.com/kaomei/stickman-video-director/issues/new/choose)
-- 征集新画风、投稿作品：[Telegram 社区](https://telegram.me/stickmanskill)
-- 修改文档、翻译或代码：提交 pull request。较大的改动请先开 issue 讨论。
+- Report a bug or an installation problem, or suggest a feature: [open an issue](https://github.com/kaomei/stickman-video-director/issues/new/choose)
+- Request a new style or submit your work: [Telegram community](https://telegram.me/stickmanskill)
+- Fix documentation, translations or code: open a pull request. Please open an issue first to discuss larger changes.
 
-**基本规则**
+**Ground rules**
 
-1. 已确认的样片、参考图、提示词及其指纹均有测试检查。只有维护者同意具体改动时才更新。
-2. 保持现有的画风编号（A1–A7、B1–B7）、文件路径、锚点和命令不变。
-3. README 的共用内容改动需同步 `README.md` 与 `docs/i18n/README.*.md`，单个译本的修正只需改对应译本。
-4. 面向用户的改动请同时更新 `docs/CHANGELOG.zh-CN.md`（以中文版为准）和 `docs/CHANGELOG.md`。
-5. 只添加你有权使用的媒体素材，并记录来源、许可和署名。
-6. 不要提交 API 密钥等机密信息。
-7. 技术检查通过不等于视觉验收；影响画面或声音的改动，请说明你实际看过、听过的内容。
+1. Approved samples, reference images, prompts and their fingerprints are all checked by tests. Update them only when the maintainer has agreed to the specific change.
+2. Keep the existing style IDs (A1–A7, B1–B7), file paths, anchors and commands unchanged.
+3. Shared content changes to the READMEs must be synchronized across `README.md` and `docs/i18n/README.*.md`; a correction in a single translation only needs to change that translation.
+4. For user-facing changes, update both `docs/CHANGELOG.zh-CN.md` (the Chinese version is authoritative) and `docs/CHANGELOG.md`.
+5. Only add media assets you have the rights to use, and record their source, license and credit.
+6. Never commit secrets such as API keys.
+7. Passing technical checks is not visual approval; if a change affects the picture or sound, describe what you actually watched and listened to.
 
-**提交 PR**
+**Opening a PR**
 
-- 每个 PR 只做一件事，说明改了什么、为什么改，以及运行了哪些检查。
-- 运行检查的方法见上方英文部分的 "Running the checks"。
-- 贡献内容默认采用本项目的 [MIT 许可证](../LICENSE)。
+- Each PR does one thing: describe what changed, why it changed, and which checks you ran.
+- See "Running the checks" in the English section above for how to run the checks.
+- Contributions are licensed under the project's [MIT License](../LICENSE) by default.

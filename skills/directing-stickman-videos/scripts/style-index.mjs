@@ -1,0 +1,172 @@
+#!/usr/bin/env node
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const INDEX_FILE = path.join(ROOT, 'styles', 'index.json');
+const KINDS = ['references', 'scripts', 'assets', 'examples', 'tests'];
+const ENGINE = {A: 'A · Model Engine', B: 'B · Code Engine'};
+
+const index = JSON.parse(fs.readFileSync(INDEX_FILE, 'utf8'));
+const posix = p => p.split(path.sep).join('/');
+const abs = p => path.join(ROOT, p);
+const cardPath = style => posix(path.join('styles', style.slug, 'STYLE.md'));
+
+function findStyle(query) {
+  const q = String(query).toLowerCase();
+  return index.styles.find(s =>
+    s.id.toLowerCase() === q ||
+    s.slug.toLowerCase() === q ||
+    (s.aliases ?? []).some(a => a.toLowerCase() === q));
+}
+
+function list() {
+  for (const s of index.styles) console.log(`${s.id.padEnd(4)}${s.engine.padEnd(3)}${s.name}  ->  styles/${s.slug}/`);
+  console.log(`\n${index.styles.length} styles. Use: node scripts/style-index.mjs show <ID>`);
+}
+
+function show(query) {
+  const style = findStyle(query);
+  if (!style) throw new Error(`Unknown style: ${query}`);
+  console.log(`${style.id} · ${style.name}`);
+  console.log(`Engine:   ${ENGINE[style.engine] ?? style.engine}`);
+  console.log(`Aliases:  ${(style.aliases ?? []).join(', ') || '-'}`);
+  console.log(`Module:   ${cardPath(style)}`);
+  console.log(`Summary:  ${style.summary}`);
+  console.log(`\nRead first:\n  ${style.entry}`);
+  for (const kind of KINDS) {
+    const own = style[kind] ?? [];
+    if (own.length) console.log(`\n${kind[0].toUpperCase()}${kind.slice(1)}:\n${own.map(p => `  ${p}`).join('\n')}`);
+  }
+  for (const key of style.sharedGroups ?? []) {
+    const group = index.shared[key];
+    if (!group) continue;
+    console.log(`\nShared pack: ${key} — ${group.title}`);
+    for (const kind of KINDS) {
+      const items = group[kind] ?? [];
+      if (items.length) console.log(`  ${kind}:\n${items.map(p => `    ${p}`).join('\n')}`);
+    }
+  }
+}
+
+function walk(dir, recursive) {
+  const out = [];
+  for (const entry of fs.readdirSync(abs(dir), {withFileTypes: true})) {
+    if (entry.name === '__pycache__') continue;
+    const rel = posix(path.join(dir, entry.name));
+    if (entry.isDirectory()) {
+      if (recursive) out.push(...walk(rel, recursive));
+      else out.push(rel);
+    } else out.push(rel);
+  }
+  return out;
+}
+
+function check() {
+  const problems = [];
+  const indexed = new Set();
+  const track = (p, owner) => {
+    indexed.add(p);
+    if (!fs.existsSync(abs(p))) problems.push(`missing path: ${p} (${owner})`);
+  };
+
+  const ids = new Set();
+  const slugs = new Set();
+  for (const style of index.styles) {
+    if (ids.has(style.id)) problems.push(`duplicate id: ${style.id}`);
+    if (slugs.has(style.slug)) problems.push(`duplicate slug: ${style.slug}`);
+    ids.add(style.id);
+    slugs.add(style.slug);
+    track(style.entry, `${style.id} entry`);
+    if (style.preview) track(style.preview, `${style.id} preview`);
+    track(cardPath(style), `${style.id} card`);
+    for (const kind of KINDS) (style[kind] ?? []).forEach(p => track(p, style.id));
+    for (const key of style.sharedGroups ?? []) {
+      if (!index.shared[key]) problems.push(`unknown shared pack: ${key} (${style.id})`);
+    }
+  }
+  for (const [key, group] of Object.entries(index.shared)) {
+    for (const kind of KINDS) (group[kind] ?? []).forEach(p => track(p, `shared:${key}`));
+  }
+
+  const discovered = [
+    ...walk('references', false),
+    ...walk('scripts', false),
+    ...walk('tests', true),
+    ...walk('examples', false),
+    ...walk('assets', false)
+  ];
+  for (const p of discovered) {
+    if (!indexed.has(p)) problems.push(`not indexed: ${p}`);
+  }
+
+  console.log(`styles: ${index.styles.length}, shared packs: ${Object.keys(index.shared).length}, indexed paths: ${indexed.size}`);
+  if (problems.length) {
+    console.log(`\n${problems.length} problem(s):`);
+    for (const p of problems) console.log(`  ${p}`);
+    process.exitCode = 1;
+  } else {
+    console.log('all indexed paths exist and every references/scripts/tests/examples/assets entry is indexed');
+  }
+}
+
+function section(title, items, from) {
+  if (!items.length) return [];
+  return [`## ${title}`, '', ...items.map(p => `- [${p}](${posix(path.relative(from, abs(p)))})`), ''];
+}
+
+function renderCard(style) {
+  const from = path.join(ROOT, 'styles', style.slug);
+  const lines = [
+    `# ${style.id} · ${style.name}`,
+    '',
+    `- Engine: ${ENGINE[style.engine] ?? style.engine}`,
+    `- Aliases: ${(style.aliases ?? []).join(', ') || '-'}`,
+    `- Module: \`styles/${style.slug}/\``,
+    ''
+  ];
+  if (style.preview) lines.push(`![${style.id} preview](${posix(path.relative(from, abs(style.preview)))})`, '');
+  lines.push(style.summary, '');
+  lines.push('> Generated by `node scripts/style-index.mjs cards` from `styles/index.json`. Edit the index, not this file.', '');
+  lines.push(...section('Read first', [style.entry], from));
+  lines.push(...section('Style references', (style.references ?? []).filter(p => p !== style.entry), from));
+  for (const key of style.sharedGroups ?? []) {
+    const group = index.shared[key];
+    if (!group) continue;
+    lines.push(`## Shared pack: ${group.title} (\`${key}\`)`, '');
+    for (const kind of KINDS) {
+      const items = group[kind] ?? [];
+      if (items.length) lines.push(`### ${kind}`, '', ...items.map(p => `- [${p}](${posix(path.relative(from, abs(p)))})`), '');
+    }
+  }
+  lines.push(...section('Scripts', style.scripts ?? [], from));
+  lines.push(...section('Assets', style.assets ?? [], from));
+  lines.push(...section('Examples', style.examples ?? [], from));
+  lines.push(...section('Tests', style.tests ?? [], from));
+  lines.push('## Resolve', '', `\`node scripts/style-index.mjs show ${style.id}\``, '');
+  return lines.join('\n');
+}
+
+function cards() {
+  for (const style of index.styles) {
+    const target = abs(cardPath(style));
+    fs.mkdirSync(path.dirname(target), {recursive: true});
+    fs.writeFileSync(target, renderCard(style));
+    console.log(`wrote ${cardPath(style)}`);
+  }
+}
+
+const [command = 'list', arg] = process.argv.slice(2);
+try {
+  if (command === 'list') list();
+  else if (command === 'show') {
+    if (!arg) throw new Error('Usage: node scripts/style-index.mjs show <ID>');
+    show(arg);
+  } else if (command === 'check') check();
+  else if (command === 'cards') cards();
+  else throw new Error('Usage: node scripts/style-index.mjs <list|show ID|check|cards>');
+} catch (error) {
+  console.error(error.message);
+  process.exitCode = 1;
+}

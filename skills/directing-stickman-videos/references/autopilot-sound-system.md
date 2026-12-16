@@ -19,9 +19,9 @@ Use the existing shot ledger plus a project-local sound/rights manifest. Each cu
 
 Build three **functional layers**, with dialogue/VO kept separately in front:
 
-1. **Place/continuity — 底色环境 (Ambience):** plan an appropriate bed for every scene, including a quiet room's subtle air/clock or outdoor weather. Let it evolve with locations and story state, with clean loops and transitions. A drone is one possible texture, not a requirement. Avoid accidental digital silence; deliberate AUDIO CUT is the explicit exception below.
-2. **Physical/spatial events — 具象动态 (Foley/Action SFX):** consequential Foley, props, devices, offscreen activity or creatures. Infer plausible audible details from the actual setting/action, naming close/medium/distant perspective, material, weight and occlusion. Do not invent an unseen door opening, weapon, extra character or other plot event just to add sound. Synchronize implied details only to an established action or explicitly planned scene.
-3. **Emotional punctuation — 情绪推进 (Impact/Riser/Cut):** design anticipation, surprise, relief, warmth, humor or revelation at meaningful beats. A restrained chime, pause, soft release or removal of sound may serve better than a riser/impact. Establish hierarchy rather than making every sound a climax.
+1. **Place/continuity — Ambient bed (Ambience):** plan an appropriate bed for every scene, including a quiet room's subtle air/clock or outdoor weather. Let it evolve with locations and story state, with clean loops and transitions. A drone is one possible texture, not a requirement. Avoid accidental digital silence; deliberate AUDIO CUT is the explicit exception below.
+2. **Physical/spatial events — Concrete motion (Foley/Action SFX):** consequential Foley, props, devices, offscreen activity or creatures. Infer plausible audible details from the actual setting/action, naming close/medium/distant perspective, material, weight and occlusion. Do not invent an unseen door opening, weapon, extra character or other plot event just to add sound. Synchronize implied details only to an established action or explicitly planned scene.
+3. **Emotional punctuation — Emotional progression (Impact/Riser/Cut):** design anticipation, surprise, relief, warmth, humor or revelation at meaningful beats. A restrained chime, pause, soft release or removal of sound may serve better than a riser/impact. Establish hierarchy rather than making every sound a climax.
 
 These are available roles, **not three tracks that must sound simultaneously throughout**. A layer can be absent when unjustified. Background music is included by default under the [B1–B10 completeness gate](b-delivery-completeness.md); it is not a replacement for Foley/ambience and must not duplicate every impact. Explicit user omissions and motivated short silence follow that gate; failed sourcing or missing tools do not waive music. Adapt the palette to the selected style and story: a cheerful B2 explanation does not acquire drones, zombies or jump scares merely because it uses B mode.
 
@@ -51,13 +51,13 @@ For every B project, save a project-local sound script before acquiring or gener
 Use this format in the user's working language (labels may be translated); it is a production artifact, not a mandatory long message or another approval gate:
 
 ```text
-【本幕环境底色】：地点/时间/空间；底色来源、质感、距离与起伏；有意静默则注明原因。
+[Scene ambience bed]: place/time/space; bed source, texture, distance and fluctuation; if the silence is intentional, state the reason.
 
-[句子/桥段 ID；实际 in–out 或“待配音对齐”] | 【配音方案/参数建议】：角色、已选平台/模型/音色；沿用已确认设置，或注明可选试听方案/不适用。
-(🔊 背景层)：底色保持、变化或跨幕过渡；标明远近、遮挡和淡入淡出。
-(💥 细节层)：动作来源、材质、近/中/远景、同步触发及混音优先级；无必要则写“无新增”。
-(🎭 情绪层)：本节点情绪任务；选择铺垫、轻提示、释放、反差、Riser、Impact、AUDIO CUT 或“不加”。
-📜 【文本内容】：“本句/桥段的原文，不改写。”
+[Sentence/beat ID; actual in–out or "pending narration alignment"] | [Narration plan/parameter suggestion]: character, selected platform/model/voice; reuse the confirmed settings, or note an optional audition option/not applicable.
+(🔊 Background layer): bed maintained, changed or transitioning across scenes; indicate distance, occlusion and fade-in/fade-out.
+(💥 Detail layer): action source, material, close/medium/distant view, sync trigger and mix priority; if unnecessary, write "no additions".
+(🎭 Emotional layer): the emotional task at this beat; choose setup, light hint, release, contrast, Riser, Impact, AUDIO CUT or "none".
+📜 [Text content]: "the original text of this sentence/beat, not rewritten."
 ```
 
 Every added cue must answer **what caused it, where it is, and why this moment needs it**. Connect cue IDs to the sound/rights manifest; describe planned sounds separately from acquired/cleared assets. Emotional labels in this plan are not automatically TTS instructions. Do not repeat an audition for every sentence or send timing/FX directions as spoken text.

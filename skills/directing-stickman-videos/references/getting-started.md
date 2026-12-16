@@ -2,13 +2,13 @@
 
 ## Installation handoff and first invocation
 
-**B9 selection:** honor B9 / 白板图解风 / Whiteboard Animation directly and load [its guide](b9-live-sketch.md), [acceptance](b9-live-sketch-acceptance.md) and [approved references](../assets/b9/reference-index.json). It uses project-local code to author editable strokes; do not advertise a shared `--style B9` command or a portable generic renderer. Reuse supplied choices and explain specific execution gaps without redirecting to B1 or requiring an extra test-film approval.
+**B9 selection:** honor B9 / Whiteboard Animation directly and load [its guide](b9-live-sketch.md), [acceptance](b9-live-sketch-acceptance.md) and [approved references](../assets/b9/reference-index.json). It uses project-local code to author editable strokes; do not advertise a shared `--style B9` command or a portable generic renderer. Reuse supplied choices and explain specific execution gaps without redirecting to B1 or requiring an extra test-film approval.
 
 **B9 scope:** use the established V29/V30 effect and B9's internal process calibration plus independent six-gate review within the authorized work. Do not add another mandatory sample-approval stage or run the shared `approve` command. Reuse valid approvals and accepted assets for a local revision; review its affected range and joins. The sample-first steps below apply to the other B styles. Script, scope and cost changes still need their corresponding authorization.
 
-**B8 selection:** when the user names [B8 · 希腊神话风](b8-greek-mythology.md), honor it directly and load its [approved default standard](b8-approved-standard.md) plus bundled drawing/motion references. Do not send the user back to a catalog, ask them to restate the drawing style, or fall back to B1. Its [installed workflow](b8-installed-workflow.md) provides shared `init --style B8`, a dedicated whole-cel renderer, a portable approved replay, drawing prompts and proposal/keypose boards. Author and review story-specific artwork; bundled examples do not approve a new story. Confirm the story/cast/shot proposal, reusing known choices and valid approvals. This does not change any other style.
+**B8 selection:** when the user names [B8 · Greek Mythology](b8-greek-mythology.md), honor it directly and load its [approved default standard](b8-approved-standard.md) plus bundled drawing/motion references. Do not send the user back to a catalog, ask them to restate the drawing style, or fall back to B1. Its [installed workflow](b8-installed-workflow.md) provides shared `init --style B8`, a dedicated whole-cel renderer, a portable approved replay, drawing prompts and proposal/keypose boards. Author and review story-specific artwork; bundled examples do not approve a new story. Confirm the story/cast/shot proposal, reusing known choices and valid approvals. This does not change any other style.
 
-**B10 selection:** honor B10 / 生活哲思风 / Slice-of-Life directly. Read [production](b10-scene-storytelling.md), [installed execution](b10-installed-workflow.md), [acceptance](b10-scene-storytelling-acceptance.md) and [two-palette references](../assets/b10/reference-index.json). Reuse the user’s palette/ratio/brief choices; if palette is unspecified choose by story and state it. Do not add a default narrator, redirect to B1 or claim shared `--style B10` support. New output requires its own complete picture/caption/audio review; historical sample approvals keep their exact scope.
+**B10 selection:** honor B10 / Slice-of-Life directly. Read [production](b10-scene-storytelling.md), [installed execution](b10-installed-workflow.md), [acceptance](b10-scene-storytelling-acceptance.md) and [two-palette references](../assets/b10/reference-index.json). Reuse the user’s palette/ratio/brief choices; if palette is unspecified choose by story and state it. Do not add a default narrator, redirect to B1 or claim shared `--style B10` support. New output requires its own complete picture/caption/audio review; historical sample approvals keep their exact scope.
 
 If installation fails while cloning the repository, follow [installation troubleshooting](installation-troubleshooting.md) before continuing the handoff.
 
@@ -46,57 +46,57 @@ For example, English guidance links to [Model Engine styles and samples](https:/
 
 Adapt this Chinese example to the actual environment and installation status:
 
-### 欢迎使用火柴人视频 Skill
+### Welcome to the Stickman Video Skill
 
-给我一个话题、需求、文章链接或故事脚本，就可以开始。**不用先写好完整文案**，我会帮你整理内容，再按你选的模式往下做。一次安装即可使用下面两种模式。
+Give me a topic, a requirement, an article link or a story script, and we can start. **You do not need a finished script first**; I will help you organize the content and then continue in the mode you choose. One installation gives you both modes below.
 
-告诉我你想做什么，我会在聊天里展示画风和各自适合的题材。选好后回复编号（如 **A3** 或 **B1**）即可。想看完整样片，可以打开[模型引擎画风一览](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md#a-styles)或[代码引擎画风一览](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md#b-styles)。
+Tell me what you want to make and I will show the styles and their suitable topics in chat. Once you have chosen, just reply with the ID (for example **A3** or **B1**). To see the full samples, open the [Model Engine style list](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md#a-styles) or the [Code Engine style list](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md#b-styles).
 
-#### A · Model Engine（模型引擎）：分镜与提示词，或由 Agent 连续制作
+#### A · Model Engine: storyboards and prompts, or continuous production by the Agent
 
-- **适合做什么**：TikTok / Shorts、反转短剧、需要人物互动和具体动作的故事；可以先做 30 秒，也适合 1～3 分钟短片。
-- **你会拿到什么**：普通聊天交付故事提案、画面分镜和可独立使用的逐段提示词；具备工具的 Agent 还可继续制作完整视频，交付本地预览。
-- **需要准备什么**：普通聊天只拿分镜和提示词，无需配置生成工具。Agent 自动制作默认用内置浏览器打开 Google Flow，现有 A 样片来自 Flow；需要浏览器操作、文件与剪辑能力，以及已登录且有可用额度的 Flow 账号。我会先检查已有配置与授权，缺少什么就明确说明。
-- **怎么进行**：确认故事、画风、比例、时长和声音需求 → 确认分镜方案 → 拿到独立提示词。生成素材与剪辑镜头分开安排，素材长短按剧情和模型能力选择，可拆剪拼接，保留你要求的成片时长。你可以自行生成，也可以让我用内置浏览器操作 Flow，先以所选模型可用的最低分辨率做少量代表片段测试。效果满意、想继续出片时，再确认成片分辨率、总积分上限与执行范围，随后连续完成生成、针对性返修、剪辑、字幕、声音和本地预览，不用逐段提醒。
+- **What it suits**: TikTok / Shorts, twist shorts, and stories that need character interaction and specific actions; start with 30 seconds, and it also suits 1–3 minute shorts.
+- **What you get**: in an ordinary chat you receive the story proposal, the visual storyboard and independently usable per-segment prompts; an Agent with the right tools can also continue to produce the complete video and deliver a local preview.
+- **What you need**: an ordinary chat only needs the storyboard and prompts, with no generation tools configured. Agent automatic production opens Google Flow in the built-in browser by default, and the existing A samples come from Flow; it needs browser operation, file and editing capability, and a logged-in Flow account with available quota. I will check the existing configuration and authorization first and state clearly anything that is missing.
+- **How it works**: confirm the story, style, ratio, duration and sound needs → confirm the storyboard plan → receive the independent prompts. Generated footage and edited shots are arranged separately; footage length is chosen by the story and the model's capability, and it can be cut and joined while preserving the finished-video duration you asked for. You can generate it yourself, or let me operate Flow in the built-in browser and first run a small number of representative clip tests at the lowest resolution the chosen model supports. When you are satisfied and want to continue to a finished video, confirm the finished-video resolution, the total credit cap and the execution scope; after that I will continuously complete generation, targeted repair, editing, captions, sound and the local preview, without reminders for each segment.
 
-**可选：先定人物，再做分镜。** 想让人物更一致，或做专属形象的视频，可以先设计符合所选画风的火柴人，确认三视图（正面、侧面、背面）。已有确认的角色参考图可直接复用，不需要定制时可跳过。生成每段视频时，在支持参考图的工具中都附上已确认的角色图；参考图是额外辅助，不替代原有提示词，也不改变画风规则，最终仍需检查各段人物是否一致。
+**Optional: define the character first, then make the storyboard.** If you want more consistent characters, or a video with a dedicated look, you can first design a stickman that matches the selected style and confirm the three views (front, side, back). An already confirmed character reference image can be reused directly, and you can skip this when you do not need a custom character. When generating each clip, attach the confirmed character image in any tool that supports reference images; the reference image is extra support, it does not replace the original prompt and does not change the style rules, and you still need to check that the character stays consistent across segments.
 
-可以直接这样说：
-
-```text
-使用模型引擎/A模式，把下面的话题、文案或需求做成火柴人视频：
-[填写话题、粘贴文案，也可以直接描述需求]
-需求：横屏 16:9，采用 A3「史前洞穴风」，先做 30 秒。
-先给我导演提案，确认后再输出逐段视频提示词。
-```
-
-如需专属角色，可以再补一句：“先帮我设计符合所选画风的火柴人，确认三视图，再给分镜提示词。”
-
-拿到提示词后，如需继续制作，可以说：“请用内置浏览器打开 Google Flow，检查当前模型、登录与额度，先用该模型可用的最低分辨率做少量代表片段测试，说明测试范围和预计消耗，等我确认后再生成。测试满意后，再和我确认成片分辨率、含返修的总积分上限与执行范围，然后连续制作到完整成片和本地预览。”已有明确授权时直接沿用，不重复询问；不需要代操作时，独立提示词包就是完整交付。
-
-#### B · 全自动模式：确认样片后，自动做完整视频
-
-- **适合做什么**：YouTube 知识讲解、产品宣传、故事解说和连续故事短剧；可以先试 20 秒，再做 5～10 分钟或更长的内容，不用逐段手动拼装。
-- **你会拿到什么**：配好旁白、字幕、微动画和音效的完整 MP4 视频，以及字幕文件。画面以插画、重点文字和微动画配合讲述。
-- **需要准备什么**：在 Codex、Claude Code 等能操作文件、执行命令的环境中使用；还需要可用的生图、配音服务，以及把素材合成视频的本地工具。我会先检查已有配置，只带你补缺少的部分。
-- **怎么进行**：给内容和需求 → 检查配置 → 确认脚本、画风和声音 → 看约 20 秒有声样片 → 确认后自动制作整片 → 拿到视频文件。
-
-两种模式都可在**你确认成片满意后**，选择继续制作匹配当前画风的封面、标题、简介与置顶评论；也可以直接结束。不需要重新选模式或复制一套提示词；可用的生图工具与费用会另行确认，发布账号不会被自动操作。
-
-可以直接这样说：
+You can say it directly like this:
 
 ```text
-使用全自动模式/B模式，把这篇文章做成适合 YouTube 的 5 分钟宣传视频。
-横屏 16:9，用 B1「极简手绘风」，英文旁白，配好字幕和音效。
-先帮我检查生图、配音和视频合成配置，再给我脚本与 20 秒有声样片。
-文章链接：[粘贴链接]
+Use Model Engine / A mode to turn the topic, copy or requirement below into a stickman video:
+[fill in the topic, paste the copy, or describe the requirement directly]
+Requirement: landscape 16:9, use A3 "Prehistoric Cave", start with 30 seconds.
+Give me the director's proposal first, and output the per-segment video prompts after I confirm.
 ```
 
-#### 现在怎么开始？
+If you need a dedicated character, you can add one more sentence: "First help me design a stickman that matches the selected style, confirm the three views, and then give me the storyboard prompts."
 
-直接发来**内容＋想拿到的结果**就行，例如：“我想做一个介绍这个工具的 YouTube 视频，希望自动拿到完整成片。”也可以补充时长、横竖屏、画风、语言和音色；没想好的部分，我会接着引导，不需要一次填完所有选项。A 模式的旁白和声音设计沿用原有规则；B 模式按所选画风配置字幕和配音，B1 默认英语和 Google Gemini 的 Bodi 音色，你也可以指定其他语言、平台或音色。不同 B 画风可以有各自的默认配置，但都会配好旁白和字幕。
+After you have the prompts, if you want me to continue production you can say: "Please open Google Flow in the built-in browser, check the current model, login and quota, first run a small number of representative clip tests at the lowest resolution that model supports, state the test scope and expected consumption, and generate only after I confirm. When the test is satisfactory, confirm the finished-video resolution, the total credit cap including repairs and the execution scope with me, then continue production through to the complete finished video and local preview." When explicit authorization already exists, reuse it without asking again; when you do not need me to operate on your behalf, the independent prompt package is the complete deliverable.
 
-如果工具还没配好，可以先说：**“我想用全自动模式，但不知道怎么配置，先帮我检查。”** 我会说明哪些能用了、哪些还缺，以及具体怎么补；涉及收费的生成会先说明，不会因为安装好了就直接开始付费制作。
+#### B · Autopilot: after the sample is confirmed, automatically make the complete video
+
+- **What it suits**: YouTube knowledge explainers, product promotion, story narration and continuous story dramas; try 20 seconds first, then make 5–10 minutes or longer, without manual segment-by-segment assembly.
+- **What you get**: a complete MP4 video with narration, captions, micro-animation and sound effects already mixed, plus a subtitle file. The picture supports the narration with illustrations, key text and micro-animation.
+- **What you need**: use it in an environment such as Codex or Claude Code that can operate files and run commands; you also need available image-generation and narration services, plus local tools that composite assets into video. I will check the existing configuration first and only take you through the parts that are missing.
+- **How it works**: give the content and requirements → check the configuration → confirm the script, style and sound → watch an approximately 20-second sample with sound → after confirmation, automatically produce the whole film → receive the video file.
+
+In both modes, **after you confirm that you are satisfied with the finished video**, you can choose to continue with a cover, title, description and pinned comment that match the current style; you can also simply stop. There is no need to choose a mode again or copy a set of prompts; the available image-generation tool and its cost are confirmed separately, and the publishing account is never operated automatically.
+
+You can say it directly like this:
+
+```text
+Use Autopilot / B mode to turn this article into a 5-minute promotional video for YouTube.
+Landscape 16:9, use B1 "Minimal Hand-Drawn", English narration, with captions and sound effects.
+First check the image-generation, narration and video-compositing configuration for me, then give me the script and a 20-second sample with sound.
+Article link: [paste the link]
+```
+
+#### How do I start now?
+
+Just send the **content plus the result you want**, for example: "I want to make a YouTube video introducing this tool, and I want to get the complete finished video automatically." You can also add the duration, landscape or portrait, style, language and voice; for the parts you have not decided, I will guide you next, and you do not need to fill in every option at once. A mode's narration and sound design follow the existing rules; B mode configures captions and narration according to the selected style, and B1 defaults to English and Google Gemini's Bodi voice, though you can specify another language, platform or voice. Different B styles can have their own defaults, but all of them come with narration and captions.
+
+If the tools are not configured yet, you can say first: **"I want to use Autopilot, but I do not know how to configure it; check it for me first."** I will explain what already works, what is still missing and exactly how to fill the gap; paid generation will be explained first, and installing the Skill will never start paid production on its own.
 
 ### Adapt instead of replaying the README
 
@@ -106,23 +106,23 @@ If the user has a creation brief but has not chosen a style, use the [chat style
 
 After a real stage completes, or when something blocks it, give a compact update in the conversation language. Usually use three short lines, adapted to the situation:
 
-- **已完成**：the concrete output or check, with its link/path when useful. Distinguish checked, user-approved and still unverified.
-- **还缺什么**：only the actual missing input, configuration, permission or acceptance; say "无" if there is none. Group missing choices in one concise question. Do not invent blockers to fill the format.
-- **下一步**：state what the assistant will do next and, only if needed, exactly what the user must supply or confirm. Give a useful reply example when it saves effort.
+- **Done**: the concrete output or check, with its link/path when useful. Distinguish checked, user-approved and still unverified.
+- **Still missing**: only the actual missing input, configuration, permission or acceptance; say "none" if there is none. Group missing choices in one concise question. Do not invent blockers to fill the format.
+- **Next step**: state what the assistant will do next and, only if needed, exactly what the user must supply or confirm. Give a useful reply example when it saves effort.
 
-Make these lines useful to a beginner: identify the missing item's role, who will handle it and the smallest concrete action. "配音未配置，请配置后继续" is not enough. After checking the selected service, explain its actual supported connection/login or environment-variable setup, and show how to report completion without asking for secret values. Do not invent account screens, commands, service availability or check results. If multiple things are missing, show the checklist but lead with one actionable next step; expand details when the user reaches it rather than dumping every setup manual at once.
+Make these lines useful to a beginner: identify the missing item's role, who will handle it and the smallest concrete action. "Narration is not configured; please configure it and continue" is not enough. After checking the selected service, explain its actual supported connection/login or environment-variable setup, and show how to report completion without asking for secret values. Do not invent account screens, commands, service availability or check results. If multiple things are missing, show the checklist but lead with one actionable next step; expand details when the user reaches it rather than dumping every setup manual at once.
 
 For example, after a real preview is ready, link it and give an explicit review handoff rather than merely saying "waiting for confirmation":
 
-> 已完成：约 20 秒有声样片已生成，已检查画面、字幕和音效轨；[播放样片]应替换为真实文件链接。
-> 还缺什么：请你观看并试听，确认人物和画风、配音、字幕与切镜节奏是否合适。
-> 下一步：需要调整，直接说哪处不对；满意后，可以回复“这版样片通过”。我会结合此前授权和已说明的费用确认能否继续整片，不需要你逐段拼装。
+> Done: the approximately 20-second sample with sound has been generated, and the picture, caption and sound-effect tracks have been checked; [play the sample] should be replaced with the real file link.
+> Still missing: please watch and listen to it, and confirm whether the characters and style, narration, captions and cut rhythm are suitable.
+> Next step: if something needs adjusting, just say what is wrong; if you are satisfied, you can reply "this sample is approved". I will combine the earlier authorization and the costs already explained to confirm whether the whole film can continue, and you do not need to assemble it segment by segment.
 
 The example is not a canned claim: report only checks actually completed, insert the real playable file, and separately disclose any remaining full-production cost/authorization. A sample's user approval does not fill a missing cost approval.
 
 These are stage handoffs, not per-command logs or recurring reminders. When no user action is needed and the next step is authorized, continue doing it in the same turn. Stop only at the mode's existing approval gates or a genuine blocker. Do not ask permission again for every scene, file or command. At an approval gate, name what is being approved; a generic "continue" must not silently become approval of an unseen sample or new costs.
 
-## A · Model Engine（模型引擎） handoffs
+## A · Model Engine handoffs
 
 For sound planning, apply the [independent A audio timeline and listening contract](a-audio-timeline-and-review.md); for joins, apply [action and camera continuity](a-production-and-review.md#action-and-camera-continuity), including insert entry and return.
 
@@ -154,7 +154,7 @@ For a short single shot in the look of Sample 1, start with the [A5 text-only pr
 
 For general A5 / Style 5 / Historical Cartoon work with recurring characters, proactively give this recommendation before planning, even if the user has not asked about consistency. Use the conversation language. For example:
 
-> 使用 A5 时，建议你先自行生成人物三视图（正面、侧面、背面），确认满意后，再做视频。在支持参考图的视频工具里，生成每段视频时，都把角色参考图和该段完整分镜提示词一起提交。只靠文字提示词，人物一致性可能不够稳定；参考图有助于保持形象，但不能保证完全一致。已有满意的角色图可以直接复用。
+> When using A5, I recommend generating the character's three views (front, side, back) yourself first and confirming that you are satisfied before making the video. In a video tool that supports reference images, submit the character reference image together with that clip's complete storyboard prompt every time you generate a clip. With text prompts alone, character consistency may not be stable enough; a reference image helps keep the look but cannot guarantee complete consistency. An existing character image you are happy with can be reused directly.
 
 Explain that this is recommended, not a new mandatory setup or approval gate. If the user prefers text-only or skips character design, briefly acknowledge the consistency limitation and continue the existing Model Engine workflow. Once this choice is known, do not repeatedly ask or repeat the warning at every clip. Suggest three views again only for a new character or a material design change.
 
@@ -186,9 +186,9 @@ Run the documented local `doctor` check and inspect the user's chosen image and 
 
 State the smallest next fix, not just "configuration failed" or a raw terminal dump. For example:
 
-> 已完成：本地合成工具检查通过，已确认横屏 16:9 和 B1 极简手绘风。
-> 还缺什么：可用生图工具尚未确认；所选配音服务的模型访问和额度还未验证。
-> 下一步：先检查当前 Agent 可用的生图工具和所选配音路径，缺少配置再补齐。案例配音不要求照搬，暂不调用付费生成，脚本可以先继续准备。
+> Done: the local compositing tools passed the check, and landscape 16:9 and B1 Minimal Hand-Drawn are confirmed.
+> Still missing: an available image-generation tool is not yet confirmed; model access and quota for the selected narration service are not yet verified.
+> Next step: first check the image-generation tools available to the current Agent and the selected narration route, and fill in any missing configuration. The sample narration does not have to be copied, no paid generation is called yet, and the script can keep being prepared.
 
 If the host cannot read/write files or execute commands, explain that Autopilot cannot render here and offer a compatible environment or Director mode. Do not silently switch modes or call a prompt package a finished film.
 
@@ -216,4 +216,4 @@ Deliver MP4, subtitle sidecars and project/checkpoint paths with a short verific
 
 For both modes, apply [Thumbnail & Publishing Kit](thumbnail-publishing-kit.md) after the user confirms the final video, or when they explicitly request packaging. Offer it once in the conversation language, unless already accepted, declined or deferred. Do not offer it merely because a proposal, A prompt package or B sample was approved, or a render passed technical checks. For A self-generation, the external edit is complete only when the user says so; request the final cut/timeline only if needed for the requested checks or timestamps, not to make the optional offer. For A Agent production, likewise wait for user acceptance of the delivered final video; prompt or trial approval is not final-film acceptance. For B, delivery of an MP4 is not final user acceptance.
 
-Use a short handoff such as: “这版视频确认没问题了。要不要顺便生成匹配当前画风的封面，以及标题、简介、置顶评论和发布前检查清单？” If the user explicitly requests packaging earlier, use the approved script for drafts and mark final-cut-dependent items pending. Skipping ends the task normally and never withholds the video. Keep all production, revision and cost approvals unchanged.
+Use a short handoff such as: “This version of the video is confirmed with no problems. Shall I also generate a cover that matches the current style, along with the title, description, pinned comment and pre-publication checklist?” If the user explicitly requests packaging earlier, use the approved script for drafts and mark final-cut-dependent items pending. Skipping ends the task normally and never withholds the video. Keep all production, revision and cost approvals unchanged.

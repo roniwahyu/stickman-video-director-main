@@ -1,92 +1,92 @@
-# B8 已认可默认标准：选一次 B8 就沿用
+# B8 Approved Default Standard: choose B8 once and keep it
 
-本标准属于现有 `directing-stickman-videos` 的 B8 路线。用户选 B8 后自动采用下列画风和制作方法；不再询问是否使用这套画风，不让用户反复指出同类错误。新的故事、角色身份与分镜仍按[导演提案板](b8-director-proposal-board.md)确认；沿用有效批准，不为固定画风另开审批。明确的用户改风格指令优先。
+This standard belongs to the B8 route of the existing `directing-stickman-videos`. Once the user selects B8, the following style and production method apply automatically; do not ask again whether to use this style, and do not make the user repeatedly point out the same kind of mistake. New stories, character identities and storyboards are still confirmed through the [Director Proposal Board](b8-director-proposal-board.md); reuse valid approvals and do not open a separate approval for a fixed style. An explicit user instruction to change style takes priority.
 
-## 开工先看实际基准
+## Look at the actual baseline before starting
 
-基准包：`assets/b8/approved-midas-r3-v1/`，路径相对于 Skill 根目录。
+Baseline pack: `assets/b8/approved-midas-r3-v1/`, path relative to the Skill root directory.
 
-- [已认可 20 秒试片](../assets/b8/approved-midas-r3-v1/midas-b8-r3-full-v1.mp4)：看实际时间中的接触、变化、反应、切镜与停顿。
-- [人物画风板](../assets/b8/approved-midas-r3-v1/character-style-board.jpg)：看全身、前后视角、表情与手腕的共同画法。
-- [实际编码逐镜板](../assets/b8/approved-midas-r3-v1/shot-language-board.jpg)及[接触过程板](../assets/b8/approved-midas-r3-v1/contact-sequence-board.jpg)：查看景别、场景、接触阶段与结果。
-- [Midas 原生竖屏 V5 实片](../assets/b8/approved-midas-r3-v1/midas-b8-portrait-v5.mp4)：查看目标为 9:16 时的可见动作、全身反应、饮酒手臂方向与共同空间运动。
-- 竖屏实片抽帧的[开场接触板](../assets/b8/approved-midas-r3-v1/portrait-opening-contact-board.jpg)、[全身构图板](../assets/b8/approved-midas-r3-v1/portrait-fullbody-board.jpg)及[手臂方向板](../assets/b8/approved-midas-r3-v1/portrait-arm-direction-board.jpg)：与完整视频一起看，不以板图替代运动检查。
-- [指纹与反馈范围](../assets/b8/approved-midas-r3-v1/reference-manifest.json)：本版本原片 SHA-256 为 `30a056a2c8c6aead01a0ef295eefaa475781f4421265df32e28d177a3dbc15de`。
-- **奥林匹斯众神火柴人标准人设与三视图包（原版 B 档着装火柴人，`assets/b8/olympian-pantheon-v1/`）**：
-  - [众神火柴人总览板](../assets/b8/olympian-pantheon-v1/olympian-pantheon-board.jpg)（头+发须约占身高 `36%–38%`、简化白面具脸、赛璐珞雕塑发须、差异化无袖及膝希腊长袍、原生单笔黑细线火柴人四肢与小白圆手，杜绝白肉管卡通手脚与头重脚轻拼接感）
-  - **宙斯 Zeus**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/zeus-palace-sheet.jpg) · [纯底三态动作板](../assets/b8/olympian-pantheon-v1/zeus-action-sheet.jpg)
-  - **海神波塞冬 Poseidon**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/poseidon-palace-sheet.jpg) · [纯底双态设定板](../assets/b8/olympian-pantheon-v1/poseidon-states-sheet.jpg)
-  - **冥王哈迪斯 Hades**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/hades-palace-sheet.jpg) · [纯底正/3/4/背完整三视图](../assets/b8/olympian-pantheon-v1/hades-turnaround-3view.jpg)
-  - **雅典娜 Athena**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/athena-palace-sheet.jpg) · [资产指纹清单](../assets/b8/olympian-pantheon-v1/pantheon-manifest.json)
-  - 凡制作希腊诸神新故事，**必须先对齐/建立该 B 档着装火柴人多视角设定图（Front / 3/4 / Back）**，再以此为 `--reference` 生成整姿连贯火柴人动作片（`whole_pose: true`），严禁退化为 C 档粗白肉管四肢或生硬代码直线拼接。
+- [Approved 20-second test film](../assets/b8/approved-midas-r3-v1/midas-b8-r3-full-v1.mp4): watch contact, change, reaction, cuts and pauses in actual time.
+- [Character style board](../assets/b8/approved-midas-r3-v1/character-style-board.jpg): look at the shared drawing approach for full body, front and back views, expressions and wrists.
+- [Actual encoded per-shot board](../assets/b8/approved-midas-r3-v1/shot-language-board.jpg) and [contact sequence board](../assets/b8/approved-midas-r3-v1/contact-sequence-board.jpg): check shot sizes, scenes, contact phases and results.
+- [Midas native portrait V5 actual film](../assets/b8/approved-midas-r3-v1/midas-b8-portrait-v5.mp4): check visible action, full-body reaction, drinking arm direction and shared spatial motion when the target is 9:16.
+- [Opening contact board](../assets/b8/approved-midas-r3-v1/portrait-opening-contact-board.jpg), [full-body composition board](../assets/b8/approved-midas-r3-v1/portrait-fullbody-board.jpg) and [arm direction board](../assets/b8/approved-midas-r3-v1/portrait-arm-direction-board.jpg) extracted from the portrait film: view them together with the complete video; board images do not replace motion checks.
+- [Fingerprints and feedback scope](../assets/b8/approved-midas-r3-v1/reference-manifest.json): this version's source film SHA-256 is `30a056a2c8c6aead01a0ef295eefaa475781f4421265df32e28d177a3dbc15de`.
+- **Olympian pantheon stickman standard character design and three-view pack (original B-tier costumed stickman, `assets/b8/olympian-pantheon-v1/`)**:
+  - [Pantheon stickman overview board](../assets/b8/olympian-pantheon-v1/olympian-pantheon-board.jpg) (head + hair/beard about `36%–38%` of body height, simplified white mask face, cel-shaded sculpted hair and beard, differentiated sleeveless knee-length Greek robes, native single-stroke thin black line stickman limbs and small white round hands; eliminate white flesh-tube cartoon hands and feet and the top-heavy stitched look)
+  - **Zeus**: [palace FRONT/3/4 design sheet](../assets/b8/olympian-pantheon-v1/zeus-palace-sheet.jpg) · [plain-background three-state action sheet](../assets/b8/olympian-pantheon-v1/zeus-action-sheet.jpg)
+  - **Poseidon, god of the sea**: [palace FRONT/3/4 design sheet](../assets/b8/olympian-pantheon-v1/poseidon-palace-sheet.jpg) · [plain-background two-state design sheet](../assets/b8/olympian-pantheon-v1/poseidon-states-sheet.jpg)
+  - **Hades, lord of the underworld**: [palace FRONT/3/4 design sheet](../assets/b8/olympian-pantheon-v1/hades-palace-sheet.jpg) · [plain-background front/3-4/back complete three-view](../assets/b8/olympian-pantheon-v1/hades-turnaround-3view.jpg)
+  - **Athena**: [palace FRONT/3/4 design sheet](../assets/b8/olympian-pantheon-v1/athena-palace-sheet.jpg) · [asset fingerprint manifest](../assets/b8/olympian-pantheon-v1/pantheon-manifest.json)
+  - For any new story about the Greek gods, you **must first align with / build that B-tier costumed stickman multi-view design sheet (Front / 3/4 / Back)**, then use it as `--reference` to generate whole-pose coherent stickman action films (`whole_pose: true`); never degrade into C-tier thick white flesh-tube limbs or stiff code straight-line stitching.
 
-从 Skill 根目录执行 `node scripts/check-b8-reference-pack.mjs` 核验基准包，随后必须查看图片和运动；hash 通过不代表已经看过或审美达标。不能只读这份文字、另找随机希腊插画替代实际参考。参考包记录视觉基准；另附可独立复现的 Midas 场景包、面向新故事的整张 cel 分层运行时和 [安装后默认流程](b8-installed-workflow.md)。运行入口和批准记录按该流程核实。
+From the Skill root directory run `node scripts/check-b8-reference-pack.mjs` to verify the baseline pack, then you must actually look at the images and motion; a passing hash does not mean you have looked or that the aesthetics are acceptable. Do not only read this text and find random Greek illustrations to replace the actual references. The reference pack records the visual baseline; it also ships an independently reproducible Midas scene pack, a whole-cel layered runtime for new stories, and the [installed default workflow](b8-installed-workflow.md). Verify runtime entry points and approval records per that workflow.
 
-## 从已确认样片反推制作标准
+## Production standard reverse-engineered from the approved sample
 
-用户已认可的具体版本直接定义 B8 的默认视觉目标。当前横屏以 Midas R3 full v1 为准，竖屏以 Midas V5 为准，按下列真实证据提取可迁移的画法与导演方法；不以文件较新、版本号较大或技术通过替代用户反馈。后续明确认可的修订只更新对应维度与范围，保留不受影响的标准。
+The specific versions the user has approved directly define B8's default visual target. Currently landscape is governed by Midas R3 full v1 and portrait by Midas V5; extract transferable drawing and directing methods from the real evidence below; do not substitute newer files, bigger version numbers or passing technical checks for user feedback. Later explicitly approved revisions only update the corresponding dimension and scope, keeping unaffected standards.
 
-| 已确认样片中的证据 | 新作品自动采用的方法 | 交给用户前对照的表现 |
+| Evidence in the approved sample | Method automatically adopted by new works | Performance to check before handing to the user |
 |---|---|---|
-| [人物画风板](../assets/b8/approved-midas-r3-v1/character-style-board.jpg)：全身、正反面、表情与接触手 | 深棕轮廓、成组赛璐璐明暗与绘画纹理；有表情的卡通脸、简化细肢、紧凑圆手和自然窄腕。每个角色绘图都实际附共同参考和自己的身份参考 | 所有人属于同一画风；每个角色保留自己的身份和已确认比例，跨景别的脸、手、肤色、服饰一致 |
-| [逐镜板](../assets/b8/approved-midas-r3-v1/shot-language-board.jpg)：花园、宫内、宴厅与柱廊 | 环境按前中后景分层，光线有方向、材质有纹理、主体与环境清楚分离；依故事改变空间和色彩 | 景别与场景有信息和空间关系，画面具有参考的层次；不靠全片统一金色滤镜替代质感 |
-| 横屏 0–4.65 秒：环境建立→触叶细节→表情反应→金枝结果 | 按信息组织全景、接触插镜、结果与人物反应，运镜有目的且能收稳，表情和道具状态承担动作 | 每次切镜推进信息或情绪；接触、变化、结果与反应可读，避免重复同一桌边伸指 |
-| 横屏 0.70–2.10、4.65–5.85、9.20–10.05 秒的接触过程 | 预绘完整掌—腕—前臂或完整持物人物，代码编排姿势、遮挡与接触起点的材质变化；复杂移动用合理切镜连接 | 首次接触时机、腕肘归属、支撑与材质传播成立；省略移动仍保持物体身份、持有者和结果连续 |
-| [竖屏 V5 开场板](../assets/b8/approved-midas-r3-v1/portrait-opening-contact-board.jpg)：0–0.70 秒建立镜与之后的叶片插镜 | 固定镜头保持空间稳定；有机位运动时按共同空间变换独立层，局部风动使用有支点的独立叶片层 | 地面、人物脚底与物体配准；背景和树叶不因单独滑动底图而漂移 |
-| [竖屏全身板](../assets/b8/approved-midas-r3-v1/portrait-fullbody-board.jpg)与[手臂方向板](../assets/b8/approved-midas-r3-v1/portrait-arm-direction-board.jpg) | 从构图与原画阶段原生设计 9:16；全身镜画全、接触特写保留必要信息，手臂按身体自身左右设计 | 不露半身素材平底，全身头脚与字幕留位完整；饮酒等近景的手、腕、肘能自然回接同一身体 |
+| [Character style board](../assets/b8/approved-midas-r3-v1/character-style-board.jpg): full body, front and back, expressions and contacting hands | Dark-brown contours, grouped cel shading with painterly texture; expressive cartoon faces, simplified thin limbs, compact rounded hands and naturally narrow wrists. Every character drawing actually attaches the shared reference and its own identity reference | Everyone belongs to the same style; each character keeps its own identity and confirmed proportions, with face, hands, skin tone and costume consistent across shot sizes |
+| [Per-shot board](../assets/b8/approved-midas-r3-v1/shot-language-board.jpg): garden, palace interior, banquet hall and colonnade | Environments are layered into foreground, middle ground and background, light has direction, materials have texture, and subject and environment are clearly separated; change space and color according to the story | Shot size and scene carry information and spatial relationships, and the picture has the reference's layering; do not rely on a uniform gold filter over the whole film to replace texture |
+| Landscape 0–4.65 s: environment establishing → leaf-touch detail → expression reaction → golden branch result | Organize wide shots, contact inserts, results and character reactions by information; camera moves have purpose and can settle; expressions and prop states carry the action | Every cut advances information or emotion; contact, change, result and reaction are readable, avoiding repeated reaching of a finger at the same table |
+| Contact process at landscape 0.70–2.10, 4.65–5.85, 9.20–10.05 s | Pre-draw the complete palm–wrist–forearm or the complete character holding the object, and let code choreograph pose, occlusion and the material change at the contact start; connect complex movement with reasonable cuts | First-contact timing, wrist and elbow ownership, support and material propagation hold up; elided movement still keeps object identity, holder and result continuous |
+| [Portrait V5 opening board](../assets/b8/approved-midas-r3-v1/portrait-opening-contact-board.jpg): the 0–0.70 s establishing shot and the later leaf insert | A fixed shot keeps space stable; when there is camera position motion, transform independent layers by the shared space, and use an independent leaf layer with a pivot for local wind motion | Ground, character feet and objects are registered; background and foliage do not drift because the base image was slid on its own |
+| [Portrait full-body board](../assets/b8/approved-midas-r3-v1/portrait-fullbody-board.jpg) and [arm direction board](../assets/b8/approved-midas-r3-v1/portrait-arm-direction-board.jpg) | Design 9:16 natively from the composition and original-drawing stage; draw full-body shots in full, keep necessary information in contact close-ups, and design arms by the body's own left and right | No flat bottom of half-body assets shows; full-body head, feet and caption space are complete; hands, wrists and elbows in close-ups such as drinking reconnect naturally to the same body |
 
-这些方法从现在起就是默认要求，建立与采用标准无需另做一支新故事测试片。新题材、角色与场景在当前作品已有的提案、关键姿势和获准短动画中直接对照；沿用有效批准，不增加画风确认或额外试片审批。代理先修复偏离样片的局部再展示，不让用户反复重述同一标准。当前作品的实际审阅用于发现偏差，不重新决定已经确认的画风，也不将未查看的新成片记为合格。
+These methods are the default requirement from now on; establishing and adopting the standard does not require making another new-story test film. New subjects, characters and scenes are compared directly within the current work's existing proposal, key poses and approved short animation; reuse valid approvals and add no style confirmation or extra test-film approval. The agent fixes parts that deviate from the sample before showing them, and does not make the user restate the same standard repeatedly. Actual review of the current work is used to find deviations, not to re-decide the already-confirmed style, and never to record an unviewed new finished video as qualified.
 
-## 全角色同一画风，身份各不相同
+## All characters share one style, each with a different identity
 
-| 全片固定的画风语法 | 随角色与故事确定的身份 |
+| Style grammar fixed across the whole film | Identity determined by character and story |
 |---|---|
-| 有情绪的二维卡通面部；清楚而克制的五官与表情 | 脸型、年龄、性别、体态、当下情绪 |
-| 深棕轮廓、相近线重与细节密度；成组明暗、绘画纹理的赛璐璐色块 | 肤色、发型/胡须、冠饰与其他识别特征 |
-| 简化细线四肢、紧凑圆手、自然窄腕；脸和手属于同一写实程度 | 肢体自身颜色、服装覆盖、袖长、袖口、鞋与配饰 |
-| 有方向的光线、浓郁而有层次的环境；人物与道具轮廓清楚 | 场景、时代、材料、故事所需的色彩与明暗 |
+| Expressive 2D cartoon faces; clear and restrained features and expressions | Face shape, age, gender, physique, current emotion |
+| Dark-brown contours, similar line weight and detail density; grouped shading, cel color blocks with painterly texture | Skin tone, hairstyle/beard, headgear and other identifying features |
+| Simplified thin-line limbs, compact rounded hands, naturally narrow wrists; face and hands belong to the same level of realism | The limbs' own color, clothing coverage, sleeve length, cuffs, shoes and accessories |
+| Directional light, rich and layered environment; characters and props have clear contours | Scene, era, materials, and the color and shading the story needs |
 
-主角、配角、女性、少年、老人和可辨识群像都执行左栏。不把“同风格”误解为全员迈达斯、全员浅肤色、同一张脸或同款长袍；也不因换身份就改成写实手掌、另一种线重或另一种卡通比例。宙斯已有眼睛等身份契约继续保留，不强行套迈达斯的五官。
+Leads, supporting characters, women, youths, elders and recognizable crowds all follow the left column. Do not misread "same style" as everyone being Midas, everyone light-skinned, one face or one robe; and do not switch to realistic palms, another line weight or another cartoon proportion just because the identity changed. Existing identity contracts such as Zeus's eyes are kept; do not force Midas's features onto him.
 
-每个新角色的生成/绘制指令都带上**共同画风锚 + 完整身份锚 + 当前姿势/视角**，并实际附上可用的已认可画风参考。不要只写“同上”“保持一致”，也不把新角色从整片画风隔离生成。可复用共同锚：
+Every new character's generation/drawing instruction carries the **shared style anchor + complete identity anchor + current pose/view**, and actually attaches an available approved style reference. Do not just write "same as above" or "keep consistent", and do not generate a new character isolated from the whole film's style. Reusable shared anchor:
 
 > Expressive 2D cartoon character in the attached approved B8 drawing family: dark-brown contours, grouped cel shading with painterly texture, thin simplified limbs, compact rounded cartoon hands and naturally narrow wrists. Match the reference's drawing density, stylization and lighting grammar across all characters. Preserve the separately specified identity, skin tone, hair, costume and accessories; use the requested complete pose and view.
 
-以上是画风锚，不覆盖角色契约，也不代替真实附图。工具无法接收参考时记录限制，先为当前任务所需角色或姿势出静帧作内部并排核对，不能声称已自动锁定一致性；无需另做动画样片或重批固定画风。
+The above is the style anchor; it does not override character contracts and does not replace actually attaching images. When a tool cannot accept references, record the limitation and first produce still frames for the characters or poses the current task needs for internal side-by-side checking; you cannot claim consistency has been locked automatically, and no separate animation sample or re-approval of the fixed style is needed.
 
-提案板包含 **cast/style board**：全部出场角色与已认可参照并排，再放必要的全身、表情近景、手掌—手腕—前臂。逐人合格还不够，必须检查放在一起的线重、明暗、面部与手部简化程度。同一角色的全身与近景另核头身比例、冠饰、手掌大小和服装；均匀缩放只能调整画面大小，不能修正原画内部比例差异。已确认角色直接复用；新角色单独修正，不无故重做整套。
+The proposal board includes a **cast/style board**: all appearing characters side by side with the approved reference, plus the necessary full-body views, expression close-ups and palm–wrist–forearm. Passing one by one is not enough; you must check line weight, shading, and the degree of face and hand simplification when they are placed together. For the same character, full body and close-up additionally verify head-to-body ratio, headgear, palm size and costume; uniform scaling can only adjust picture size and cannot fix internal proportion differences in the original drawing. Confirmed characters are reused directly; new characters are fixed individually, without redoing the whole set for no reason.
 
-将 `b8_style_lock` 保存在项目既有 checkpoint：基准版本/指纹、共同画风锚、cast/style board 路径与指纹、全部出场角色 ID 及其身份/素材契约、逐角色与同板审阅结果、实际批准范围。缺失或失败的角色保持 pending；新增角色、换画风或改部位素材后复查受影响项，不能仅有主角通过就推进整片。此记录与现有角色契约互相引用，不另建矛盾状态文件。
+Save `b8_style_lock` in the project's existing checkpoint: baseline version/fingerprint, shared style anchor, cast/style board path and fingerprint, all appearing character IDs with their identity/asset contracts, per-character and same-board review results, and the actual approval scope. Missing or failed characters stay pending; after adding a character, changing style or changing part assets, recheck the affected items — you cannot advance the whole film just because the lead passed. This record cross-references the existing character contracts; do not create a conflicting state file.
 
-## 默认动作路线：先画准确姿势，再编排动画
+## Default action route: draw accurate poses first, then choreograph animation
 
-1. 先按实际语音设计接近 → 接触 → 变化/结果 → 反应；注明角色身体自身的左/右手，以及其画面进入方向、掌心/拇指、握点、腕—前臂—肘回接身体哪侧、袖口、肤色与物体支撑。将局部姿势与全身参考并排检查，不能只看孤立手掌自然就通过。
-2. 把**完整绘制的手掌—手腕—前臂或持物人物**作为动作单元。代码优先编排完整 cel 的有限位移/旋转、前后遮挡、姿势/表情替换、道具状态与局部材质变化。场景与人物按需要独立分层。
-3. 不默认用 IK、代码拉长手臂、逐关节拼装或重复侧身伸一根手指补齐动作。没有自然姿势就补画；复杂动作可拆为“接触细节 → 明确结果 → 独立人物反应”。这是重新设计信息与表演，不能把同一成图裁切成多镜。
-4. 在当前获授权制作的范围内查看中间帧和实际编码运动；复用有效既有短动画，缺少相应运动证据时仅制作受影响段的内部短测试。复杂关节动作只有在关键姿势及运动自然后才保留；错误先修素材或调度，不靠滤镜、遮挡、特效掩盖。批准准确关键姿势后再制作获授权动画，不无故重问已批部分。
+1. First design approach → contact → change/result → reaction according to the actual speech; note the character's own left/right hand, its screen entry direction, palm/thumb, grip point, which side of the body the wrist–forearm–elbow reconnects to, cuff, skin tone and object support. Check the partial pose side by side with the full-body reference; do not pass just because an isolated palm looks natural.
+2. Treat the **completely drawn palm–wrist–forearm or character holding the object** as the action unit. Code preferably choreographs the complete cel's limited translation/rotation, front/back occlusion, pose/expression replacement, prop states and local material changes. Scene and characters are layered independently as needed.
+3. Do not by default use IK, code-stretched arms, joint-by-joint assembly or repeated sideways reaching of one finger to fill out an action. If there is no natural pose, draw it; complex actions can be split into "contact detail → clear result → independent character reaction". This is redesigning information and performance — you cannot cut the same finished image into multiple shots.
+4. Within the scope currently authorized for production, look at in-between frames and actual encoded motion; reuse valid existing short animation, and when the corresponding motion evidence is missing, produce only an internal short test of the affected segment. Complex joint actions are kept only after the key poses and the motion are natural; fix errors in the assets or staging first, and do not cover them with filters, occlusion or effects. Produce authorized animation only after the accurate key poses are approved, and do not re-ask about already-approved parts for no reason.
 
-## 目标画幅原生构图与共同空间
+## Native composition for the target aspect ratio and shared space
 
-目标为 9:16 时，从导演提案、构图草图和准确姿势就按竖屏设计；不是把横屏直接居中裁切。每镜记录该比例下必须可见的动作、接触点与结果，以及全身、中景或近景的构图意图。全身镜保留头冠到双脚、脚底落地与字幕安全区；近景有明确取景理由，半身 cel 的平底不能露在画内形成悬浮断身。需要自然遮挡时使用空间成立的真实前景，不用遮条掩盖错误。检查首、中、尾与最大位移处，横屏批准不自动传给竖屏。
+When the target is 9:16, design for portrait from the director proposal, composition sketches and accurate poses onward; it is not center-cropping a landscape frame. For each shot record the action, contact points and results that must be visible at that ratio, and the composition intent as full body, medium shot or close-up. Full-body shots keep crown to feet, feet landing on the ground and the caption safe area; close-ups need a clear framing reason, and the flat bottom of a half-body cel must not show inside the frame as a floating severed body. When natural occlusion is needed, use real foreground that holds up in space; do not hide errors behind a masking bar. Check the first, middle, last frames and the point of maximum displacement; a landscape approval does not automatically carry to portrait.
 
-人物、脚下地面、桌面与持物处于共同空间，按同一相机和有依据的纵深处理运动；分别核对脚底—地影、手—物、物—支撑面及背景的相对关系。查看完整路径和停稳段，退回脚滑、漂浮、同平面错速、独立底图无动机横移或整人绕脚旋转。固定镜头与安静反应可以成立，不为增加动感让所有层持续飘动；V5 的具体底图横移修正不等于禁止有动机的背景视差。
+Characters, the ground under their feet, tabletop and held objects share one space, and motion is handled with the same camera and justified depth; separately verify the relative relationships of feet–ground shadow, hand–object, object–support surface and background. Look at the complete path and the settled interval, and reject foot sliding, floating, same-plane speed mismatch, unmotivated independent base-image panning, or the whole character rotating around the feet. Fixed shots and quiet reactions are acceptable — do not keep every layer drifting to add dynamism; V5's specific fix for base-image panning does not mean motivated background parallax is forbidden.
 
-逐镜执行[默认视觉检查](b8-visual-quality-gates.md)。`proposal`、`keyposes`、`preview`、`render` 报告自动附 `quality_review`，所需项目从 pending 开始；实际审阅者填写说明与绑定本报告产物 SHA-256 的证据，视频项目核对实际编码 MP4。现有 `approve` 在记录新批准前检查这些记录，pending/failed 先修；不新增用户审批阶段，不撤销未受影响的有效历史批准。交付前用现有 `validate PROJECT --review REPORT` 只读核对。记录检查不能识别画面好坏，也不等于用户认可。
+Run the [default visual checks](b8-visual-quality-gates.md) shot by shot. `proposal`, `keyposes`, `preview` and `render` reports automatically attach `quality_review`, with required items starting from pending; the actual reviewer fills in notes and evidence bound to this report's artifacts by SHA-256, and video items are checked against the actual encoded MP4. The existing `approve` checks these records before recording a new approval, and pending/failed items are fixed first; it adds no user approval stage and does not revoke unaffected valid historical approvals. Before delivery, use the existing `validate PROJECT --review REPORT` for a read-only check. Record checks cannot recognize whether the picture is good or bad, and are not user approval.
 
-## 丰富镜头与因果作为同一项设计
+## Rich shots and causality designed as one item
 
-按故事选择环境建立、物体插镜、俯视接触、人物中近景、反应、远景后果等；改变信息、空间和主体关系，交替动静与尺度，有限运镜结束后停稳。新地点有地理或时间连接，同一地点也不能反复围绕同一桌子或同一侧面。不要机械照搬本片的 14 镜、时间码、树枝、宫殿或镜头顺序；故事没有换地点需要时不硬凑。
+Choose environment establishing, object inserts, top-down contact, medium/close character shots, reactions, wide-shot consequences and so on according to the story; change information, space and subject relationships, alternate motion and stillness and scale, and settle after limited camera moves. A new location needs a geographic or temporal connection, and the same location must not keep circling the same table or the same side. Do not mechanically copy this film's 14 shots, timecodes, branch, palace or shot order; do not force a location change when the story does not need one.
 
-所有主要与附带接触都审：树枝是否已断落、桌子/帘子是否被碰到、谁拿着物体、间接接触是否传导、变化作用于什么完整对象、结果如何跨镜保留。界定依据来自本故事，不把迈达斯的金化规则变成所有 B8 故事的世界观。连续运镜保持共同空间变换；另画透视插镜以剪切连接，并核对物体身份与动作/材质状态。
+Review all main and incidental contacts: whether the branch has already broken off and fallen, whether the table/curtain was touched, who holds the object, whether indirect contact conducts, what complete object the change acts on, and how the result carries across shots. The basis for defining scope comes from this story — do not turn Midas's gilding rule into the worldview of every B8 story. Continuous camera moves keep the shared spatial transform; separately drawn perspective inserts connect by cutting, with object identity and action/material state verified.
 
-## 交给用户前必须退回修正的情况
+## Cases that must be sent back for correction before handing to the user
 
-- 同片角色画风混杂；手明显比脸写实；近景改变角色肤色、衣袖或比例。
-- 掌腕连接生硬、胳膊被拉长、额外肢体、持物不接触、物体跨镜换形/换手或无因复原。
-- 手掌孤立看似自然，但手腕、肘向无法归属于同一角色；竖屏露出半身贴图平底、全身缺头缺脚，或脚与背景不在同一空间运动。
-- 正文退回静图推拉、反复同一场景/构图却没有新信息、变化没有结果或人物反应。
-- 规则只对旁白提到的物体生效，却忽视桌帘等附带接触。
+- Mixed character styles within one film; hands clearly more realistic than the face; a close-up changes a character's skin tone, sleeves or proportions.
+- Stiff palm-wrist connection, stretched arms, extra limbs, a held object not in contact, an object changing shape/changing hands across shots or reverting for no reason.
+- The palm looks natural in isolation, but the wrist and elbow direction cannot be attributed to the same character; portrait shows the flat bottom of a half-body cutout, a full body missing head or feet, or feet not moving in the same space as the background.
+- The body of the film falls back to pushing and pulling still images, repeats the same scene/composition with no new information, or a change has no result or character reaction.
+- A rule takes effect only on the objects named in the narration while ignoring incidental contacts such as table and curtain.
 
-先按实际基准审阅修正，再交用户；不能以“已渲染”“文件检查通过”代替视觉合格。保留已确认文案、原速完整配音和角色素材指纹；局改只动受影响部分。样片批准、后续范围、付费与发布继续按已有授权分别记录。
+First review and correct against the actual baseline, then hand to the user; "rendered" or "file check passed" cannot replace visual qualification. Keep the confirmed copy, the full narration at original speed and character asset fingerprints; partial revisions touch only the affected parts. Sample approval, subsequent scope, payment and publishing continue to be recorded separately under existing authorization.
 
-横屏试片的既有认可继续保留。本次 V5 正面反馈只针对当前这支 Midas 竖屏版本的画面；不扩大为 Kingdom 的认可、独立听审通过或发布许可。文件完整性与本机路由可以验证；新故事、多角色、长片及任何新比例/改稿仍须按受影响范围在实际作品中独立审阅，不补签未完成的回放、听审或用户验收。未来出现同类问题先按以上失败项修复，不再要求用户重述标准。
+The existing approval of the landscape test film is kept. This run's positive V5 feedback applies only to the picture of this current Midas portrait version; it does not extend to approval of Kingdom, a passed independent listening review, or publishing permission. File integrity and local routing can be verified; new stories, multiple characters, long films and any new ratio/revision still require independent review in the actual work across the affected scope, and unfinished playback, listening review or user acceptance is not back-filled. If the same kind of problem appears in the future, fix it per the failure items above instead of asking the user to restate the standard.

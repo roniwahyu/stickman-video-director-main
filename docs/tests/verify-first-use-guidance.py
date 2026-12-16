@@ -69,9 +69,9 @@ assert "Bypass A1–A5 rules and B renderers" in entry
 for style in ("Style 1 (Classic Minimalist)", "Style 2 (Modern Beanie Zeke)",
               "Style 2A (Modern Studio Tech)", "Style 2B (Cinematic Story)",
               "Style 3 (Prehistoric Hand-Drawn / Dark Comedy)",
-              "Style 4 (Cozy Storytelling / 治愈故事风)"):
+              "Style 4 (Cozy Storytelling)"):
     assert style in direction_text, f"Missing A visual identity: {style}"
-revised_a5 = "  - `Style 5 (Historical Cartoon / 历史卡通风)`: white heads with connected short white necks, expressive faces, black stick limbs and compact fingerless palms, period dress and cel-shaded historical settings"
+revised_a5 = "  - `Style 5 (Historical Cartoon)`: white heads with connected short white necks, expressive faces, black stick limbs and compact fingerless palms, period dress and cel-shaded historical settings"
 assert direction_text.count(revised_a5) == 1, "Missing owner-directed A5 baseline summary"
 for anchor in ("one current pose per limb", "a moving arm replaces its previous pose rather than adding another arm",
                "bright red beanie (smooth rounded knit, no pom-pom) and a yellow t-shirt"):
@@ -97,22 +97,24 @@ assert [style for style, *_ in choices] == [
     *(f"A{i}" for i in range(1, 11)),
     *(f"B{i}" for i in range(1, 11)),
 ]
-for style, english, chinese, *guidance in choices:
+for style, english, readme_name, *guidance in choices:
     assert all(field.strip() for field in guidance), style
+    assert english.strip() and readme_name.strip(), style
     thumbnail = skill / "assets/style-previews" / f"{style.lower()}.jpg"
     assert thumbnail.is_file() and thumbnail.stat().st_size > 0, style
-    for filename, separator, title in (
-        ("README.md", ": ", english),
-        ("docs/i18n/README.zh-CN.md", "：", chinese),
-    ):
-        assert f"### {style}{separator}{title.strip()}" in (root / filename).read_text().splitlines(), style
+    assert f"### {style}: {english.strip()}" in (root / "README.md").read_text().splitlines(), style
+    # The picker is English-only now, so its former Chinese-name column can no
+    # longer be matched against the Chinese edition; the approved Chinese style
+    # names stay frozen in verify-chinese-onboarding.py. Keep the per-style
+    # localized heading coverage here.
+    assert re.search(rf"^### {style}：\S.*$", (root / "docs/i18n/README.zh-CN.md").read_text(), re.M), style
 assert "scripts/character-explainer.mjs" in guide_text
 assert "B1–B4 use the bundled manifest runtime" in guide_text
 assert "not an accepted `style: B4` CLI value" not in guide_text
 assert "B4 and B5 remain local development only" not in guide_text
 assert "Only B1 is currently available" not in guide_text
 assert "B8 remains local only" not in guide_text
-assert "[B8 · 希腊神话风](b8-greek-mythology.md)" in guide_text
+assert "[B8 · Greek Mythology](b8-greek-mythology.md)" in guide_text
 frontmatter = entry.split("---\n", 2)[1]
 name = re.search(r"^name: (.+)$", frontmatter, re.M).group(1)
 description = json.loads(re.search(r"^description: (.+)$", frontmatter, re.M).group(1))
@@ -162,26 +164,26 @@ assert "https://github.com/doorlessai/stickman-video-director" in install
 assert "安装成功后读取 SKILL.md" in install
 assert (root / "docs/tests/scenarios/first-use-guidance.md").is_file()
 
-# Chinese-facing welcome uses the approved bilingual names, not retired labels.
-welcome = guide_text.split("### 欢迎使用火柴人视频 Skill\n", 1)[1].split("### Adapt instead of replaying the README", 1)[0]
-assert "#### A · Model Engine（模型引擎）：" in welcome
+# The welcome uses the approved engine names, not retired labels.
+welcome = guide_text.split("### Welcome to the Stickman Video Skill\n", 1)[1].split("### Adapt instead of replaying the README", 1)[0]
+assert "#### A · Model Engine: storyboards and prompts, or continuous production by the Agent" in welcome
 if args.scope in ("a", "published"):
     # A-only overlays retain the released B welcome verbatim. Do not require an
     # unrelated B naming migration merely to verify the authorized A workflow.
     assert any(heading in welcome for heading in (
-        "#### B · Code Engine（代码引擎）：",
-        "#### B · 全自动模式：确认样片后，自动做完整视频"))
+        "#### B · Code Engine:",
+        "#### B · Autopilot: after the sample is confirmed, automatically make the complete video"))
     active_welcome = welcome.split("#### B", 1)[0]
 else:
-    assert "#### B · Code Engine（代码引擎）：" in welcome
+    assert "#### B · Code Engine:" in welcome
     active_welcome = welcome
 assert not re.search(r"\b(?:Director|Autopilot)\b|自动成片", active_welcome)
-assert "A 模式的旁白和声音设计沿用原有规则" in welcome
-assert "稳定男声默认" not in welcome, "Do not misstate A's source-appropriate voice selection"
+assert "A mode's narration and sound design follow the existing rules" in welcome
+assert not re.search(r"stable male voice", welcome, re.I), "Do not misstate A's source-appropriate voice selection"
 
 # The unified A handoff distinguishes source generation from the final edit,
 # protects prompt-only use, and keeps tests/paid production within authorization.
-a_handoff = section(guide_text, "## A · Model Engine（模型引擎） handoffs")
+a_handoff = section(guide_text, "## A · Model Engine handoffs")
 stages = re.findall(r"^\| (Brief|Proposal|Prompt package|Optional trial|Full production) \|", a_handoff, re.M)
 assert stages == ["Brief", "Proposal", "Prompt package", "Optional trial", "Full production"]
 for requirement in ("All A1–A10 styles follow", "sample lyrics remain optional",
@@ -213,19 +215,22 @@ for requirement in ("not a new setup requirement", "front, side and back views",
                     "when the chosen tool supports reference images", "not a consistency guarantee",
                     "not replace, shorten or globally rewrite", "fixed character anchor"):
     assert requirement in a_reference, requirement
-assert "三视图（正面、侧面、背面）" in welcome
-assert "已有确认的角色参考图可直接复用" in welcome and "不需要定制时可跳过" in welcome
+assert "the three views (front, side, back)" in welcome
+assert "An already confirmed character reference image can be reused directly" in welcome and \
+    "you can skip this when you do not need a custom character" in welcome
 
 # A5 recommends references proactively, while preserving a non-blocking text route.
 assert "A5 proactive character guidance" in entry
 a5_reference = section(guide_text, "### A5 proactive character guidance")
-for requirement in ("before planning", "even if the user has not asked", "正面、侧面、背面",
-                    "每段视频", "完整分镜提示词一起提交", "not a new mandatory setup",
+for requirement in ("before planning", "even if the user has not asked", "three views (front, side, back)",
+                    "every time you generate a clip", "together with that clip's complete storyboard prompt",
+                    "not a new mandatory setup",
                     "prefers text-only", "do not repeatedly ask", "Reuse suitable approved",
                     "additional image input", "not a replacement", "first-frame image",
                     "not claim guaranteed identity", "missing hair and disconnected heads"):
     assert requirement in a5_reference, requirement
-for requirement in ("建议你先自行生成", "advice only", "Do not bundle or supply reference images",
+for requirement in ("I recommend generating the character's three views (front, side, back) yourself first",
+                    "advice only", "Do not bundle or supply reference images",
                     "automatically generate them", "only when the user explicitly requests",
                     "name specific files only when actually supplied"):
     assert requirement in a5_reference, requirement

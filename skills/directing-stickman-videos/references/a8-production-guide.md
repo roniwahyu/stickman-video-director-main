@@ -1,38 +1,38 @@
-# A8 吉卜力画风 · Studio Ghibli Style
+# A8 · Studio Ghibli Style
 
-第一段默认在 Flow 用[固定人物与画风提示词](a8-summer-two-roles-prompts.md)纯文生。同场动作需要续拍时，用上一段的合格尾帧开启下一段。角色保持浅象牙色简单圆脸、两点小黑眼、一笔嘴、干净脸颊与细黑线身体。身份服饰、场景配色与动作随故事调整。
+By default, generate the first clip in Flow as text-to-video using the [fixed character and drawing-style prompts](a8-summer-two-roles-prompts.md). When an action in the same scene needs continuation, start the next clip from the previous clip's approved end frame. The character keeps a simple pale ivory round face, two tiny black dot eyes, a single mouth stroke, clean cheeks and a thin black line body. Identity costume, scene colors and action change with the story.
 
-## 画风参考
+## Style References
 
-- [海边信使样片截图](../assets/a8/coastal-courier-style.jpg)对照手绘街景和海天的纵深、清晰明暗、平涂角色和道具动作的可读性。[山地工坊样片截图](../assets/a8/mountain-workshop-style.jpg)对照木材笔触、室内外光影、地形层次和工作道具与人物的关系。
-- 从开头到结尾使用同一套二维赛璐珞画法。保留干净的墨线、角色平涂、背景的水粉干刷质感、清楚的色块与有方向的硬边阴影。用有用的前景、中景动作与远景变化建立空间。场景内选一两处能参与动作的细节，例如风带动棚布、信封和衣角，让画面有生活感。
-- 雨景、夜景和室内可以有自己的配色与光源。即使切换天气、时间或机位，人物和动作道具仍要从背景中读得清楚，背景细节与前中远景要有层次。两张样片截图用于核对画法。本片主角的长相和服饰由本片人物描述确定，站位和姿势随分镜变化。
+- Compare the [coastal courier sample screenshot](../assets/a8/coastal-courier-style.jpg) for the depth of the hand-painted street and sea and sky, clear light and shade, flat-filled characters and readable prop action. Compare the [mountain workshop sample screenshot](../assets/a8/mountain-workshop-style.jpg) for wood brushwork, indoor and outdoor lighting, terrain layering and the relationship between work props and the character.
+- Use the same 2D cel drawing method from start to finish. Keep clean ink lines, flat-filled characters, the dry-brush gouache texture of the background, clear color blocks and directional hard-edged shadows. Build space with a useful foreground, midground action and distant changes. Choose one or two details inside the scene that can take part in the action, such as wind moving awning cloth, an envelope and clothing hems, so the picture feels lived-in.
+- Rain scenes, night scenes and interiors can have their own palette and light source. Even when the weather, time of day or camera position changes, the characters and acting props must still read clearly against the background, and background detail and foreground/midground/background must stay layered. The two sample screenshots are used to check the drawing method. The protagonist's face and costume are determined by this film's character description; positions and poses change with the storyboard.
 
-## 按四块写生成提示词
+## Write Generation Prompts in Four Blocks
 
-1. **人物**　同一故事的每个主角镜头逐字复用同一人物段落，包含头形、五官、身线粗细、关节连接点和服饰识别特征。场景和动作另写。领口、外套和工具带应留出足够空间，让细线身体和关节在主要动作中可辨认。
-2. **画风与场景**　每个生成片段复用固定的画法与质感段落，再写该场景的主色块、光向、前中远景及可见的环境变化。让环境动作与人物任务有关，例如风先卷起信封，才引出伸手去接的动作。
-3. **站位与接触**　写清角色起点、工作区、可走的路线和道具位置。用斜侧全身或中远景先交代长桌、桌角和开放过道。人物沿可见过道绕过桌角，停稳后再伸手；需要从桌后出现时，明确遵守前后遮挡，直到走出桌沿。手应在明确的时刻接触道具，并随持握保持连续。
-4. **动作与镜头**　按时间写清触发、发力、接触、结果和收势。每个镜头围绕一个主要动作安排视线、重心和姿态变化，再选与动作有关的衣摆、领巾、工具或环境做跟随动作。写清它们什么时候动、朝哪里动、什么时候落下来。需要走位后拉绳或取物时，可拆为交代站位的全身镜头和手部特写。跨镜头保留动作方向、视线和道具状态。
+1. **Character** Reuse the same character paragraph verbatim in every protagonist shot of the same story, including head shape, facial features, line weight of the body, joint connection points and costume identifying features. Write the scene and action separately. The collar, coat and tool belt should leave enough space for the thin-line body and joints to stay recognizable in the main actions.
+2. **Drawing style and scene** Reuse the fixed drawing and texture paragraph in every generated clip, then write that scene's main color blocks, light direction, foreground/midground/background and visible environmental changes. Tie the environmental action to the character's task; for example, the wind lifts the envelope first, which then triggers the reach to catch it.
+3. **Staging and contact** Write clearly the character's starting point, work area, walkable route and prop positions. Use an oblique full-body or medium-wide shot to first establish the long table, table corner and open aisle. The character walks around the table corner along the visible aisle and reaches only after stopping steadily; when they need to appear from behind the table, explicitly follow front/back occlusion until they walk out past the table edge. The hand should touch the prop at a definite moment and stay continuous with the grip.
+4. **Action and camera** Write the trigger, effort, contact, result and recovery in time order. Around one main action per shot, arrange gaze, weight and pose changes, then pick the clothing hem, scarf, tool or environment related to that action for follow-through motion. State clearly when they move, where they move and when they settle. When the character must walk to a position before pulling a rope or picking something up, split it into a full-body shot that establishes the position and a hand close-up. Keep action direction, gaze and prop state across shots.
 
-海边信使的写法示例。0–2 秒，镜头沿斜坡跟拍，棚布被风掀起，信使骑出阴影进入阳光。2–4 秒，前轮颠过石块，信封从挎包飞到空中。4–6 秒，沿着信封的方向切到侧面跟拍，信使一手扶车、一手接信，红领巾继续随同一股风摆动。其他场景按实际道具和环境设计自己的动作。
+Example of how to write the coastal courier. 0–2 seconds: the camera tracks along the slope, the awning cloth is lifted by the wind, and the courier rides out of the shadow into sunlight. 2–4 seconds: the front wheel bumps over a stone and the envelope flies out of the shoulder bag into the air. 4–6 seconds: cut along the envelope's direction to a side tracking shot; the courier holds the bike with one hand, catches the letter with the other, and the red scarf keeps swinging in the same gust. Other scenes design their own actions around the actual props and environment.
 
-## 片段续拍与角色参考图
+## Clip Continuation and Character Reference Images
 
-- **同场续拍**　按正常速度看完上一段原片，在拟保留区间的末尾选一帧。人物脸、身体连接、姿势、道具接触、光影和构图都要通过检查。原片最后一帧有拉扯、断肢或道具漂移时，往前选最近的合格帧，上段也剪到对应接点。将原画面单帧放入 Flow 的首帧输入，保留比例和构图。
-- **写下一段动作**　从该帧的站位、视线、手部接触、重心、道具运动与镜头方向继续写。例如上一段结束时信使刚夹住信封，下一段从手指收拢、前轮继续下坡、红领巾沿原风向摆动接起。生成前记录原片、取帧时间和输入方式，生成后复查接点是否停顿、动作重来、方向反转或道具跳位。拼接时剪去重复起始帧或多余停顿，并按正常速度复查两段衔接。
-- **独立新场景**　可用同一人物和画法段落重新文生，按新构图写场景和动作。主角在新构图或多人场景需要额外保持身份时，可用已确认的合格原片选帧，或与 A8 画法一致的生成图、用户提供的手绘图，作为可选的角色参考。角色参考只绑定到对应人物，明确记录参考版本。
-- 代码绘制的火柴人、SVG 骨架图和临时站姿示意图禁止作为角色参考或首帧提交，也不随 Skill 打包。随 Skill 收录的两张样片截图用于审片对照。
-- **Flow `素材 (Ingredients)` 挂内置图稳骨架路线（2026-12-11 实测推荐）**：纯文生下吉卜力动漫先验容易把细线火柴人拉成实心动漫人形；实测在 Google Flow 切换 **`素材 (Ingredients)`** 挂载随包自带的 [海边信使样片截图](../assets/a8/coastal-courier-style.jpg)，首句声明仅参考细线火柴人解剖与水粉画法并直接开启全新场景（排除参考图中的街景与自行车），同时用轻配饰（草帽、领巾、斜挎带）保持单线细黑躯干与 Y 型髋部清晰可见，可在 `15s` 单段下高稳直出原片质感。
-- **单段 `15s` 连续单镜头防跨介质跳位铁律**：涉及水上漂浮小道具（如纸船）与岸上奔跑互动时，避免在单段 `15s` 内叠加中途硬切（`Cut to`）与跨水陆双平面并排跟拍（模型容易把水中道具合并到陆地路面）；优先使用单一连续镜头（no mid-clip hard cuts）并写清固定固体边界与接触落点。
+- **Same-scene continuation** Watch the previous source clip at normal speed and choose a frame at the end of the range you intend to keep. The character's face, body connections, pose, prop contact, lighting and composition must all pass the check. When the last frame of the source clip shows stretching, broken limbs or prop drift, choose the nearest earlier approved frame and cut the previous clip to the matching join point. Put that single source frame into Flow's first-frame input, keeping the ratio and composition.
+- **Write the next clip's action** Continue from that frame's position, gaze, hand contact, weight, prop motion and camera direction. For example, if the previous clip ended with the courier just clamping the envelope, the next clip starts from the fingers closing, the front wheel continuing downhill and the red scarf swinging along the original wind direction. Before generating, record the source clip, the frame time and the input method; after generating, recheck the join for a pause, restarted action, reversed direction or prop jump. When joining, cut the duplicated starting frames or extra pauses, and recheck the seam between the two clips at normal speed.
+- **Standalone new scene** You can generate again from text with the same character and drawing paragraphs, writing the scene and action for the new composition. When the protagonist needs extra identity stability in a new composition or a multi-character scene, you may use a frame from an approved source clip, a generated image consistent with the A8 drawing method, or a user-supplied hand-drawn image as an optional character reference. Bind a character reference only to the character it belongs to and record the reference version explicitly.
+- Code-drawn stickmen, SVG skeleton diagrams and temporary pose sketches must never be submitted as a character reference or first frame, and are not packaged with the Skill. The two sample screenshots bundled with the Skill are used as review comparisons.
+- **Flow `Ingredients` route with a bundled image for stable body structure (tested and recommended on 2026-12-11)**: under pure text-to-video, the Ghibli anime prior tends to pull a thin-line stickman into a solid anime humanoid; in testing, switching Google Flow to **`Ingredients`** and attaching the bundled [coastal courier sample screenshot](../assets/a8/coastal-courier-style.jpg), stating in the first sentence that only the thin-line stickman anatomy and gouache drawing method are referenced and opening a brand-new scene directly (excluding the street and bicycle in the reference image), while using light accessories (straw hat, scarf, cross-body strap) to keep the single-line thin black torso and Y-shaped hips clearly visible, reliably produces source-footage texture in a single `15s` clip.
+- **Iron rule for a single `15s` continuous take to prevent cross-medium position jumps**: when a small floating prop on water (such as a paper boat) interacts with running on shore, avoid stacking a mid-clip hard cut (`Cut to`) and a side-by-side tracking shot across water and land planes inside one `15s` clip (the model tends to merge the prop in the water into the land surface); prefer a single continuous take (no mid-clip hard cuts) and state the fixed solid boundaries and contact landing points clearly.
 
-## 多人镜头
+## Multi-Character Shots
 
-- 先标出主角、配角和背景人物。为配角安排不同的服饰标记、轮廓和站位，同一位配角跨镜头沿用自己的标记。主角保留定稿的头身比例和标志服饰。参考图只绑定到它对应的人物。
-- 写清谁从哪里进入、朝哪里看、谁持有什么道具，以及谁在前景或后景。比如主角走到门口并挥手，蓝帽配角负责扶门，窗内客人各自在桌边。需要交接时，给手部接触和道具易主一个清楚的动作。
-- 多人同框时把主动作留在清楚的轮廓上，让配角和环境承担反应。两人交错时明确前后遮挡。开门、让行、交接挤在一起而看不清时，可拆为连贯的全身镜头和动作特写。
+- First mark the protagonist, supporting characters and background figures. Give supporting characters distinct costume markers, silhouettes and positions, and keep each supporting character's own markers across shots. The protagonist keeps the finalized head-to-body ratio and signature costume. Bind a reference image only to the character it belongs to.
+- State clearly who enters from where, who looks where, who holds which prop, and who is in the foreground or background. For example, the protagonist walks to the door and waves, the blue-cap supporting character holds the door, and the customers inside the window each sit at a table. When a handoff is needed, give the hand contact and the change of prop ownership a clear action.
+- When several characters share the frame, keep the main action on a clear silhouette and let supporting characters and the environment carry the reactions. When two characters cross, make the front/back occlusion explicit. When opening a door, yielding and handing over crowd together and become unreadable, split them into a continuous full-body shot and an action close-up.
 
-## 可复用的人物连续性提示
+## Reusable Character Continuity Prompt
 
 ```text
 Animate the hero as a hand-inked stick figure within the painted 2D cel scene.
@@ -43,36 +43,36 @@ Keep the costume's identifying details and the main joints readable. Show antici
 Stage the performer and solid props on readable planes. Show the open walking path around furniture and the point where the hand touches a prop.
 ```
 
-使用角色参考图的多人镜头可加上以下结构。按实际分镜填写人物、站位和动作。
+Multi-character shots that use a character reference image may add the structure below. Fill in the characters, positions and actions according to the actual storyboard.
 
 ```text
 Use the attached character reference for [hero]. Keep the hero's face, thin limbs, proportions, and costume markers consistent through the shot.
 Give each supporting character distinct costume markers. [Hero] starts at [position] and [action]. [Supporting character] stays at [position] and [action]. The [prop] belongs to [character] until [visible handoff, if any]. Maintain the same character identities and foreground/background order through overlaps.
 ```
 
-## MV 剪辑
+## MV Editing
 
-- 先在连续音乐轨上标出第一句人声、换句、重音与收束。生成前写清每个关键乐句对应的可见人物动作或反应，以及前后镜头怎样接上。尽早建立主角要做的事，在情绪转折和收束处看得见人物的选择与结果。关键停顿可以保留，让动作和音乐一起落下。
-- 以远景交代空间，用近景看清角色反应、道具或触碰。窗光、水面、布帘和蒸汽等环境变化要配合镜头里的动作与情绪，例如布帘被风掀开后露出一碗热汤。
-- 同一段人物动作可从通过验收的同一条原片取连续的两个区间，重新构图后用作反应镜头和更宽的后续镜头。剪完按正常速度检查动作是否跳回、乐句是否被切断。音乐沿用独立完整轨道，风声和动作音效按叙事需要另行混入。
+- First mark the first vocal line, phrase changes, accents and the ending on the continuous music track. Before generating, write clearly the visible character action or reaction for each key musical phrase and how the shots before and after connect. Establish what the protagonist is trying to do early, and make the character's choices and results visible at emotional turns and at the ending. Key pauses may be kept so the action and music land together.
+- Use wide shots to establish space and close shots to see character reactions, props or contact clearly. Environmental changes such as window light, water surface, curtains and steam should support the action and emotion in the shot; for example, a curtain lifted by the wind reveals a bowl of hot soup.
+- The same character action can take two consecutive ranges from the same approved source clip, then be reframed and used as a reaction shot and a wider follow-up shot. After editing, check at normal speed whether the action jumps back and whether a musical phrase is cut off. Music stays on its own complete track; wind and action sound effects are mixed in separately as the narrative requires.
 
-## 原始素材验收
+## Source Footage Acceptance
 
-Flow 出片后，先以正常速度看完整原片，再逐帧检查转身、弯腰、迈步、伸手、人物交错和拟剪切点。按本片定稿的人物描述验收人物，使用过角色图的镜头也对照该图。在原片的起始、中段、末尾及切镜或场景变化处用 A8 样片截图和相邻镜头检查画风。用已确认的海边信使动态样片对照表演节奏。以下项目均通过的区间才可用。
+After Flow produces a clip, first watch the complete source clip at normal speed, then check frame by frame the turns, bends, steps, reaches, character crossings and intended cut points. Accept the character against this film's finalized character description, and for shots that used a character image, compare against that image too. At the start, middle and end of the source clip and at cuts or scene changes, check the drawing style with the A8 sample screenshots and the neighboring shots. Compare acting pace against the approved coastal courier motion sample. Only ranges that pass every item below may be used.
 
-| 项目 | 通过标准 |
+| Item | Pass condition |
 | --- | --- |
-| 脸型 | 主角为浅象牙色简单圆脸、两个小黑点眼、一笔嘴，脸颊干净。眨眼和转头保持同一轮廓与五官画法。出现腮红、额外眉鼻、脸颊圈或五官漂移的区间退回。 |
-| 身体连接 | 头颈接到细线躯干，手臂从肩部连接，双腿接到髋部，发力时仍连续。合理遮挡前后保留同一结构。头颈、肩或髋可见断开、肢体缺失或增生、躯干变成实心粗块的区间退回。 |
-| 穿模与接触 | 脚在可走的地面或台阶上落地，绕开桌面和柜台，过门时保持正确遮挡。拿取、拉动与交接能看清接触点，持握后道具持续随手移动。穿过实物、滑脚、脱手悬浮或道具跳位的区间退回。 |
-| 动作表现 | 正常速度能看清视线、姿态或重心变化，以及关键动作的起势和结果。故事要求时，衣物、道具或环境有相应的跟随动作。主要动作像僵硬的平移、长时间站桩或多个部件同时摆动时退回。 |
-| 多人一致性 | 主角的脸、头身比例和服饰识别点保持稳定，配角的标记、动作与道具归属可辨。交错前后能追踪每个人。轻微衣摆或纹样差异可接受，前提是身份识别、动作与肢体连接都清楚。 |
-| 画风一致性 | 满幅手绘背景、平涂人物、墨线与干刷肌理一致，明暗分区清楚，前中远景有层次。可按场景变换颜色与光源。出现白边、明显的 3D 塑料质感、人形化身体，或一层灰绿雾抹平场景与人物轮廓的区间退回。 |
+| Face shape | The protagonist has a simple pale ivory round face, two tiny black dot eyes, one mouth stroke and clean cheeks. Blinks and head turns keep the same outline and facial-feature drawing method. Reject ranges that show blush, extra eyebrows or a nose, cheek circles or drifting facial features. |
+| Body connections | The head and neck connect to the thin-line torso, the arms connect at the shoulders and the legs connect at the hips, and they stay continuous under effort. Reasonable occlusion keeps the same structure before and after. Reject ranges where the head/neck, shoulder or hip visibly disconnects, a limb is missing or duplicated, or the torso becomes a solid thick block. |
+| Clipping and contact | Feet land on walkable ground or steps, go around tables and counters, and keep correct occlusion when passing through a doorway. Picking up, pulling and handing over show a readable contact point, and after the grip the prop keeps moving with the hand. Reject ranges where a character passes through a solid object, slides, floats with a released prop, or the prop jumps position. |
+| Acting performance | At normal speed, changes in gaze, pose or weight are readable, as are the anticipation and result of key actions. When the story requires it, clothing, props or the environment have matching follow-through motion. Reject when the main action looks like a stiff translation, a long idle stand or several parts swinging at once. |
+| Multi-character consistency | The protagonist's face, head-to-body ratio and costume identifying points stay stable, and the supporting characters' markers, actions and prop ownership are recognizable. Each person can be tracked before and after crossings. Slight differences in clothing hems or patterns are acceptable, provided identity, action and limb connections are all clear. |
+| Drawing style consistency | Full-bleed hand-painted backgrounds, flat-filled characters, ink lines and dry-brush texture stay consistent, light and shade areas are clear, and foreground, midground and background are layered. Colors and light sources may change with the scene. Reject ranges that show white margins, an obvious 3D plastic look, humanoid bodies, or a layer of gray-green haze that flattens the scene and character silhouettes. |
 
-- 对每条原片记录参考版本、检查区间和结果，失败时记录时间点及问题。以通过、退回、待查标明状态。可保留已通过且动作完整的区间。剪辑点以正常速度复查方向、接触和空间连续性。
-- 返修聚焦问题区间。脸或服饰漂移时先改清人物描述与出场安排，有连续性需要时再使用合格的手绘角色图。动作僵硬时补清触发、重心、动作结果和跟随时机。断开时先调整服饰遮挡和动作幅度，穿模时先明确走位、前后关系与接触点。画风偏移时对照样片重新写该场景的配色、光向和空间提示。保留已确认的画面，返修后复查问题区间和相邻剪辑点。成片上的补画或遮挡处理只计入那次剪辑修复，Flow 原片仍按实际表现记录。
+- For each source clip, record the reference version, the checked range and the result; when it fails, record the time point and the problem. Mark the status as pass, reject or pending review. Approved ranges with complete action may be kept. Recheck cut points at normal speed for direction, contact and spatial continuity.
+- Repairs focus on the problem range. When the face or costume drifts, first clarify the character description and the entrance arrangement, and use an approved hand-drawn character image only when continuity requires it. When the action is stiff, fill in the trigger, weight, action result and follow-through timing. When connections break, first adjust costume occlusion and action amplitude; when clipping occurs, first make the path, front/back relationship and contact point explicit. When the drawing style drifts, rewrite that scene's colors, light direction and spatial cues against the sample. Keep approved footage, and after a repair recheck the problem range and the neighboring cut points. Paint-outs or occlusion fixes on the finished video count only as that edit repair; the Flow source clip is still recorded as it actually performs.
 
-## 成片验收
+## Finished Video Acceptance
 
-- 正常速度看完整成片。并排核对跨场景、跨光线的镜头，人物依然是同一套细线画法，画面仍有样片的手绘层次和清晰光影。每个切点检查动作方向、角色站位、道具状态与声音衔接。
-- 关键情节须由可见的人物动作、反应或互动推进。能看懂谁在做什么、哪里发生了变化、最后怎样收束。环境和道具特写可以交代空间、连接动作或给情绪留白。连续关键段落只有空景或道具，导致主角的任务或选择读不出来时退回。MV 还要核对动作与乐句、重拍或情绪转折的对应。
+- Watch the complete finished video at normal speed. Compare shots across scenes and lighting side by side: the characters still use the same thin-line drawing method, and the picture still has the sample's hand-painted layering and clear light and shadow. At every cut point, check action direction, character position, prop state and sound continuity.
+- Key plot must be driven by visible character action, reaction or interaction. The viewer can understand who is doing what, where the change happens and how it ends. Environment and prop close-ups may establish space, connect actions or leave emotional room. Reject when a continuous key passage contains only empty scenery or props, so that the protagonist's task or choice cannot be read. For MVs, also check that the action matches the musical phrase, downbeat or emotional turn.

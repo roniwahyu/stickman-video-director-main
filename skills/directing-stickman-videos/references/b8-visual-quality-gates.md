@@ -1,48 +1,48 @@
-# B8 默认视觉检查：画风、构图、手臂方向与空间运动
+# B8 default visual checks: style, composition, arm direction and spatial motion
 
-选 B8 自动执行，不等用户逐项提醒。此规范同时用于新片和局部改稿；复用有效批准，只检查受影响范围。使用[已认可标准](b8-approved-standard.md)中的真实横屏和竖屏参考；技术成功不能代替看图、看运动或用户认可。
+Runs automatically once B8 is selected; do not wait for the user to remind you item by item. This spec applies to both new films and partial revisions; reuse valid approvals and check only the affected scope. Use the real landscape and portrait references in the [approved standard](b8-approved-standard.md); technical success cannot replace looking at images, looking at motion, or user approval.
 
-以[已确认样片反推的制作标准](b8-approved-standard.md#从已确认样片反推制作标准)为比较依据。检查用于在当前作品中找出并修复偏差；已经确认的标准直接生效，不因尚无额外测试片而搁置，也不增加用户审批阶段。
+Use the [production standard reverse-engineered from the approved sample](b8-approved-standard.md#production-standard-reverse-engineered-from-the-approved-sample) as the comparison basis. Checks are for finding and fixing deviations in the current work; already-confirmed standards take effect directly, are not shelved because there is no extra test film yet, and add no user approval stage.
 
-## 提案和绘图前
+## Before proposal and drawing
 
-- **共同画风。** 全体可辨认角色与同一 B8 参考并排，检查轮廓线重、头身关系、面部和手部简化程度、明暗与纹理。每个人保留自己的身份、肤色、服饰；同一角色跨景别保持比例，不能近景突然长出写实手。绘图任务带共同参考、该角色身份和完整姿势。
-- **按目标画幅设计。** 导演板标明每镜是全身、中景、反应近景或接触特写，以及必须看见的头、脚、手、接触对象和结果。9:16 原生安排人物纵深、大小、上下留白和字幕安全区；横屏居中裁切、缩放或加背景不能补出未画出的身体。全身镜的原素材须实际画全，缺下半身先补完整人物 cel，不能拉长衣服或代码补腿。接触特写可以有意留前臂在画外，不强制所有镜头全身；裁切须服务信息，不能无意切掉半个人或隐藏错误连接。
-- **身体左右与画面左右分开。** 在关键动作说明中注明使用角色自己的哪只手、手从哪里进入、肘/前臂向身体哪侧回接、握点/支撑点、掌心/拇指朝向以及前后遮挡。跟全身角色并排检查。不能只因一只孤立的手画得自然就通过，也不能直接镜像带有角色/道具不对称特征的素材。没有自然连接就重画完整动作单元，或按已批准方案切接触细节→结果→反应。
-- **空间运动先说明目的。** 每镜写固定或移动机位、运动主体、同平面层、前后景深度和停点。相机运动对同一世界关系使用共同变换；脚底、接触阴影、落地树枝、桌面与被支撑道具保持配准。景深差速须有实际层次依据；不能单独滑动背景假装推镜。树叶已画在背景里时，横移底图不是风吹树叶；要风动须有独立局部层/状态和合理支点。不需要动的镜头允许停稳。
+- **Shared style.** Place all recognizable characters side by side with the same B8 reference and check contour line weight, head-to-body relationship, degree of face and hand simplification, shading and texture. Each person keeps their own identity, skin tone and costume; the same character keeps proportions across shot sizes and must not suddenly grow realistic hands in a close-up. Drawing tasks carry the shared reference, that character's identity and the complete pose.
+- **Design for the target aspect ratio.** The director board states for each shot whether it is full body, medium shot, reaction close-up or contact close-up, and which head, feet, hands, contact objects and results must be visible. For 9:16, natively arrange character depth, size, top and bottom margins and the caption safe area; landscape center-cropping, scaling or adding background cannot supply body parts that were never drawn. Source assets for full-body shots must actually be drawn in full; if the lower body is missing, first complete the character cel, and do not stretch clothing or add legs in code. Contact close-ups may deliberately keep the forearm off-frame, so not every shot is forced to be full body; cropping must serve the information and must not accidentally cut a person in half or hide a wrong connection.
+- **Keep body left/right separate from screen left/right.** In key action notes, state which of the character's own hands is used, where the hand enters from, which side of the body the elbow/forearm reconnects to, the grip point/support point, palm/thumb orientation and front/back occlusion. Check side by side with the full-body character. Do not pass just because an isolated hand looks natural, and do not directly mirror assets with asymmetric character/prop features. If there is no natural connection, redraw the complete action unit, or cut contact detail → result → reaction per the approved plan.
+- **State the purpose of spatial motion first.** For each shot write the fixed or moving camera position, the moving subject, same-plane layers, foreground/background depth and the settle point. Camera motion uses a shared transform for the same world relationships; feet, contact shadows, fallen branches, tabletop and supported props stay registered. Depth differential speed must have a real layering basis; you cannot slide the background alone to fake a push-in. When leaves are already painted into the background, panning the base image is not wind-blown foliage; wind motion needs an independent local layer/state and a reasonable pivot. Shots that do not need to move may hold still.
 
-## 关键姿势与实际编码成片
+## Key poses and the actual encoded finished video
 
-1. **构图检查**：逐镜看目标画幅首/中/尾及最大位移处。全身镜头顶至脚底完整、无贴边或字幕遮挡；近景保留能读懂的接触位置。两种比例分别检查，横屏通过不传给竖屏。
-2. **方向检查**：看接近、首次接触、变化、结果、反应与切点前后；核对角色自身左右、腕肘回接、袖口/肤色、持物、桌后遮挡和跨镜方向。不能只看首尾静帧。
-3. **背景运动检查**：看完整运动路径和机位收稳后的区间，重点比较脚底/地面、手/物、物/支撑面和背景树叶。检查脚滑、漂浮、背景与地面错速、无动机横漂、整个人绕脚旋转、停点后继续飘；静止本身不是失败。V5 开头修正的是独立底图横移，不能把“所有背景禁止运动”作为结论。
-4. **全角色画风复核**：实际编码画面中的全部角色、近景手及新角度与共同人物板并排；修正错误后复查受影响镜头。原画通过不代表合成缩放、翻转和遮挡仍然正确。
+1. **Composition check**: for each shot look at the first/middle/last frames of the target aspect ratio and the point of maximum displacement. Full-body shots are complete from crown to sole, with no edge contact or caption occlusion; close-ups keep a readable contact position. Check both ratios separately; a landscape pass does not carry over to portrait.
+2. **Direction check**: look at approach, first contact, change, result, reaction and the frames before and after the cut; verify the character's own left/right, wrist and elbow reconnection, cuff/skin tone, held object, occlusion behind the table and cross-shot direction. Do not look only at the first and last still frames.
+3. **Background motion check**: look at the complete motion path and the interval after the camera position settles, comparing feet/ground, hand/object, object/support surface and background foliage. Check for foot sliding, floating, background and ground moving at mismatched speeds, unmotivated lateral drift, the whole character rotating around the feet, and continued drifting after the settle point; stillness itself is not a failure. What the V5 opening fixed was the independent base-image pan — do not conclude that "all background motion is forbidden".
+4. **All-character style recheck**: place all characters, close-up hands and new angles in the actual encoded picture side by side with the shared character board; after fixing errors, recheck the affected shots. A pass on the original drawing does not mean composite scaling, flipping and occlusion are still correct.
 
-在实际 MP4 中沿完整运镜及停点检查脚边、地影和支撑面。脚边露出非设计的矩形贴片、遮住落脚点，或支撑面与场景透视错位，都将该镜的 `spatial_motion` 判退并记录时间点。多余叠层移除，叙事需要的支撑按场景透视和遮挡重画，再复查受影响镜头。
+In the actual MP4, check the foot edge, ground shadow and support surface along the complete camera move and at the settle point. If a non-design rectangular patch shows at the foot edge, the landing point is covered, or the support surface is misaligned with the scene perspective, fail that shot's `spatial_motion` and record the time point. Remove extra overlay layers, redraw supports needed by the narrative according to scene perspective and occlusion, and then recheck the affected shots.
 
-检查优先后台解码、合适尺寸拼板和必要原帧，再看正常速度运动。使用可用的聊天内/内置预览；不要为检查擅自抢占用户桌面或操作原生播放器。工具不能实际播放/听音时如实保持相应项 pending，抽帧不冒充完整回放。
+For checks, prefer background decoding, appropriately sized contact sheets and necessary original frames, then look at motion at normal speed. Use the available in-chat/built-in preview; do not take over the user's desktop or operate a native player on your own for checking. When the tool cannot actually play/listen, honestly keep the corresponding items pending; extracted frames do not pass for complete playback.
 
-## 默认导出的检查记录
+## Check records exported by default
 
-`proposal`、`keyposes`、`preview`、`render` 的报告自动带 `quality_review`。提案检查共同画风和目标画幅构图；所有阶段增加逐镜 `shot_language`，记录本镜时段、新信息和机位选择，并在收尾核对观众能否看清开头铺垫的结果。关键姿势增加手臂方向；实际视频增加背景/接触空间运动；全片增加 `causal_readability`，静音以 1× 看完，记录触发、首个变化、结局及各自时间点。效果跨空间传播时也记录抵达目标及目标开始变化的时间。切镜遮掉关键接触、目标提前反应、或须靠旁白补足画面因果，均判退。每镜独立列项，初始全部 `pending`，不会因为导出成功自动变成合格。
+Reports for `proposal`, `keyposes`, `preview` and `render` automatically carry `quality_review`. The proposal checks shared style and target-aspect composition; all stages add per-shot `shot_language`, recording the shot's time range, new information and camera position choice, and at wrap-up verifying whether the audience can see the result planted at the opening. Key poses add arm direction; the actual video adds background/contact spatial motion; the whole film adds `causal_readability` — watch muted at 1× and record the trigger, the first change, the outcome and each one's time point. When an effect propagates across space, also record when it reaches the target and when the target starts changing. If a cut hides a key contact, the target reacts early, or the picture causality has to be made up by narration, fail it. Each shot is listed as its own item, all initially `pending`; they never become qualified automatically because the export succeeded.
 
-代理实际看过后填写每项 `status: accepted`、`reviewer`、具体 `notes`（镜号/时间、预期与看到的结果）和 `evidence: [{path, sha256}]`。证据使用该报告 `artifacts` 内已绑定的真实板图或视频；额外抽帧/拼板须先加入 artifacts 并核实指纹。视频阶段的逐镜构图、方向、镜头信息、空间运动及全片因果还须引用实际 MP4，不能只引用生成前草图。无可见手臂等不适用项可写 `not_applicable`，仍需说明原因与证据；固定镜头应记录为空间关系稳定，不能笼统全部填 N/A。任何 failed/pending 项先修；代理内部审查与用户批准分别记录。
+After the agent has actually looked, fill in each item's `status: accepted`, `reviewer`, specific `notes` (shot number/time, expected versus observed result) and `evidence: [{path, sha256}]`. Evidence uses real board images or video already bound in that report's `artifacts`; extra extracted frames/contact sheets must first be added to artifacts and their fingerprints verified. Per-shot composition, direction, shot information, spatial motion and whole-film causality at the video stage must also cite the actual MP4, not just pre-generation sketches. Items that do not apply, such as no visible arm, may be written `not_applicable`, but still need the reason and evidence; a fixed shot should be recorded as spatially stable, not blanket-filled with N/A. Fix any failed/pending items first; record agent internal review and user approval separately.
 
-现有 `approve` 在记录新批准前核对这些审查记录和证据；不新增用户审批阶段，不撤销未改变镜头的有效历史批准。新批准绑定独立的已审报告快照；继续补审原报告中的其他镜头不会撤销先前有效的局部批准。显式的视觉、技术或听音失败会阻止检查通过；pending 不补签为听审或用户认可。完成成片后，在交付前执行：
+The existing `approve` verifies these review records and evidence before recording a new approval; it adds no user approval stage and does not revoke valid historical approvals for unchanged shots. A new approval binds an independent snapshot of the reviewed report; continuing to supplement review of other shots in the original report does not revoke previously valid partial approvals. Explicit visual, technical or listening failures block the check from passing; pending is not back-filled as listening review or user approval. After the finished video is complete, run before delivery:
 
 ```sh
 node scripts/autopilot.mjs validate /absolute/project --review /absolute/project/outputs/film-v1.report.json
 ```
 
-此命令核对当前提案/镜头指纹、实际产物与已填写检查项，不会识别画面好坏。审查者不能为过门槛批量填 accepted。完整回放、实际听音与用户验收继续独立记录；未知不补签。代理填写和验证记录，不要求用户编辑 JSON。
+This command checks the current proposal/shot fingerprints, actual artifacts and filled-in check items; it does not recognize whether the picture is good or bad. Reviewers must not bulk-fill accepted just to pass the gate. Complete playback, actual listening and user acceptance continue to be recorded independently; unknowns are not back-filled. The agent fills in and verifies the records; users are not required to edit JSON.
 
-## 默认字幕、音效和背景乐的完整性验收
+## Default completeness acceptance for captions, sound effects and background music
 
-选 B8 后自动执行[B1–B9 成片完整性门禁](b-delivery-completeness.md)，并完成本文件原有视觉验收。按本风格样片的字幕呈现、剧情音效和配乐方向制作；逐项核实它们实际进入最终 MP4。缺项、未查或工具不可用，均不能标记完整达标；字幕侧车、已下载音频和编码成功不能代替成片证据。保留原有手绘角色、接触姿态、语义字幕和场景声音，配乐贴合故事。用户明确豁免及叙事性局部静默按通用门禁留证，不把制作困难当作豁免。
+Once B8 is selected, automatically run the [B1–B9 finished-video completeness gate](b-delivery-completeness.md), and complete this file's existing visual acceptance. Produce captions, story sound effects and music direction following this style's sample; verify item by item that they actually made it into the final MP4. Missing items, unchecked items or unavailable tools all block a complete/pass claim; caption sidecars, downloaded audio and successful encoding cannot replace finished-video evidence. Keep the existing hand-drawn characters, contact poses, semantic captions and scene sound, with music that fits the story. Explicit user exemptions and narrative local silence are documented under the shared gate; production difficulty is not an exemption.
 
 ```sh
 node scripts/b-delivery-completeness.mjs init --style B8 --ratio 16:9 --media /absolute/candidate.mp4 --output /absolute/completeness-review.json
 node scripts/b-delivery-completeness.mjs check /absolute/completeness-review.json
 ```
 
-命令使用本次实际比例和输出路径；新记录默认全部未检查。机械门禁只核实证据完整性，画面效果和实际听感仍需如实审看、审听。既有样片批准和音乐许可结论保持各自原有范围。
+The commands use this run's actual ratio and output path; new records default to all unchecked. The mechanical gate only verifies evidence completeness; picture quality and actual sound still require honest viewing and listening. Existing sample approvals and music licensing conclusions keep their own original scope.
