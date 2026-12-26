@@ -12,12 +12,12 @@ Reference-guided amber-noir look with Gemini Puck narration and its own finishin
 
 ## Read first
 
-- [references/amber-noir.md](../../references/amber-noir.md)
+- [styles/a6-amber-noir/references/amber-noir.md](references/amber-noir.md)
 
 ## Style references
 
-- [references/a6-reference-prompts.md](../../references/a6-reference-prompts.md)
-- [references/a6-finishing.md](../../references/a6-finishing.md)
+- [styles/a6-amber-noir/references/a6-reference-prompts.md](references/a6-reference-prompts.md)
+- [styles/a6-amber-noir/references/a6-finishing.md](references/a6-finishing.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -63,18 +63,18 @@ Reference-guided amber-noir look with Gemini Puck narration and its own finishin
 
 ## Scripts
 
-- [scripts/a6_reference_check.py](../../scripts/a6_reference_check.py)
-- [scripts/a6_finish.py](../../scripts/a6_finish.py)
+- [styles/a6-amber-noir/scripts/a6_reference_check.py](scripts/a6_reference_check.py)
+- [styles/a6-amber-noir/scripts/a6_finish.py](scripts/a6_finish.py)
 
 ## Assets
 
-- [assets/a6](../../assets/a6)
+- [styles/a6-amber-noir/assets/a6](assets/a6)
 
 ## Tests
 
-- [tests/test_a6_references.py](../../tests/test_a6_references.py)
-- [tests/fixtures/a6-coastal-station.plan.json](../../tests/fixtures/a6-coastal-station.plan.json)
-- [tests/fixtures/a6-night-library.plan.json](../../tests/fixtures/a6-night-library.plan.json)
+- [styles/a6-amber-noir/tests/test_a6_references.py](tests/test_a6_references.py)
+- [styles/a6-amber-noir/tests/a6-coastal-station.plan.json](tests/a6-coastal-station.plan.json)
+- [styles/a6-amber-noir/tests/a6-night-library.plan.json](tests/a6-night-library.plan.json)
 
 ## Resolve
 

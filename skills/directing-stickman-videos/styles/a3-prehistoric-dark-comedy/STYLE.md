@@ -12,7 +12,7 @@ Earthy prehistoric world with white filled heads, expressive faces and dark-come
 
 ## Read first
 
-- [references/prehistoric-dark-comedy.md](../../references/prehistoric-dark-comedy.md)
+- [styles/a3-prehistoric-dark-comedy/references/prehistoric-dark-comedy.md](references/prehistoric-dark-comedy.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 

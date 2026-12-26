@@ -7,10 +7,10 @@
 - Engine: B · Code Engine
 - Aliases: Colorful Hand-Drawn
 - Module: `styles/b2-colorful-handdrawn/`
-- Entry reference: [references/b2-colorful-handdrawn.md](../../references/b2-colorful-handdrawn.md)
+- Entry reference: [styles/b2-colorful-handdrawn/references/b2-colorful-handdrawn.md](./references/b2-colorful-handdrawn.md)
 - Preview image: [assets/style-previews/b2.jpg](../../assets/style-previews/b2.jpg)
 - Shared packs: Core guidance (both engines) (`core`); B · Code Engine runtime (`b-runtime`); B1–B9 cross-platform code playbook (`b-code-playbook`)
-- Style-specific assets: [assets/b2](../../assets/b2)
+- Style-specific assets: [styles/b2-colorful-handdrawn/assets/b2](./assets/b2)
 - Style-specific scripts and examples: none listed in `styles/index.json`; the entry reference requires the shared [scripts/b-code-motion-kit.mjs](../../scripts/b-code-motion-kit.mjs) from the `b-runtime` pack
 - Runtime declaration: `version: 1, style: "B2"` with the shared runtime manifest
 
@@ -22,7 +22,7 @@
 - Avoid a sterile dashboard, glossy 3D or a black-and-white B1 grid.
 - At most one primary subject plus one clean prop or card per composition, with at least 55% `#F4EFE4` breathing room.
 - Zero unspoken wall callout boxes, and zero duplicate mugs or progress bars over tabletop plates.
-- When generating new room or tabletop plates or isolated props (built-in generator, `scripts/apimart-image.mjs` prioritising `gpt-image-2` by default with optional `nano-banana-2`/`3`, or `scripts/gemini-media.mjs`), always pass `--reference assets/b2/approved-style-board.jpg` as an image reference input to lock the palette and line quality.
+- When generating new room or tabletop plates or isolated props (built-in generator, `scripts/apimart-image.mjs` prioritising `gpt-image-2` by default with optional `nano-banana-2`/`3`, or `scripts/gemini-media.mjs`), always pass `--reference styles/b2-colorful-handdrawn/assets/b2/approved-style-board.jpg` as an image reference input to lock the palette and line quality.
 
 ### Mandatory background/character split
 
@@ -90,7 +90,7 @@
 
 ## Hard rules and negative constraints
 
-- Always pass `--reference assets/b2/approved-style-board.jpg` when generating new B2 plates or isolated props, across Codex, OpenCode, Claude Code or Antigravity.
+- Always pass `--reference styles/b2-colorful-handdrawn/assets/b2/approved-style-board.jpg` when generating new B2 plates or isolated props, across Codex, OpenCode, Claude Code or Antigravity.
 - Never bake the character into a plate and never paste boxed background cutouts onto plain paper.
 - Do not paste the same presenter or phone composition under unrelated speech.
 - A new topic or different props in the same room is not sufficient visual variety; redesign the staging before rendering if the new story still reads as the same room and standing presenter.
@@ -129,22 +129,22 @@
 
 ## Files to read
 
-- Entry reference: [references/b2-colorful-handdrawn.md](../../references/b2-colorful-handdrawn.md)
+- Entry reference: [styles/b2-colorful-handdrawn/references/b2-colorful-handdrawn.md](./references/b2-colorful-handdrawn.md)
 - Shared B1-B3 native portrait contract: [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md)
 - Shared B1-B3 reference-effect acceptance protocol: [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
 - Shared motion kit required by the entry reference: [scripts/b-code-motion-kit.mjs](../../scripts/b-code-motion-kit.mjs)
-- Style assets: [assets/b2](../../assets/b2)
+- Style assets: [styles/b2-colorful-handdrawn/assets/b2](./assets/b2)
 - Preview image: [assets/style-previews/b2.jpg](../../assets/style-previews/b2.jpg)
 - Module index card: [STYLE.md](STYLE.md)
 
 Baseline media named by the references:
 
-- [assets/b2/approved-style-board.jpg](../../assets/b2/approved-style-board.jpg) and its provenance [assets/b2/approved-style-board.json](../../assets/b2/approved-style-board.json)
-- [assets/b2/public-showcases/b2-colorful-sleep.mp4](../../assets/b2/public-showcases/b2-colorful-sleep.mp4)
-- [assets/b2/public-showcases/b2-colorful-phone-weather.mp4](../../assets/b2/public-showcases/b2-colorful-phone-weather.mp4)
-- [assets/b2/public-showcase.json](../../assets/b2/public-showcase.json)
-- [assets/b2/portrait-approved-2026-11-13.mp4](../../assets/b2/portrait-approved-2026-11-13.mp4) and [assets/b2/portrait-approved-2026-11-13.json](../../assets/b2/portrait-approved-2026-11-13.json)
+- [styles/b2-colorful-handdrawn/assets/b2/approved-style-board.jpg](./assets/b2/approved-style-board.jpg) and its provenance [styles/b2-colorful-handdrawn/assets/b2/approved-style-board.json](./assets/b2/approved-style-board.json)
+- [styles/b2-colorful-handdrawn/assets/b2/public-showcases/b2-colorful-sleep.mp4](./assets/b2/public-showcases/b2-colorful-sleep.mp4)
+- [styles/b2-colorful-handdrawn/assets/b2/public-showcases/b2-colorful-phone-weather.mp4](./assets/b2/public-showcases/b2-colorful-phone-weather.mp4)
+- [styles/b2-colorful-handdrawn/assets/b2/public-showcase.json](./assets/b2/public-showcase.json)
+- [styles/b2-colorful-handdrawn/assets/b2/portrait-approved-2026-11-13.mp4](./assets/b2/portrait-approved-2026-11-13.mp4) and [styles/b2-colorful-handdrawn/assets/b2/portrait-approved-2026-11-13.json](./assets/b2/portrait-approved-2026-11-13.json)
 
 ## Source of truth
 
-This file is a derived summary of [references/b2-colorful-handdrawn.md](../../references/b2-colorful-handdrawn.md) and the two shared B1-B3 contracts, [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md) and [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/b2-colorful-handdrawn/references/b2-colorful-handdrawn.md](./references/b2-colorful-handdrawn.md) and the two shared B1-B3 contracts, [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md) and [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

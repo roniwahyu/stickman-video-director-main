@@ -12,7 +12,7 @@ Minimal expressive stickman cast inside colorful cartoon locations with gentle l
 
 ## Read first
 
-- [references/cozy-storytelling.md](../../references/cozy-storytelling.md)
+- [styles/a4-cozy-storytelling/references/cozy-storytelling.md](references/cozy-storytelling.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 

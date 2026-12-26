@@ -11,6 +11,7 @@ import argparse
 import hashlib
 import re
 from pathlib import Path
+from skill_paths import resolve
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--scope", choices=("integrated", "a", "published"), default="published",
@@ -20,6 +21,10 @@ args = parser.parse_args()
 root = (args.repo or Path(__file__).resolve().parents[2]).resolve()
 skill = root / "skills/directing-stickman-videos"
 references = skill / "references"
+
+
+def ref(name):
+    return resolve(skill, Path("references") / name)
 
 
 def section(text, heading):
@@ -54,7 +59,7 @@ sections = {
         "## 2. Style 1: Classic Minimalist": "37d6137eac3272550250426f450034a57aa771d45c68c848c023600dc436a999",
         "### Character DNA Anchors (Anti-Deformation Lock)": "27debae2e35b933a21f5b31ea035e886bd9ed06ce557091d32bf2e0089211c94",
         "### Sub-Style 2B: Cinematic Story": "d7b308d1e7e62fab9da02ea018665f388ab81518f9167da95bde33ea240c609c",
-        "## 5. Style 5: Historical Cartoon": "4a3de455f2210ff51adb3d47f8fd4a1412929316650921786bd3921ba773f31a",
+        "## 5. Style 5: Historical Cartoon": "ed1355822f13c965b83192f944eb1451ea0b2c10c420c0cdb506cb2b955bad4d",
     },
     "prehistoric-dark-comedy.md": {
         "## Fixed style, variable cast": "7a0aeeac78e9ed4c74d4b0079a807a17224ea818f0bab23b3225047c6394f0f6",
@@ -77,13 +82,13 @@ sections = {
     },
 }
 for name, headings in sections.items():
-    text = (references / name).read_text()
+    text = ref(name).read_text()
     for heading, digest in headings.items():
         frozen(f"{name}: {heading}", section(text, heading), digest)
 
 # Preserve the complete 2A scene/negative/physical-motion material, stopping at
 # the exact Pacing bullet whose fixed ten-second requirement was superseded.
-catalog = (references / "style-catalog.md").read_text()
+catalog = ref("style-catalog.md").read_text()
 frozen("2A scene, negatives and physical motion", bounded(
     catalog, "### Sub-Style 2A: Modern Studio Tech (Minimalist Tech)\n", "- **Pacing**:"),
     "1195d17a73bd050d6d825d15e573283aacc68a5dcbe3f2aceacb1f33395506ee")
@@ -91,7 +96,7 @@ frozen("2A scene, negatives and physical motion", bounded(
 # The entry's A1–A5 content moved into a reference. Freeze its surviving anatomy,
 # palette, scene/continuity instructions and full Zeke identity independently of
 # the new setup/workflow prose and the relocated relative reference path.
-direction = (references / "a1-a5-direction.md").read_text()
+direction = ref("a1-a5-direction.md").read_text()
 frozen("A1 anatomy and palette moved from entry", bounded(
     direction, "Keep two arms and two legs,", "- For Style 2 (Modern Beanie Zeke)"),
     "eb2fd7c44a1c03d120c57bf8d76e58376c0e9c14fa67972b0de0e4570041d040")
@@ -106,7 +111,7 @@ frozen("Zeke full identity anchor moved from entry", anchors[0],
 # All nine historical example prompt/continuity blocks stay byte-identical,
 # including their sample-specific models, ten-second beats, voice and dialogue.
 # Introductory text now labels those settings as historical examples.
-examples = (references / "examples.md").read_text()
+examples = ref("examples.md").read_text()
 blocks = re.findall(r"^```text\n.*?^```\n?", examples, re.M | re.S)
 assert len(blocks) == 9, "Do not omit or add historical example prompt blocks"
 frozen("nine historical example text blocks", "\n".join(blocks),
@@ -116,7 +121,7 @@ frozen("nine historical example text blocks", "\n".join(blocks),
 # Its approved rich-face, short-white-neck, contact-mitten drawing and era/cast
 # sections retain the published fingerprints; historical sample prompts above
 # retain their exact old timings, voices and dialogue as historical evidence.
-a5 = (references / "historical-cartoon.md").read_text()
+a5 = ref("historical-cartoon.md").read_text()
 for heading, digest in {
     "## Fixed drawing grammar": "00a5e8a6f5a1d8c7cb37ce7454a52f48a30fac164af64e44d4958138d8a98c59",
     "## Phase A: era and cast": "8393b9afe9ac504a2765bb88a9dd70df948aa810e7de946d182027e4e1c07db5",
@@ -126,7 +131,7 @@ for heading, digest in {
 # Freeze Omni's visual negatives independently of its one authorized audio
 # bullet: speech may now be native only when explicitly selected. A narrowly
 # removed audio bullet must not hide changes to anatomy, scene or text locks.
-omni = (references / "omni-flash-prompt-contract.md").read_text()
+omni = ref("omni-flash-prompt-contract.md").read_text()
 visual_negatives, removed = re.subn(
     r"^- altered, omitted, repeated, reordered, or added dialogue[^\n]*\n",
     "", section(omni, "## Negative contract"), flags=re.M)
@@ -139,7 +144,7 @@ frozen("Omni visual negatives excluding migrated speech policy", visual_negative
 native_voice = """```text
 One off-screen adult male narrator throughout. General American accent, warm clean baritone, medium-low pitch, gentle chest resonance, no raspiness or breathiness. Calm conversational delivery, restrained pitch variation, steady speaking pace, and close, dry studio sound. Keep the same vocal timbre, register, accent, pace, and recording quality throughout. Emotional progression belongs to the visuals and music; do not change the narrator's voice or switch to character dialogue.
 ```"""
-voice = (references / "voice-continuity.md").read_text()
+voice = ref("voice-continuity.md").read_text()
 assert native_voice in catalog and native_voice in voice, "Preserve the reusable complete native voice example"
 assert "a-audio-timeline-and-review.md" in catalog and "not the current assembly instructions" in catalog
 print(f"[{args.scope}] Frozen A1–A5 drawing, character, native voice examples and historical samples preserved.")

@@ -129,6 +129,13 @@
         "tests/b6-b8-plate-compositor.test.mjs",
         "tests/b6_b8_plate_compositor_test.py"
       ]
+    },
+    "b1-b3-portrait": {
+      "title": "B1–B3 native portrait and reference acceptance",
+      "references": [
+        "references/b1-b2-b3-native-portrait.md",
+        "references/b1-b2-b3-reference-acceptance.md"
+      ]
     }
   },
   "styles": [
@@ -137,600 +144,699 @@
       "slug": "a1-classic-minimal",
       "name": "Classic Minimalist (Light / Dark)",
       "engine": "A",
-      "aliases": ["Style 1", "Classic Minimalist", "minimal line art"],
+      "aliases": [
+        "Style 1",
+        "Classic Minimalist",
+        "minimal line art"
+      ],
       "summary": "Monochrome line-art stickman on a pure white or pitch-black canvas with up to three accent colors. Prompt-first Model Engine route.",
       "preview": "assets/style-previews/a1.jpg",
-      "entry": "references/a1-prompt-structure.md",
+      "entry": "styles/a1-classic-minimal/references/a1-prompt-structure.md",
       "references": [
-        "references/a1-prompt-structure.md"
+        "styles/a1-classic-minimal/references/a1-prompt-structure.md"
       ],
-      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
-      "scripts": [],
-      "assets": [],
-      "examples": [],
-      "tests": []
+      "sharedGroups": [
+        "core",
+        "a-workflow",
+        "a1-a5-catalog"
+      ],
+      "description": "styles/a1-classic-minimal/DESCRIPTION.md"
     },
     {
       "id": "A2",
       "slug": "a2-modern-beanie",
       "name": "Modern Beanie Zeke (2A Studio Tech / 2B Cinematic Story)",
       "engine": "A",
-      "aliases": ["Style 2", "Style 2A", "Style 2B", "Modern Beanie Zeke"],
+      "aliases": [
+        "Style 2",
+        "Style 2A",
+        "Style 2B",
+        "Modern Beanie Zeke"
+      ],
       "summary": "Red-beanie, yellow-tee stickman staged either in a white studio-tech space with glass UI (2A) or in full-color cinematic scenes (2B).",
       "preview": "assets/style-previews/a2.jpg",
       "entry": "references/style-catalog.md",
-      "references": [],
-      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
-      "scripts": [],
-      "assets": [
-        "assets/a2"
+      "sharedGroups": [
+        "core",
+        "a-workflow",
+        "a1-a5-catalog"
       ],
-      "examples": [],
-      "tests": []
+      "assets": [
+        "styles/a2-modern-beanie/assets/a2"
+      ],
+      "description": "styles/a2-modern-beanie/DESCRIPTION.md"
     },
     {
       "id": "A3",
       "slug": "a3-prehistoric-dark-comedy",
       "name": "Prehistoric Hand-Drawn / Dark Comedy",
       "engine": "A",
-      "aliases": ["Style 3", "Prehistoric Hand-Drawn", "Dark Comedy"],
+      "aliases": [
+        "Style 3",
+        "Prehistoric Hand-Drawn",
+        "Dark Comedy"
+      ],
       "summary": "Earthy prehistoric world with white filled heads, expressive faces and dark-comedy beats; overrides the generic A1–A5 motion and music rules.",
       "preview": "assets/style-previews/a3.jpg",
-      "entry": "references/prehistoric-dark-comedy.md",
+      "entry": "styles/a3-prehistoric-dark-comedy/references/prehistoric-dark-comedy.md",
       "references": [
-        "references/prehistoric-dark-comedy.md"
+        "styles/a3-prehistoric-dark-comedy/references/prehistoric-dark-comedy.md"
       ],
-      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
-      "scripts": [],
-      "assets": [],
-      "examples": [],
-      "tests": []
+      "sharedGroups": [
+        "core",
+        "a-workflow",
+        "a1-a5-catalog"
+      ],
+      "description": "styles/a3-prehistoric-dark-comedy/DESCRIPTION.md"
     },
     {
       "id": "A4",
       "slug": "a4-cozy-storytelling",
       "name": "Cozy Storytelling",
       "engine": "A",
-      "aliases": ["Style 4", "Cozy Storytelling"],
+      "aliases": [
+        "Style 4",
+        "Cozy Storytelling"
+      ],
       "summary": "Minimal expressive stickman cast inside colorful cartoon locations with gentle light; each narrative segment normally establishes a new location.",
       "preview": "assets/style-previews/a4.jpg",
-      "entry": "references/cozy-storytelling.md",
+      "entry": "styles/a4-cozy-storytelling/references/cozy-storytelling.md",
       "references": [
-        "references/cozy-storytelling.md"
+        "styles/a4-cozy-storytelling/references/cozy-storytelling.md"
       ],
-      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
-      "scripts": [],
-      "assets": [],
-      "examples": [],
-      "tests": []
+      "sharedGroups": [
+        "core",
+        "a-workflow",
+        "a1-a5-catalog"
+      ],
+      "description": "styles/a4-cozy-storytelling/DESCRIPTION.md"
     },
     {
       "id": "A5",
       "slug": "a5-historical-cartoon",
       "name": "Historical Cartoon",
       "engine": "A",
-      "aliases": ["Style 5", "Historical Cartoon"],
+      "aliases": [
+        "Style 5",
+        "Historical Cartoon"
+      ],
       "summary": "Stickman cast in era-specific costume inside painted historical settings; freeze the drawing grammar and change the era pack per story.",
       "preview": "assets/style-previews/a5.jpg",
-      "entry": "references/historical-cartoon.md",
+      "entry": "styles/a5-historical-cartoon/references/historical-cartoon.md",
       "references": [
-        "references/historical-cartoon.md"
+        "styles/a5-historical-cartoon/references/historical-cartoon.md"
       ],
-      "sharedGroups": ["core", "a-workflow", "a1-a5-catalog"],
-      "scripts": [],
-      "assets": [],
-      "examples": [],
-      "tests": []
+      "sharedGroups": [
+        "core",
+        "a-workflow",
+        "a1-a5-catalog"
+      ],
+      "description": "styles/a5-historical-cartoon/DESCRIPTION.md"
     },
     {
       "id": "A6",
       "slug": "a6-amber-noir",
       "name": "Amber Noir",
       "engine": "A",
-      "aliases": ["Amber Noir"],
+      "aliases": [
+        "Amber Noir"
+      ],
       "summary": "Reference-guided amber-noir look with Gemini Puck narration and its own finishing pass; bypasses the A1–A5 direction reference.",
       "preview": "assets/style-previews/a6.jpg",
-      "entry": "references/amber-noir.md",
+      "entry": "styles/a6-amber-noir/references/amber-noir.md",
       "references": [
-        "references/amber-noir.md",
-        "references/a6-reference-prompts.md",
-        "references/a6-finishing.md"
+        "styles/a6-amber-noir/references/amber-noir.md",
+        "styles/a6-amber-noir/references/a6-reference-prompts.md",
+        "styles/a6-amber-noir/references/a6-finishing.md"
       ],
-      "sharedGroups": ["core", "a-workflow"],
+      "sharedGroups": [
+        "core",
+        "a-workflow"
+      ],
       "scripts": [
-        "scripts/a6_reference_check.py",
-        "scripts/a6_finish.py"
+        "styles/a6-amber-noir/scripts/a6_reference_check.py",
+        "styles/a6-amber-noir/scripts/a6_finish.py"
       ],
       "assets": [
-        "assets/a6"
+        "styles/a6-amber-noir/assets/a6"
       ],
-      "examples": [],
       "tests": [
-        "tests/test_a6_references.py",
-        "tests/fixtures/a6-coastal-station.plan.json",
-        "tests/fixtures/a6-night-library.plan.json"
-      ]
+        "styles/a6-amber-noir/tests/test_a6_references.py",
+        "styles/a6-amber-noir/tests/a6-coastal-station.plan.json",
+        "styles/a6-amber-noir/tests/a6-night-library.plan.json"
+      ],
+      "description": "styles/a6-amber-noir/DESCRIPTION.md"
     },
     {
       "id": "A7",
       "slug": "a7-rubber-hose",
       "name": "Rubber Hose Animation",
       "engine": "A",
-      "aliases": ["Rubber Hose Animation"],
+      "aliases": [
+        "Rubber Hose Animation"
+      ],
       "summary": "1930s ink-and-paint rubber-hose animation driven by frozen four-block prompts, reference material and actual-output acceptance.",
       "preview": "assets/style-previews/a7.jpg",
-      "entry": "references/rubber-hose.md",
+      "entry": "styles/a7-rubber-hose/references/rubber-hose.md",
       "references": [
-        "references/rubber-hose.md",
-        "references/a7-prompt-contract.md",
-        "references/a7-acceptance.md"
+        "styles/a7-rubber-hose/references/rubber-hose.md",
+        "styles/a7-rubber-hose/references/a7-prompt-contract.md",
+        "styles/a7-rubber-hose/references/a7-acceptance.md"
       ],
-      "sharedGroups": ["core", "a-workflow"],
-      "scripts": [],
+      "sharedGroups": [
+        "core",
+        "a-workflow"
+      ],
       "assets": [
-        "assets/a7"
+        "styles/a7-rubber-hose/assets/a7"
       ],
-      "examples": [],
-      "tests": []
+      "description": "styles/a7-rubber-hose/DESCRIPTION.md"
     },
     {
       "id": "A8",
       "slug": "a8-ghibli",
       "name": "Studio Ghibli Style",
       "engine": "A",
-      "aliases": ["Studio Ghibli Style"],
+      "aliases": [
+        "Studio Ghibli Style"
+      ],
       "summary": "Hand-painted Ghibli-style look; start text-to-video and continue scenes by reusing the last approved frame as the next start frame.",
       "preview": "assets/style-previews/a8.jpg",
-      "entry": "references/a8-production-guide.md",
+      "entry": "styles/a8-ghibli/references/a8-production-guide.md",
       "references": [
-        "references/a8-production-guide.md",
-        "references/a8-summer-two-roles-prompts.md"
+        "styles/a8-ghibli/references/a8-production-guide.md",
+        "styles/a8-ghibli/references/a8-summer-two-roles-prompts.md"
       ],
-      "sharedGroups": ["core", "a-workflow"],
-      "scripts": [],
+      "sharedGroups": [
+        "core",
+        "a-workflow"
+      ],
       "assets": [
-        "assets/a8"
+        "styles/a8-ghibli/assets/a8"
       ],
-      "examples": [],
-      "tests": []
+      "description": "styles/a8-ghibli/DESCRIPTION.md"
     },
     {
       "id": "A9",
       "slug": "a9-voxel-sandbox",
       "name": "Voxel Sandbox",
       "engine": "A",
-      "aliases": ["Voxel Sandbox"],
+      "aliases": [
+        "Voxel Sandbox"
+      ],
       "summary": "Voxel sandbox look with its own production and acceptance reference.",
       "preview": "assets/style-previews/a9.jpg",
-      "entry": "references/a9-voxel-sandbox.md",
+      "entry": "styles/a9-voxel-sandbox/references/a9-voxel-sandbox.md",
       "references": [
-        "references/a9-voxel-sandbox.md"
+        "styles/a9-voxel-sandbox/references/a9-voxel-sandbox.md"
       ],
-      "sharedGroups": ["core", "a-workflow"],
-      "scripts": [],
-      "assets": [],
-      "examples": [],
-      "tests": []
+      "sharedGroups": [
+        "core",
+        "a-workflow"
+      ],
+      "description": "styles/a9-voxel-sandbox/DESCRIPTION.md"
     },
     {
       "id": "A10",
       "slug": "a10-paper-stop-motion",
       "name": "Paper Stop Motion",
       "engine": "A",
-      "aliases": ["Paper Stop Motion"],
+      "aliases": [
+        "Paper Stop Motion"
+      ],
       "summary": "Paper stop-motion look with a prompt preflight check before generation.",
       "preview": "assets/style-previews/a10.jpg",
-      "entry": "references/a10-paper-stop-motion.md",
+      "entry": "styles/a10-paper-stop-motion/references/a10-paper-stop-motion.md",
       "references": [
-        "references/a10-paper-stop-motion.md",
-        "references/a10-character.txt"
+        "styles/a10-paper-stop-motion/references/a10-paper-stop-motion.md",
+        "styles/a10-paper-stop-motion/references/a10-character.txt"
       ],
-      "sharedGroups": ["core", "a-workflow"],
+      "sharedGroups": [
+        "core",
+        "a-workflow"
+      ],
       "scripts": [
-        "scripts/a10-prompt-preflight.py"
+        "styles/a10-paper-stop-motion/scripts/a10-prompt-preflight.py"
       ],
-      "assets": [],
-      "examples": [],
-      "tests": []
+      "description": "styles/a10-paper-stop-motion/DESCRIPTION.md"
     },
     {
       "id": "B1",
       "slug": "b1-minimal-line-art",
       "name": "Minimal Line Art",
       "engine": "B",
-      "aliases": ["Minimal Line Art", "minimal hand-drawn"],
+      "aliases": [
+        "Minimal Line Art",
+        "minimal hand-drawn"
+      ],
       "summary": "Minimal hand-drawn line art rendered locally by the Code Engine, with a handwritten hierarchy and sequential element builds.",
       "preview": "assets/style-previews/b1.jpg",
-      "entry": "references/b1-minimal-handdrawn.md",
+      "entry": "styles/b1-minimal-line-art/references/b1-minimal-handdrawn.md",
       "references": [
-        "references/b1-minimal-handdrawn.md",
-        "references/b1-production-qa.md",
-        "references/b1-b2-b3-native-portrait.md",
-        "references/b1-b2-b3-reference-acceptance.md"
+        "styles/b1-minimal-line-art/references/b1-minimal-handdrawn.md",
+        "styles/b1-minimal-line-art/references/b1-production-qa.md"
       ],
-      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "sharedGroups": [
+        "core",
+        "b-runtime",
+        "b-code-playbook",
+        "b1-b3-portrait"
+      ],
       "scripts": [
-        "scripts/b1-ui-kit.mjs"
+        "styles/b1-minimal-line-art/scripts/b1-ui-kit.mjs"
       ],
       "assets": [
-        "assets/b1"
+        "styles/b1-minimal-line-art/assets/b1"
       ],
       "examples": [
-        "examples/b1"
+        "styles/b1-minimal-line-art/examples/b1"
       ],
-      "tests": []
+      "description": "styles/b1-minimal-line-art/DESCRIPTION.md"
     },
     {
       "id": "B2",
       "slug": "b2-colorful-handdrawn",
       "name": "Colorful Hand-Drawn",
       "engine": "B",
-      "aliases": ["Colorful Hand-Drawn"],
+      "aliases": [
+        "Colorful Hand-Drawn"
+      ],
       "summary": "Colorful hand-drawn explainer look rendered locally by the Code Engine.",
       "preview": "assets/style-previews/b2.jpg",
-      "entry": "references/b2-colorful-handdrawn.md",
+      "entry": "styles/b2-colorful-handdrawn/references/b2-colorful-handdrawn.md",
       "references": [
-        "references/b2-colorful-handdrawn.md",
-        "references/b1-b2-b3-native-portrait.md",
-        "references/b1-b2-b3-reference-acceptance.md"
+        "styles/b2-colorful-handdrawn/references/b2-colorful-handdrawn.md"
       ],
-      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
-      "scripts": [],
+      "sharedGroups": [
+        "core",
+        "b-runtime",
+        "b-code-playbook",
+        "b1-b3-portrait"
+      ],
       "assets": [
-        "assets/b2"
+        "styles/b2-colorful-handdrawn/assets/b2"
       ],
-      "examples": [],
-      "tests": []
+      "description": "styles/b2-colorful-handdrawn/DESCRIPTION.md"
     },
     {
       "id": "B3",
       "slug": "b3-retro-tv",
       "name": "Retro TV / Semantic Motion",
       "engine": "B",
-      "aliases": ["Retro TV", "CRT", "semantic motion"],
+      "aliases": [
+        "Retro TV",
+        "CRT",
+        "semantic motion"
+      ],
       "summary": "Retro CRT television look with semantic lines and purposeful motion; pure code with no API image generation.",
       "preview": "assets/style-previews/b3.jpg",
-      "entry": "references/b3-television.md",
+      "entry": "styles/b3-retro-tv/references/b3-television.md",
       "references": [
-        "references/b3-television.md",
-        "references/b3-semantic-motion.md",
-        "references/b1-b2-b3-native-portrait.md",
-        "references/b1-b2-b3-reference-acceptance.md"
+        "styles/b3-retro-tv/references/b3-television.md",
+        "styles/b3-retro-tv/references/b3-semantic-motion.md"
       ],
-      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "sharedGroups": [
+        "core",
+        "b-runtime",
+        "b-code-playbook",
+        "b1-b3-portrait"
+      ],
       "scripts": [
-        "scripts/b3-graphics.mjs",
-        "scripts/b3-semantic-motion.mjs",
-        "scripts/b3_crt_engine.py"
+        "styles/b3-retro-tv/scripts/b3-graphics.mjs",
+        "styles/b3-retro-tv/scripts/b3-semantic-motion.mjs",
+        "styles/b3-retro-tv/scripts/b3_crt_engine.py"
       ],
       "assets": [
-        "assets/b3"
+        "styles/b3-retro-tv/assets/b3"
       ],
-      "examples": [],
       "tests": [
-        "tests/b3-reference-pack.test.mjs",
-        "tests/b3-runtime.test.mjs",
-        "tests/b3-semantic-motion.test.mjs"
-      ]
+        "styles/b3-retro-tv/tests/b3-reference-pack.test.mjs",
+        "styles/b3-retro-tv/tests/b3-runtime.test.mjs",
+        "styles/b3-retro-tv/tests/b3-semantic-motion.test.mjs"
+      ],
+      "description": "styles/b3-retro-tv/DESCRIPTION.md"
     },
     {
       "id": "B4",
       "slug": "b4-survival-thriller",
       "name": "Survival Thriller",
       "engine": "B",
-      "aliases": ["Survival Thriller"],
+      "aliases": [
+        "Survival Thriller"
+      ],
       "summary": "Survival thriller with story-specific artwork, a three-second shot limit, white-glove drawing lock and independent picture/text reviews per language and ratio.",
       "preview": "assets/style-previews/b4.jpg",
-      "entry": "references/b4-survival-storytelling.md",
+      "entry": "styles/b4-survival-thriller/references/b4-survival-storytelling.md",
       "references": [
-        "references/b4-survival-storytelling.md",
-        "references/b4-asset-origin.md",
-        "references/b4-picture-animation.md",
-        "references/b4-audio-direction.md",
-        "references/b4-opening-direction.md",
-        "references/b4-typography-acceptance.md",
-        "references/b4-repeatability-check.md"
+        "styles/b4-survival-thriller/references/b4-survival-storytelling.md",
+        "styles/b4-survival-thriller/references/b4-asset-origin.md",
+        "styles/b4-survival-thriller/references/b4-picture-animation.md",
+        "styles/b4-survival-thriller/references/b4-audio-direction.md",
+        "styles/b4-survival-thriller/references/b4-opening-direction.md",
+        "styles/b4-survival-thriller/references/b4-typography-acceptance.md",
+        "styles/b4-survival-thriller/references/b4-repeatability-check.md"
       ],
-      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "sharedGroups": [
+        "core",
+        "b-runtime",
+        "b-code-playbook"
+      ],
       "scripts": [
-        "scripts/b4-runtime.mjs",
-        "scripts/b4-opening.mjs",
-        "scripts/b4-opening-visual-check.mjs",
-        "scripts/b4-opening-audio-check.mjs",
-        "scripts/b4-picture-review.mjs",
-        "scripts/b4-production-check.mjs",
-        "scripts/b4-typography-review.mjs",
-        "scripts/b4-style-lock.mjs",
-        "scripts/b4-lock-region.mjs",
-        "scripts/b4-asset-origin.mjs",
-        "scripts/b4-font-coverage.mjs"
+        "styles/b4-survival-thriller/scripts/b4-runtime.mjs",
+        "styles/b4-survival-thriller/scripts/b4-opening.mjs",
+        "styles/b4-survival-thriller/scripts/b4-opening-visual-check.mjs",
+        "styles/b4-survival-thriller/scripts/b4-opening-audio-check.mjs",
+        "styles/b4-survival-thriller/scripts/b4-picture-review.mjs",
+        "styles/b4-survival-thriller/scripts/b4-production-check.mjs",
+        "styles/b4-survival-thriller/scripts/b4-typography-review.mjs",
+        "styles/b4-survival-thriller/scripts/b4-style-lock.mjs",
+        "styles/b4-survival-thriller/scripts/b4-lock-region.mjs",
+        "styles/b4-survival-thriller/scripts/b4-asset-origin.mjs",
+        "styles/b4-survival-thriller/scripts/b4-font-coverage.mjs"
       ],
       "assets": [
-        "assets/b4"
+        "styles/b4-survival-thriller/assets/b4"
       ],
-      "examples": [],
       "tests": [
-        "tests/b4-runtime.test.mjs",
-        "tests/b4-portrait-runtime.test.mjs",
-        "tests/b4-opening-runtime.test.mjs",
-        "tests/b4-opening-policy.test.mjs",
-        "tests/b4-opening-audio-check.test.mjs",
-        "tests/b4-audio-policy.test.mjs",
-        "tests/b4-picture-review.test.mjs",
-        "tests/b4-production-check.test.mjs",
-        "tests/b4-typography-review.test.mjs",
-        "tests/b4-typography-scope.test.mjs",
-        "tests/b4-style-lock.test.mjs",
-        "tests/b4-asset-origin.test.mjs"
-      ]
+        "styles/b4-survival-thriller/tests/b4-runtime.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-portrait-runtime.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-opening-runtime.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-opening-policy.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-opening-audio-check.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-audio-policy.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-picture-review.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-production-check.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-typography-review.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-typography-scope.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-style-lock.test.mjs",
+        "styles/b4-survival-thriller/tests/b4-asset-origin.test.mjs"
+      ],
+      "description": "styles/b4-survival-thriller/DESCRIPTION.md"
     },
     {
       "id": "B5",
       "slug": "b5-avatar-explainer",
       "name": "Avatar Explainer",
       "engine": "B",
-      "aliases": ["Avatar Explainer", "CrazyMei"],
+      "aliases": [
+        "Avatar Explainer",
+        "CrazyMei"
+      ],
       "summary": "Avatar explainer built on the CrazyMei/Spider drawing standard, event-relay motion and semantic captions; code-authored, not manifest-rendered.",
       "preview": "assets/style-previews/b5.jpg",
-      "entry": "references/b5-character-explainer.md",
+      "entry": "styles/b5-avatar-explainer/references/b5-character-explainer.md",
       "references": [
-        "references/b5-character-explainer.md",
-        "references/b5-first-preview.md",
-        "references/b5-mei-filled-example.md",
-        "references/b5-mei-original-prompt.md",
-        "references/b5-mei-scene-template.md",
-        "references/b5-crazymei-directing-structure.md",
-        "references/b5-left-stage-motion.md",
-        "references/b5-art-kit.md",
-        "references/b5-avatar-motion.md",
-        "references/b5-accepted-baselines.md",
-        "references/b5-production-gate.md",
-        "references/b5-sound-qa.md",
-        "references/b5-v5-causal-workflow.md",
-        "references/b5-visual-acceptance.md"
+        "styles/b5-avatar-explainer/references/b5-character-explainer.md",
+        "styles/b5-avatar-explainer/references/b5-first-preview.md",
+        "styles/b5-avatar-explainer/references/b5-mei-filled-example.md",
+        "styles/b5-avatar-explainer/references/b5-mei-original-prompt.md",
+        "styles/b5-avatar-explainer/references/b5-mei-scene-template.md",
+        "styles/b5-avatar-explainer/references/b5-crazymei-directing-structure.md",
+        "styles/b5-avatar-explainer/references/b5-left-stage-motion.md",
+        "styles/b5-avatar-explainer/references/b5-art-kit.md",
+        "styles/b5-avatar-explainer/references/b5-avatar-motion.md",
+        "styles/b5-avatar-explainer/references/b5-accepted-baselines.md",
+        "styles/b5-avatar-explainer/references/b5-production-gate.md",
+        "styles/b5-avatar-explainer/references/b5-sound-qa.md",
+        "styles/b5-avatar-explainer/references/b5-v5-causal-workflow.md",
+        "styles/b5-avatar-explainer/references/b5-visual-acceptance.md"
       ],
-      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "sharedGroups": [
+        "core",
+        "b-runtime",
+        "b-code-playbook"
+      ],
       "scripts": [
-        "scripts/character-explainer.mjs",
-        "scripts/b5-art-kit.cjs",
-        "scripts/b5-caption-rig-kit.mjs",
-        "scripts/b5-preview-gate.mjs",
-        "scripts/b5-png-review-gate.mjs",
-        "scripts/b5-png-revision.mjs",
-        "scripts/b5-production-quality.mjs",
-        "scripts/b5-reference-study.mjs",
-        "scripts/b5-visual-review.mjs"
+        "styles/b5-avatar-explainer/scripts/character-explainer.mjs",
+        "styles/b5-avatar-explainer/scripts/b5-art-kit.cjs",
+        "styles/b5-avatar-explainer/scripts/b5-caption-rig-kit.mjs",
+        "styles/b5-avatar-explainer/scripts/b5-preview-gate.mjs",
+        "styles/b5-avatar-explainer/scripts/b5-png-review-gate.mjs",
+        "styles/b5-avatar-explainer/scripts/b5-png-revision.mjs",
+        "styles/b5-avatar-explainer/scripts/b5-production-quality.mjs",
+        "styles/b5-avatar-explainer/scripts/b5-reference-study.mjs",
+        "styles/b5-avatar-explainer/scripts/b5-visual-review.mjs"
       ],
       "assets": [
-        "assets/b5"
+        "styles/b5-avatar-explainer/assets/b5"
       ],
       "examples": [
-        "examples/b5-causal-interruption",
-        "examples/b5-mei-event-relay"
+        "styles/b5-avatar-explainer/examples/b5-causal-interruption",
+        "styles/b5-avatar-explainer/examples/b5-mei-event-relay"
       ],
       "tests": [
-        "tests/character-explainer.test.mjs",
-        "tests/b5-art-init.test.mjs",
-        "tests/b5-art-kit.test.cjs",
-        "tests/b5-example-verifier.test.mjs",
-        "tests/b5-first-entry-template.test.mjs",
-        "tests/b5-left-stage-contract.test.mjs",
-        "tests/b5-local-baseline.test.mjs",
-        "tests/b5-png-review-gate.test.mjs",
-        "tests/b5-preview-gate.test.mjs",
-        "tests/b5-production-quality.test.mjs",
-        "tests/b5-reference-study.test.mjs",
-        "tests/b5-visual-review.test.mjs",
-        "tests/b5-windows-paths.test.mjs",
-        "tests/helpers/b5-png-review-fixture.mjs",
-        "tests/helpers/b5-rehearsal-fixture.mjs"
-      ]
+        "styles/b5-avatar-explainer/tests/character-explainer.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-art-init.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-art-kit.test.cjs",
+        "styles/b5-avatar-explainer/tests/b5-example-verifier.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-first-entry-template.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-left-stage-contract.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-local-baseline.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-png-review-gate.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-preview-gate.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-production-quality.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-reference-study.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-visual-review.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-windows-paths.test.mjs",
+        "styles/b5-avatar-explainer/tests/b5-png-review-fixture.mjs",
+        "styles/b5-avatar-explainer/tests/b5-rehearsal-fixture.mjs"
+      ],
+      "description": "styles/b5-avatar-explainer/DESCRIPTION.md"
     },
     {
       "id": "B6",
       "slug": "b6-dynamic-meme",
       "name": "Dynamic Meme",
       "engine": "B",
-      "aliases": ["Dynamic Meme"],
+      "aliases": [
+        "Dynamic Meme"
+      ],
       "summary": "Dynamic meme look with a 2.5D stage camera, oversized head above stick arms and ArchivoBlack captions; shares the stage engine with B8.",
       "preview": "assets/style-previews/b6.jpg",
-      "entry": "references/b6-dynamic-meme.md",
+      "entry": "styles/b6-dynamic-meme/references/b6-dynamic-meme.md",
       "references": [
-        "references/b6-dynamic-meme.md",
-        "references/b6-installed-production.md",
-        "references/b6-character-binding.md",
-        "references/b6-character-preflight.md",
-        "references/b6-art-direction.md",
-        "references/b6-actions.md",
-        "references/b6-code-runtime.md",
-        "references/b6-puppet-api.md",
-        "references/b6-native-formats.md",
-        "references/b6-motion-review.md",
-        "references/b6-sample-1-acceptance.md",
-        "references/b6-fast-iteration.md",
-        "references/b6-hong-kong-v90.md"
+        "styles/b6-dynamic-meme/references/b6-dynamic-meme.md",
+        "styles/b6-dynamic-meme/references/b6-installed-production.md",
+        "styles/b6-dynamic-meme/references/b6-character-binding.md",
+        "styles/b6-dynamic-meme/references/b6-character-preflight.md",
+        "styles/b6-dynamic-meme/references/b6-art-direction.md",
+        "styles/b6-dynamic-meme/references/b6-actions.md",
+        "styles/b6-dynamic-meme/references/b6-code-runtime.md",
+        "styles/b6-dynamic-meme/references/b6-puppet-api.md",
+        "styles/b6-dynamic-meme/references/b6-native-formats.md",
+        "styles/b6-dynamic-meme/references/b6-motion-review.md",
+        "styles/b6-dynamic-meme/references/b6-sample-1-acceptance.md",
+        "styles/b6-dynamic-meme/references/b6-fast-iteration.md",
+        "styles/b6-dynamic-meme/references/b6-hong-kong-v90.md"
       ],
-      "sharedGroups": ["core", "b-runtime", "b-code-playbook", "b6-b8-stage"],
+      "sharedGroups": [
+        "core",
+        "b-runtime",
+        "b-code-playbook",
+        "b6-b8-stage"
+      ],
       "scripts": [
-        "scripts/b6-dynamic-meme.mjs",
-        "scripts/b6-production.mjs",
-        "scripts/b6-scene.mjs",
-        "scripts/b6-fonts.mjs",
-        "scripts/b6-hong-kong.mjs",
-        "scripts/b6_puppet.py",
-        "scripts/b6_production.py",
-        "scripts/b6_production_example.py",
-        "scripts/b6_motion_review.py",
-        "scripts/b6_asset_roles.py",
-        "scripts/b6_actions.py",
-        "scripts/b6_caption.py",
-        "scripts/b6_character_preflight.py",
-        "scripts/b6_character_example.py",
-        "scripts/b6_hong_kong.py",
-        "scripts/b6_iteration.py",
-        "scripts/b6_space.py"
+        "styles/b6-dynamic-meme/scripts/b6-dynamic-meme.mjs",
+        "styles/b6-dynamic-meme/scripts/b6-production.mjs",
+        "styles/b6-dynamic-meme/scripts/b6-scene.mjs",
+        "styles/b6-dynamic-meme/scripts/b6-fonts.mjs",
+        "styles/b6-dynamic-meme/scripts/b6-hong-kong.mjs",
+        "styles/b6-dynamic-meme/scripts/b6_puppet.py",
+        "styles/b6-dynamic-meme/scripts/b6_production.py",
+        "styles/b6-dynamic-meme/scripts/b6_production_example.py",
+        "styles/b6-dynamic-meme/scripts/b6_motion_review.py",
+        "styles/b6-dynamic-meme/scripts/b6_asset_roles.py",
+        "styles/b6-dynamic-meme/scripts/b6_actions.py",
+        "styles/b6-dynamic-meme/scripts/b6_caption.py",
+        "styles/b6-dynamic-meme/scripts/b6_character_preflight.py",
+        "styles/b6-dynamic-meme/scripts/b6_character_example.py",
+        "styles/b6-dynamic-meme/scripts/b6_hong_kong.py",
+        "styles/b6-dynamic-meme/scripts/b6_iteration.py",
+        "styles/b6-dynamic-meme/scripts/b6_space.py"
       ],
       "assets": [
-        "assets/b6"
+        "styles/b6-dynamic-meme/assets/b6"
       ],
-      "examples": [],
       "tests": [
-        "tests/b6-runtime.test.mjs",
-        "tests/b6-production.test.mjs",
-        "tests/b6-fonts.test.mjs",
-        "tests/b6-hong-kong.test.mjs",
-        "tests/b6_puppet_test.py",
-        "tests/b6_production_test.py",
-        "tests/b6_motion_review_test.py",
-        "tests/b6_actions_test.py",
-        "tests/b6_caption_test.py",
-        "tests/b6_character_preflight_test.py",
-        "tests/b6_helper_trust_test.py",
-        "tests/b6_hong_kong_test.py",
-        "tests/b6_iteration_test.py",
-        "tests/b6_resource_paths_test.py",
-        "tests/b6_space_test.py",
-        "tests/b6_speed_workflow_test.py",
-        "tests/b6_test_fonts.py"
-      ]
+        "styles/b6-dynamic-meme/tests/b6-runtime.test.mjs",
+        "styles/b6-dynamic-meme/tests/b6-production.test.mjs",
+        "styles/b6-dynamic-meme/tests/b6-fonts.test.mjs",
+        "styles/b6-dynamic-meme/tests/b6-hong-kong.test.mjs",
+        "styles/b6-dynamic-meme/tests/b6_puppet_test.py",
+        "styles/b6-dynamic-meme/tests/b6_production_test.py",
+        "styles/b6-dynamic-meme/tests/b6_motion_review_test.py",
+        "styles/b6-dynamic-meme/tests/b6_actions_test.py",
+        "styles/b6-dynamic-meme/tests/b6_caption_test.py",
+        "styles/b6-dynamic-meme/tests/b6_character_preflight_test.py",
+        "styles/b6-dynamic-meme/tests/b6_helper_trust_test.py",
+        "styles/b6-dynamic-meme/tests/b6_hong_kong_test.py",
+        "styles/b6-dynamic-meme/tests/b6_iteration_test.py",
+        "styles/b6-dynamic-meme/tests/b6_resource_paths_test.py",
+        "styles/b6-dynamic-meme/tests/b6_space_test.py",
+        "styles/b6-dynamic-meme/tests/b6_speed_workflow_test.py",
+        "styles/b6-dynamic-meme/tests/b6_test_fonts.py"
+      ],
+      "description": "styles/b6-dynamic-meme/DESCRIPTION.md"
     },
     {
       "id": "B7",
       "slug": "b7-pixel-theater",
       "name": "Pixel Theater",
       "engine": "B",
-      "aliases": ["Pixel Theater"],
+      "aliases": [
+        "Pixel Theater"
+      ],
       "summary": "Pixel theater with preserved pixel geometry, causal contact and story-led sound; pure code, never an image-generation fallback.",
       "preview": "assets/style-previews/b7.jpg",
-      "entry": "references/b7-pixel-theater.md",
+      "entry": "styles/b7-pixel-theater/references/b7-pixel-theater.md",
       "references": [
-        "references/b7-pixel-theater.md",
-        "references/b7-native-portrait.md",
-        "references/b7-review.md"
+        "styles/b7-pixel-theater/references/b7-pixel-theater.md",
+        "styles/b7-pixel-theater/references/b7-native-portrait.md",
+        "styles/b7-pixel-theater/references/b7-review.md"
       ],
-      "sharedGroups": ["core", "b-runtime"],
+      "sharedGroups": [
+        "core",
+        "b-runtime"
+      ],
       "scripts": [
-        "scripts/b7-review.mjs",
-        "scripts/b7_pure_pixel_kit.py",
-        "scripts/b7_pixel_primitives.py",
-        "scripts/b7_reflective_ending.py"
+        "styles/b7-pixel-theater/scripts/b7-review.mjs",
+        "styles/b7-pixel-theater/scripts/b7_pure_pixel_kit.py",
+        "styles/b7-pixel-theater/scripts/b7_pixel_primitives.py",
+        "styles/b7-pixel-theater/scripts/b7_reflective_ending.py"
       ],
       "assets": [
-        "assets/b7"
+        "styles/b7-pixel-theater/assets/b7"
       ],
-      "examples": [],
       "tests": [
-        "tests/b7-review.test.mjs",
-        "tests/b7-reference-pack.test.mjs",
-        "tests/b7_pixel_primitives_test.py",
-        "tests/b7_reflective_ending_test.py"
-      ]
+        "styles/b7-pixel-theater/tests/b7-review.test.mjs",
+        "styles/b7-pixel-theater/tests/b7-reference-pack.test.mjs",
+        "styles/b7-pixel-theater/tests/b7_pixel_primitives_test.py",
+        "styles/b7-pixel-theater/tests/b7_reflective_ending_test.py"
+      ],
+      "description": "styles/b7-pixel-theater/DESCRIPTION.md"
     },
     {
       "id": "B8",
       "slug": "b8-greek-mythology",
       "name": "Greek Mythology",
       "engine": "B",
-      "aliases": ["Greek Mythology"],
+      "aliases": [
+        "Greek Mythology"
+      ],
       "summary": "Greek mythology six-beat cinema with the Olympian pantheon cast, whole-cel checks and a portable approved replay; shares the stage engine with B6.",
       "preview": "assets/style-previews/b8.jpg",
-      "entry": "references/b8-greek-mythology.md",
+      "entry": "styles/b8-greek-mythology/references/b8-greek-mythology.md",
       "references": [
-        "references/b8-greek-mythology.md",
-        "references/b8-approved-standard.md",
-        "references/b8-visual-quality-gates.md",
-        "references/b8-installed-workflow.md",
-        "references/b8-local-delivery.md",
-        "references/b8-director-proposal-board.md",
-        "references/b8-inspiration-source.md"
+        "styles/b8-greek-mythology/references/b8-greek-mythology.md",
+        "styles/b8-greek-mythology/references/b8-approved-standard.md",
+        "styles/b8-greek-mythology/references/b8-visual-quality-gates.md",
+        "styles/b8-greek-mythology/references/b8-installed-workflow.md",
+        "styles/b8-greek-mythology/references/b8-local-delivery.md",
+        "styles/b8-greek-mythology/references/b8-director-proposal-board.md",
+        "styles/b8-greek-mythology/references/b8-inspiration-source.md"
       ],
-      "sharedGroups": ["core", "b-runtime", "b6-b8-stage"],
+      "sharedGroups": [
+        "core",
+        "b-runtime",
+        "b6-b8-stage"
+      ],
       "scripts": [
-        "scripts/b8-workflow.mjs",
-        "scripts/b8_workflow.py",
-        "scripts/b8_scene.py",
-        "scripts/b8_portable.py",
-        "scripts/b8_cinema_presentation_engine.py",
-        "scripts/b8_captions.py",
-        "scripts/b8_drawing_jobs.py",
-        "scripts/b8_midas_replay.py",
-        "scripts/b8_visual_review.py",
-        "scripts/_b8_midas_intro.py",
-        "scripts/check-b8-character-contract.mjs",
-        "scripts/check-b8-evidence.mjs",
-        "scripts/check-b8-reference-pack.mjs",
-        "scripts/test-b8.mjs",
-        "scripts/requirements-b8.txt"
+        "styles/b8-greek-mythology/scripts/b8-workflow.mjs",
+        "styles/b8-greek-mythology/scripts/b8_workflow.py",
+        "styles/b8-greek-mythology/scripts/b8_scene.py",
+        "styles/b8-greek-mythology/scripts/b8_portable.py",
+        "styles/b8-greek-mythology/scripts/b8_cinema_presentation_engine.py",
+        "styles/b8-greek-mythology/scripts/b8_captions.py",
+        "styles/b8-greek-mythology/scripts/b8_drawing_jobs.py",
+        "styles/b8-greek-mythology/scripts/b8_midas_replay.py",
+        "styles/b8-greek-mythology/scripts/b8_visual_review.py",
+        "styles/b8-greek-mythology/scripts/_b8_midas_intro.py",
+        "styles/b8-greek-mythology/scripts/check-b8-character-contract.mjs",
+        "styles/b8-greek-mythology/scripts/check-b8-evidence.mjs",
+        "styles/b8-greek-mythology/scripts/check-b8-reference-pack.mjs",
+        "styles/b8-greek-mythology/scripts/test-b8.mjs",
+        "styles/b8-greek-mythology/scripts/requirements-b8.txt"
       ],
       "assets": [
-        "assets/b8"
+        "styles/b8-greek-mythology/assets/b8"
       ],
       "examples": [
-        "examples/b8"
+        "styles/b8-greek-mythology/examples/b8"
       ],
       "tests": [
-        "tests/b8-character-contract.test.mjs",
-        "tests/b8-evidence-check.test.mjs",
-        "tests/b8-reference-pack.test.mjs",
-        "tests/b8_workflow_test.py",
-        "tests/b8_scene_test.py",
-        "tests/b8_portable_test.py",
-        "tests/b8_captions_test.py",
-        "tests/b8_drawing_jobs_test.py",
-        "tests/b8_installation_test.py"
-      ]
+        "styles/b8-greek-mythology/tests/b8-character-contract.test.mjs",
+        "styles/b8-greek-mythology/tests/b8-evidence-check.test.mjs",
+        "styles/b8-greek-mythology/tests/b8-reference-pack.test.mjs",
+        "styles/b8-greek-mythology/tests/b8_workflow_test.py",
+        "styles/b8-greek-mythology/tests/b8_scene_test.py",
+        "styles/b8-greek-mythology/tests/b8_portable_test.py",
+        "styles/b8-greek-mythology/tests/b8_captions_test.py",
+        "styles/b8-greek-mythology/tests/b8_drawing_jobs_test.py",
+        "styles/b8-greek-mythology/tests/b8_installation_test.py"
+      ],
+      "description": "styles/b8-greek-mythology/DESCRIPTION.md"
     },
     {
       "id": "B9",
       "slug": "b9-whiteboard-live-sketch",
       "name": "Whiteboard Live Sketch",
       "engine": "B",
-      "aliases": ["Whiteboard Animation", "Live Sketch"],
+      "aliases": [
+        "Whiteboard Animation",
+        "Live Sketch"
+      ],
       "summary": "Whiteboard animation on a pure-white canvas authored as editable strokes with a single-pen queue; project-local code, no shared --style B9 command.",
       "preview": "assets/style-previews/b9.jpg",
-      "entry": "references/b9-live-sketch.md",
+      "entry": "styles/b9-whiteboard-live-sketch/references/b9-live-sketch.md",
       "references": [
-        "references/b9-live-sketch.md",
-        "references/b9-live-sketch-acceptance.md",
-        "references/b9-live-sketch-review-template.json",
-        "references/b9-inspiration-source.json"
+        "styles/b9-whiteboard-live-sketch/references/b9-live-sketch.md",
+        "styles/b9-whiteboard-live-sketch/references/b9-live-sketch-acceptance.md",
+        "styles/b9-whiteboard-live-sketch/references/b9-live-sketch-review-template.json",
+        "styles/b9-whiteboard-live-sketch/references/b9-inspiration-source.json"
       ],
-      "sharedGroups": ["core", "b-runtime", "b-code-playbook"],
+      "sharedGroups": [
+        "core",
+        "b-runtime",
+        "b-code-playbook"
+      ],
       "scripts": [
-        "scripts/b9_sketch_kit.py",
-        "scripts/b9_check_stroke_schedule.py"
+        "styles/b9-whiteboard-live-sketch/scripts/b9_sketch_kit.py",
+        "styles/b9-whiteboard-live-sketch/scripts/b9_check_stroke_schedule.py"
       ],
       "assets": [
-        "assets/b9"
+        "styles/b9-whiteboard-live-sketch/assets/b9"
       ],
-      "examples": [],
       "tests": [
-        "tests/b9_stroke_schedule_test.py"
-      ]
+        "styles/b9-whiteboard-live-sketch/tests/b9_stroke_schedule_test.py"
+      ],
+      "description": "styles/b9-whiteboard-live-sketch/DESCRIPTION.md"
     },
     {
       "id": "B10",
       "slug": "b10-slice-of-life",
       "name": "Slice of Life",
       "engine": "B",
-      "aliases": ["Slice of Life"],
+      "aliases": [
+        "Slice of Life"
+      ],
       "summary": "Slice-of-life scenes in dark or warm palettes with semantic captions, Foley and music; action/caption timeline with no narration by default.",
       "preview": "assets/style-previews/b10.jpg",
-      "entry": "references/b10-scene-storytelling.md",
+      "entry": "styles/b10-slice-of-life/references/b10-scene-storytelling.md",
       "references": [
-        "references/b10-scene-storytelling.md",
-        "references/b10-installed-workflow.md",
-        "references/b10-scene-storytelling-acceptance.md",
-        "references/b10-scene-storytelling-review-template.json",
-        "references/b10-performance-direction.md"
+        "styles/b10-slice-of-life/references/b10-scene-storytelling.md",
+        "styles/b10-slice-of-life/references/b10-installed-workflow.md",
+        "styles/b10-slice-of-life/references/b10-scene-storytelling-acceptance.md",
+        "styles/b10-slice-of-life/references/b10-scene-storytelling-review-template.json",
+        "styles/b10-slice-of-life/references/b10-performance-direction.md"
       ],
-      "sharedGroups": ["core", "b-runtime"],
-      "scripts": [],
+      "sharedGroups": [
+        "core",
+        "b-runtime"
+      ],
       "assets": [
-        "assets/b10"
+        "styles/b10-slice-of-life/assets/b10"
       ],
-      "examples": [],
-      "tests": []
+      "description": "styles/b10-slice-of-life/DESCRIPTION.md"
     }
   ]
 }

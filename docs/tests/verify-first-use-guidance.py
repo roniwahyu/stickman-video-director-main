@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 from pathlib import Path
+from skill_paths import link_from, resolve
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--scope", choices=("integrated", "a", "published"), default="published",
@@ -36,13 +37,13 @@ direction_text = direction.read_text()
 boundaries = skill / "references/mode-execution-boundaries.md"
 production = skill / "references/a-production-and-review.md"
 a_routes = (direction, boundaries, production,
-            skill / "references/amber-noir.md",
-            skill / "references/rubber-hose.md",
-            skill / "references/a7-prompt-contract.md",
-            skill / "references/a7-acceptance.md",
-            skill / "references/a8-production-guide.md",
-            skill / "references/a8-summer-two-roles-prompts.md",
-            skill / "references/a9-voxel-sandbox.md")
+            skill / "styles/a6-amber-noir/references/amber-noir.md",
+            skill / "styles/a7-rubber-hose/references/rubber-hose.md",
+            skill / "styles/a7-rubber-hose/references/a7-prompt-contract.md",
+            skill / "styles/a7-rubber-hose/references/a7-acceptance.md",
+            skill / "styles/a8-ghibli/references/a8-production-guide.md",
+            skill / "styles/a8-ghibli/references/a8-summer-two-roles-prompts.md",
+            skill / "styles/a9-voxel-sandbox/references/a9-voxel-sandbox.md")
 for source in (skill / "SKILL.md", guide, *a_routes):
     assert source.is_file(), f"Missing installed A contract: {source}"
     for target in re.findall(r"\]\(([^)#]+\.(?:md|json))(?:#[^)]*)?\)", source.read_text()):
@@ -56,7 +57,8 @@ for source in (skill / "SKILL.md", guide, *a_routes):
 for target in ("a1-a5-direction.md", "amber-noir.md", "rubber-hose.md",
                "a7-prompt-contract.md", "a7-acceptance.md",
                "a8-production-guide.md", "a8-summer-two-roles-prompts.md", "a9-voxel-sandbox.md"):
-    assert f"(references/{target})" in entry, f"Missing A style route: {target}"
+    route = resolve(skill, Path("references") / target).relative_to(skill).as_posix()
+    assert f"({route})" in entry, f"Missing A style route: {target}"
 for source in (entry, guide_text, direction_text):
     assert "(references/mode-execution-boundaries.md#a-unified-workflow)" in source or \
         "(mode-execution-boundaries.md#a-unified-workflow)" in source
@@ -77,7 +79,7 @@ for anchor in ("one current pose per limb", "a moving arm replaces its previous 
                "bright red beanie (smooth rounded knit, no pom-pom) and a yellow t-shirt"):
     assert anchor in direction_text, f"Missing A character anchor: {anchor}"
 assert (root / "docs/tests/verify-ab-preservation.py").is_file()
-for target in ("assets/a7/reference-manifest.json", "assets/a7/validated-workflow.json"):
+for target in ("styles/a7-rubber-hose/assets/a7/reference-manifest.json", "styles/a7-rubber-hose/assets/a7/validated-workflow.json"):
     assert f"({target})" in entry, f"Missing A7 approved material route: {target}"
 
 # Detailed workflow remains in references so the installed entry stays compact.
@@ -108,13 +110,13 @@ for style, english, readme_name, *guidance in choices:
     # names stay frozen in verify-chinese-onboarding.py. Keep the per-style
     # localized heading coverage here.
     assert re.search(rf"^### {style}：\S.*$", (root / "docs/i18n/README.zh-CN.md").read_text(), re.M), style
-assert "scripts/character-explainer.mjs" in guide_text
+assert "styles/b5-avatar-explainer/scripts/character-explainer.mjs" in guide_text
 assert "B1–B4 use the bundled manifest runtime" in guide_text
 assert "not an accepted `style: B4` CLI value" not in guide_text
 assert "B4 and B5 remain local development only" not in guide_text
 assert "Only B1 is currently available" not in guide_text
 assert "B8 remains local only" not in guide_text
-assert "[B8 · Greek Mythology](b8-greek-mythology.md)" in guide_text
+assert f"[B8 · Greek Mythology]({link_from(skill, 'references/getting-started.md', 'references/b8-greek-mythology.md')})" in guide_text
 frontmatter = entry.split("---\n", 2)[1]
 name = re.search(r"^name: (.+)$", frontmatter, re.M).group(1)
 description = json.loads(re.search(r"^description: (.+)$", frontmatter, re.M).group(1))
@@ -237,7 +239,7 @@ for requirement in ("I recommend generating the character's three views (front, 
 
 # Per-style defaults stay inside one installation; B1 is not all of B.
 autopilot = (skill / "references/autopilot.md").read_text()
-b1 = (skill / "references/b1-minimal-handdrawn.md").read_text()
+b1 = (skill / "styles/b1-minimal-line-art/references/b1-minimal-handdrawn.md").read_text()
 priority = "explicit user choice → selected B-style contract → available configured route"
 assert priority in autopilot and priority in guide.read_text()
 assert "visuals, captions, voice, pacing and SFX" in entry

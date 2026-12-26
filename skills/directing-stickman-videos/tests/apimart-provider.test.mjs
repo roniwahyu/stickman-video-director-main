@@ -149,12 +149,12 @@ test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and 
 
 test('all B1-B9 primary style docs wire explicit bundled references or pure-code engines and pass portability audit', async () => {
   const imageBackedChecks = [
-    ['references/b1-minimal-handdrawn.md', '--reference assets/b1/character-acting-reference.png', 'assets/b1/character-acting-reference.png'],
-    ['references/b2-colorful-handdrawn.md', '--reference assets/b2/approved-style-board.jpg', 'assets/b2/approved-style-board.jpg'],
-    ['references/b4-survival-storytelling.md', '--reference assets/b4/reference-01-motor-room.png', 'assets/b4/reference-01-motor-room.png'],
-    ['references/b5-character-explainer.md', '--reference assets/b5/reference/0000.png', 'assets/b5/reference/0000.png'],
-    ['references/b6-dynamic-meme.md', '--reference assets/b6/reference/approved-character-v21b.png', 'assets/b6/reference/approved-character-v21b.png'],
-    ['references/b8-greek-mythology.md', '--reference assets/b8/olympian-pantheon-v1/', 'assets/b8/olympian-pantheon-v1/olympian-pantheon-board.jpg'],
+    ['styles/b1-minimal-line-art/references/b1-minimal-handdrawn.md', '--reference styles/b1-minimal-line-art/assets/b1/character-acting-reference.png', 'styles/b1-minimal-line-art/assets/b1/character-acting-reference.png'],
+    ['styles/b2-colorful-handdrawn/references/b2-colorful-handdrawn.md', '--reference styles/b2-colorful-handdrawn/assets/b2/approved-style-board.jpg', 'styles/b2-colorful-handdrawn/assets/b2/approved-style-board.jpg'],
+    ['styles/b4-survival-thriller/references/b4-survival-storytelling.md', '--reference styles/b4-survival-thriller/assets/b4/reference-01-motor-room.png', 'styles/b4-survival-thriller/assets/b4/reference-01-motor-room.png'],
+    ['styles/b5-avatar-explainer/references/b5-character-explainer.md', '--reference styles/b5-avatar-explainer/assets/b5/reference/0000.png', 'styles/b5-avatar-explainer/assets/b5/reference/0000.png'],
+    ['styles/b6-dynamic-meme/references/b6-dynamic-meme.md', '--reference styles/b6-dynamic-meme/assets/b6/reference/approved-character-v21b.png', 'styles/b6-dynamic-meme/assets/b6/reference/approved-character-v21b.png'],
+    ['styles/b8-greek-mythology/references/b8-greek-mythology.md', '--reference assets/b8/olympian-pantheon-v1/', 'styles/b8-greek-mythology/assets/b8/olympian-pantheon-v1/olympian-pantheon-board.jpg'],
   ];
   for (const [docRel, expectedFlag, assetRel] of imageBackedChecks) {
     const content = fs.readFileSync(path.join(ROOT, docRel), 'utf8');
@@ -164,9 +164,9 @@ test('all B1-B9 primary style docs wire explicit bundled references or pure-code
   }
 
   const codeStyleChecks = [
-    ['references/b3-television.md', 'scripts/b3_crt_engine.py', 'assets/b3/public-showcases/b3-tv-night-signal.mp4'],
-    ['references/b7-pixel-theater.md', 'scripts/b7_pure_pixel_kit.py', 'assets/b7/professions-approved.png'],
-    ['references/b9-live-sketch.md', 'scripts/b9_check_stroke_schedule.py', 'assets/b9/reference-index.json'],
+    ['styles/b3-retro-tv/references/b3-television.md', 'styles/b3-retro-tv/scripts/b3_crt_engine.py', 'styles/b3-retro-tv/assets/b3/public-showcases/b3-tv-night-signal.mp4'],
+    ['styles/b7-pixel-theater/references/b7-pixel-theater.md', 'styles/b7-pixel-theater/scripts/b7_pure_pixel_kit.py', 'styles/b7-pixel-theater/assets/b7/professions-approved.png'],
+    ['styles/b9-whiteboard-live-sketch/references/b9-live-sketch.md', 'styles/b9-whiteboard-live-sketch/scripts/b9_check_stroke_schedule.py', 'styles/b9-whiteboard-live-sketch/assets/b9/reference-index.json'],
   ];
   for (const [docRel, scriptRel, assetRel] of codeStyleChecks) {
     const content = fs.readFileSync(path.join(ROOT, docRel), 'utf8');
@@ -180,16 +180,16 @@ test('all B1-B9 primary style docs wire explicit bundled references or pure-code
     'scripts/apimart-image.mjs',
     'scripts/b-audio-mixer.mjs',
     'scripts/b-code-motion-kit.mjs',
-    'scripts/b1-ui-kit.mjs',
-    'scripts/b4-lock-region.mjs',
-    'scripts/b5-caption-rig-kit.mjs',
+    'styles/b1-minimal-line-art/scripts/b1-ui-kit.mjs',
+    'styles/b4-survival-thriller/scripts/b4-lock-region.mjs',
+    'styles/b5-avatar-explainer/scripts/b5-caption-rig-kit.mjs',
     'scripts/edge-tts-narrate.mjs',
-    'scripts/b3_crt_engine.py',
+    'styles/b3-retro-tv/scripts/b3_crt_engine.py',
     'scripts/b6_b8_plate_compositor.py',
     'scripts/b6_b8_youtube_stage_engine.py',
-    'scripts/b7_pure_pixel_kit.py',
-    'scripts/b8_cinema_presentation_engine.py',
-    'scripts/b9_sketch_kit.py',
+    'styles/b7-pixel-theater/scripts/b7_pure_pixel_kit.py',
+    'styles/b8-greek-mythology/scripts/b8_cinema_presentation_engine.py',
+    'styles/b9-whiteboard-live-sketch/scripts/b9_sketch_kit.py',
   ];
   for (const scriptRel of crossPlatformScripts) {
     const full = path.join(ROOT, scriptRel);
@@ -208,7 +208,7 @@ test('all B1-B9 primary style docs wire explicit bundled references or pure-code
   const sampleWords = [{ word: 'One', start: 0.25 }, { word: 'tab', start: 0.82 }, { word: 'pings.', start: 2.45 }];
   assert.equal(wordAt(sampleWords, 'tab'), 0.82);
   assert.equal(relWordAt(sampleWords, 0.20, 'pings'), 2.25);
-  const b5Kit = await import('../scripts/b5-caption-rig-kit.mjs');
+  const b5Kit = await import('../styles/b5-avatar-explainer/scripts/b5-caption-rig-kit.mjs');
   for (const fn of ['drawB5CartoonGlove', 'drawB5NormalStickman', 'solveB5LimbIK', 'B5_NORMAL_ACTOR', 'drawB5PresenterRig']) {
     assert.ok(b5Kit[fn], `Missing B5 arm-geometry export: ${fn}`);
   }

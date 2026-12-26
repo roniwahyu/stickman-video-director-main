@@ -12,7 +12,7 @@ Stickman cast in era-specific costume inside painted historical settings; freeze
 
 ## Read first
 
-- [references/historical-cartoon.md](../../references/historical-cartoon.md)
+- [styles/a5-historical-cartoon/references/historical-cartoon.md](references/historical-cartoon.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 

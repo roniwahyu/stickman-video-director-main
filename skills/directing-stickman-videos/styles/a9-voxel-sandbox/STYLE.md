@@ -12,7 +12,7 @@ Voxel sandbox look with its own production and acceptance reference.
 
 ## Read first
 
-- [references/a9-voxel-sandbox.md](../../references/a9-voxel-sandbox.md)
+- [styles/a9-voxel-sandbox/references/a9-voxel-sandbox.md](references/a9-voxel-sandbox.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 

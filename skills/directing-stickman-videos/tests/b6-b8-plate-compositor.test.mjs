@@ -10,16 +10,16 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 test('B6 & B8 cross-platform plate compositor guardrails and docs are wired and pass unit tests', () => {
   for (const rel of [
     'SKILL.md',
-    'references/b6-installed-production.md',
-    'references/b8-installed-workflow.md',
+    'styles/b6-dynamic-meme/references/b6-installed-production.md',
+    'styles/b8-greek-mythology/references/b8-installed-workflow.md',
     'references/b6-b8-cross-platform-production.md',
     'scripts/b6_b8_plate_compositor.py',
     'scripts/b6_b8_youtube_stage_engine.py',
   ]) {
     assert.ok(fs.existsSync(path.join(root, rel)), `Missing ${rel}`);
   }
-  const b6Doc = fs.readFileSync(path.join(root, 'references/b6-dynamic-meme.md'), 'utf8');
-  const b8Doc = fs.readFileSync(path.join(root, 'references/b8-greek-mythology.md'), 'utf8');
+  const b6Doc = fs.readFileSync(path.join(root, 'styles/b6-dynamic-meme/references/b6-dynamic-meme.md'), 'utf8');
+  const b8Doc = fs.readFileSync(path.join(root, 'styles/b8-greek-mythology/references/b8-greek-mythology.md'), 'utf8');
   assert.match(b6Doc, /b6-b8-cross-platform-production\.md/);
   assert.match(b6Doc, /b6_b8_youtube_stage_engine\.py/);
   assert.match(b8Doc, /b6-b8-cross-platform-production\.md/);

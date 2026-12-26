@@ -154,7 +154,7 @@ expected_anchors = anchors(cn)
 assert len(expected_anchors) == len(set(expected_anchors))
 expected_videos = (
     "assets/readme/b1-minimal-handdrawn.mp4",
-    "skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4",
+    "skills/directing-stickman-videos/styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4",
 )
 for video in expected_videos:
     assert (root / video).is_file(), video

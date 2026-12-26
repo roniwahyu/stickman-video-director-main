@@ -67,7 +67,7 @@ test('canonical JSON keeps every value and array order while normalizing object 
 
 for (const style of ['B1','B2','B3']) test(`${style} approvals survive administrative/JSON formatting edits but retain all real input and review gates`, t => {
   const f = fixture(t,style);
-  fs.copyFileSync(path.join(ROOT,'assets/b1/idea-bulb-crayon.png'),path.join(f.dir,'story-prop.png'));
+  fs.copyFileSync(path.join(ROOT,'styles/b1-minimal-line-art/assets/b1/idea-bulb-crayon.png'),path.join(f.dir,'story-prop.png'));
   f.project.shots.forEach(s => {s.layers[0].path = 'story-prop.png';}); f.write();
   passed(command('preview',f.file,'--seconds','.6'));
   const sample = reviewFor(f,'preview');

@@ -12,13 +12,13 @@ Whiteboard animation on a pure-white canvas authored as editable strokes with a 
 
 ## Read first
 
-- [references/b9-live-sketch.md](../../references/b9-live-sketch.md)
+- [styles/b9-whiteboard-live-sketch/references/b9-live-sketch.md](references/b9-live-sketch.md)
 
 ## Style references
 
-- [references/b9-live-sketch-acceptance.md](../../references/b9-live-sketch-acceptance.md)
-- [references/b9-live-sketch-review-template.json](../../references/b9-live-sketch-review-template.json)
-- [references/b9-inspiration-source.json](../../references/b9-inspiration-source.json)
+- [styles/b9-whiteboard-live-sketch/references/b9-live-sketch-acceptance.md](references/b9-live-sketch-acceptance.md)
+- [styles/b9-whiteboard-live-sketch/references/b9-live-sketch-review-template.json](references/b9-live-sketch-review-template.json)
+- [styles/b9-whiteboard-live-sketch/references/b9-inspiration-source.json](references/b9-inspiration-source.json)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -112,16 +112,16 @@ Whiteboard animation on a pure-white canvas authored as editable strokes with a 
 
 ## Scripts
 
-- [scripts/b9_sketch_kit.py](../../scripts/b9_sketch_kit.py)
-- [scripts/b9_check_stroke_schedule.py](../../scripts/b9_check_stroke_schedule.py)
+- [styles/b9-whiteboard-live-sketch/scripts/b9_sketch_kit.py](scripts/b9_sketch_kit.py)
+- [styles/b9-whiteboard-live-sketch/scripts/b9_check_stroke_schedule.py](scripts/b9_check_stroke_schedule.py)
 
 ## Assets
 
-- [assets/b9](../../assets/b9)
+- [styles/b9-whiteboard-live-sketch/assets/b9](assets/b9)
 
 ## Tests
 
-- [tests/b9_stroke_schedule_test.py](../../tests/b9_stroke_schedule_test.py)
+- [styles/b9-whiteboard-live-sketch/tests/b9_stroke_schedule_test.py](tests/b9_stroke_schedule_test.py)
 
 ## Resolve
 

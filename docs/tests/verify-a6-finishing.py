@@ -8,7 +8,7 @@ import subprocess
 import tempfile
 
 root = Path(__file__).resolve().parents[2]
-path = root / 'skills/directing-stickman-videos/scripts/a6_finish.py'
+path = root / 'skills/directing-stickman-videos/styles/a6-amber-noir/scripts/a6_finish.py'
 spec = importlib.util.spec_from_file_location('a6_finish', path)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)

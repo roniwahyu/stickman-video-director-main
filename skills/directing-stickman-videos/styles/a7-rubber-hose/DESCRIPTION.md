@@ -7,7 +7,7 @@
 - Engine: A · Model Engine
 - Aliases: Rubber Hose Animation
 - Module: `styles/a7-rubber-hose/`
-- Entry reference: [references/rubber-hose.md](../../references/rubber-hose.md)
+- Entry reference: [styles/a7-rubber-hose/references/rubber-hose.md](./references/rubber-hose.md)
 - Preview image: ![A7 preview](../../assets/style-previews/a7.jpg)
 - Shared packs: Core guidance (both engines) (`core`); A · Model Engine workflow (`a-workflow`)
 
@@ -102,19 +102,19 @@
 
 Entry reference:
 
-- [references/rubber-hose.md](../../references/rubber-hose.md)
+- [styles/a7-rubber-hose/references/rubber-hose.md](./references/rubber-hose.md)
 
 Style references listed for this style in `styles/index.json`:
 
-- [references/rubber-hose.md](../../references/rubber-hose.md)
-- [references/a7-prompt-contract.md](../../references/a7-prompt-contract.md)
-- [references/a7-acceptance.md](../../references/a7-acceptance.md)
+- [styles/a7-rubber-hose/references/rubber-hose.md](./references/rubber-hose.md)
+- [styles/a7-rubber-hose/references/a7-prompt-contract.md](./references/a7-prompt-contract.md)
+- [styles/a7-rubber-hose/references/a7-acceptance.md](./references/a7-acceptance.md)
 
 Scripts: none listed in `styles/index.json` for this style.
 
 Assets listed for this style:
 
-- [assets/a7](../../assets/a7) — bundled reference manifest, approved prompt lock, validated workflow record and validated prompts, plus the kitchen, courtyard and attic drawing references.
+- [styles/a7-rubber-hose/assets/a7](./assets/a7) — bundled reference manifest, approved prompt lock, validated workflow record and validated prompts, plus the kitchen, courtyard and attic drawing references.
 
 Examples: none listed in `styles/index.json` for this style.
 
@@ -144,4 +144,4 @@ Shared pack `a-workflow` — A · Model Engine workflow:
 
 ## Source of truth
 
-This file is a derived summary of [references/rubber-hose.md](../../references/rubber-hose.md), [references/a7-prompt-contract.md](../../references/a7-prompt-contract.md) and [references/a7-acceptance.md](../../references/a7-acceptance.md), with file lists taken from `styles/index.json`. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/a7-rubber-hose/references/rubber-hose.md](./references/rubber-hose.md), [styles/a7-rubber-hose/references/a7-prompt-contract.md](./references/a7-prompt-contract.md) and [styles/a7-rubber-hose/references/a7-acceptance.md](./references/a7-acceptance.md), with file lists taken from `styles/index.json`. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

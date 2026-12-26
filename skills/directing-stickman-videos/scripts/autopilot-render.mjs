@@ -4,16 +4,16 @@ import {spawn} from 'node:child_process';
 import {once} from 'node:events';
 import {createCanvas, loadImage, GlobalFonts} from '@napi-rs/canvas';
 import {ROOT, FFMPEG, FFPROBE, sha, hashFile, save, probe, run, mediaPath, fontPaths, outputDir, designPlane, loadProject} from './autopilot-core.mjs';
-import {walkLayers, drawB3Shape, televisionFinish, keyState} from './b3-graphics.mjs';
-export {keyState} from './b3-graphics.mjs';
-import {appendAudioTracks} from './b4-runtime.mjs';
+import {walkLayers, drawB3Shape, televisionFinish, keyState} from '../styles/b3-retro-tv/scripts/b3-graphics.mjs';
+export {keyState} from '../styles/b3-retro-tv/scripts/b3-graphics.mjs';
+import {appendAudioTracks} from '../styles/b4-survival-thriller/scripts/b4-runtime.mjs';
 import {checkBStyleMotionPaint} from './b-style-quality.mjs';
-import {checkOpeningFile} from './b4-opening-audio-check.mjs';
-import {checkB4OpeningPaint, checkB4OpeningFile} from './b4-opening-visual-check.mjs';
-import {B4_HOOK, B4_PORTRAIT, portraitHook, hookFamily, hookWeight, hookRows} from './b4-opening.mjs';
-import {requireB4Glyphs} from './b4-font-coverage.mjs';
-import {checkB4TypographyPaintAsync, buildB4TypographyEvidence} from './b4-typography-review.mjs';
-import {checkB4PicturePaintAsync, buildB4PictureEvidence} from './b4-picture-review.mjs';
+import {checkOpeningFile} from '../styles/b4-survival-thriller/scripts/b4-opening-audio-check.mjs';
+import {checkB4OpeningPaint, checkB4OpeningFile} from '../styles/b4-survival-thriller/scripts/b4-opening-visual-check.mjs';
+import {B4_HOOK, B4_PORTRAIT, portraitHook, hookFamily, hookWeight, hookRows} from '../styles/b4-survival-thriller/scripts/b4-opening.mjs';
+import {requireB4Glyphs} from '../styles/b4-survival-thriller/scripts/b4-font-coverage.mjs';
+import {checkB4TypographyPaintAsync, buildB4TypographyEvidence} from '../styles/b4-survival-thriller/scripts/b4-typography-review.mjs';
+import {checkB4PicturePaintAsync, buildB4PictureEvidence} from '../styles/b4-survival-thriller/scripts/b4-picture-review.mjs';
 import {buildBStyleReferenceEvidence} from './b-style-reference-review.mjs';
 import {bStyleCaptionLayout, planBStylePortrait} from './b-style-portrait.mjs';
 import {checkBStylePortraitPaint} from './b-style-portrait-paint.mjs';
@@ -361,7 +361,7 @@ export async function render(p, {full = false, seconds = 20, replace = false} = 
     const portraitEvidence = await checkBStylePortraitPaint(p, frame);
     const picture = p.style === 'B4' ? await painter(p, {pictureOnly: true, boundedAssets: true}) : null;
     if (p.style === 'B4') { await checkB4OpeningPaint(p, {draw: frame, picture}); await checkB4TypographyPaintAsync(p, {draw: frame}); await checkB4PicturePaintAsync(p, {draw: frame, picture}); }
-    const rendererHash = sha(['autopilot-render.mjs', 'b3-graphics.mjs', 'b-style-portrait.mjs'].map(f => hashFile(path.join(ROOT, 'scripts', f))).join(':'));
+    const rendererHash = sha(['autopilot-render.mjs', '../styles/b3-retro-tv/scripts/b3-graphics.mjs', 'b-style-portrait.mjs'].map(f => hashFile(path.join(ROOT, 'scripts', f))).join(':'));
     for (const [i, shot] of p.shots.entries()) {
       const first = Math.round(shot.start * p.fps), last = Math.min(count, i === p.shots.length - 1 ? count : Math.round(shot.end * p.fps)); if (last <= first) continue;
       const files = new Set(Object.values(fontPaths(p)));

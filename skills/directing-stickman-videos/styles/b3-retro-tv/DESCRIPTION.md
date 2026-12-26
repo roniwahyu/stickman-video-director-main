@@ -7,7 +7,7 @@
 - Engine: B · Code Engine
 - Aliases: Retro TV, CRT, semantic motion
 - Module: `styles/b3-retro-tv/`
-- Entry reference: [references/b3-television.md](../../references/b3-television.md)
+- Entry reference: [styles/b3-retro-tv/references/b3-television.md](./references/b3-television.md)
 - Preview image: [assets/style-previews/b3.jpg](../../assets/style-previews/b3.jpg)
 - Shared packs: Core guidance (both engines) (`core`), B · Code Engine runtime (`b-runtime`), B1–B9 cross-platform code playbook (`b-code-playbook`)
 - Index summary: retro CRT television look with semantic lines and purposeful motion; pure code with no API image generation
@@ -18,7 +18,7 @@
 - Rounded joints, readable arm/body gaps and useful gray overlap detail.
 - Source-like effect families, selected by the current sentence and tone: progressive diagrams/connectors, object/screen state changes, framed surveillance inserts, purposeful character/prop reactions, brief signal interruptions.
 - Restrained finish only: mid-gray details, captions and silhouettes must survive it; a bezel or a constant strong glitch is not required.
-- For rich dark-field storytelling in the night-signal family, the sources prefer [scripts/b3_crt_engine.py](../../scripts/b3_crt_engine.py): monochrome white/slate/red silhouettes (`draw_b3_human`, `draw_cam_hud`, `draw_night_window`) with 2× supersampled RGB chromatic aberration, phosphor bloom and scanlines.
+- For rich dark-field storytelling in the night-signal family, the sources prefer [styles/b3-retro-tv/scripts/b3_crt_engine.py](./scripts/b3_crt_engine.py): monochrome white/slate/red silhouettes (`draw_b3_human`, `draw_cam_hud`, `draw_night_window`) with 2× supersampled RGB chromatic aberration, phosphor bloom and scanlines.
 - Varied story-specific environments, prop details, diagrams and viewpoints — not the same room and standing presenter for every theme. One dominant action plus quiet supporting detail.
 - Original or licensed architectural/prop assets may be adapted to a coherent white/gray language with source and license recorded; mismatched stock icons must not be pasted together.
 - A ratio change must not redraw the work into a different style or substitute CRT noise for action.
@@ -78,7 +78,7 @@
 - Carry the complete original voice and actual aligned times forward; retain accepted audio at native rate and never revoice it for animation timing.
 - Restrained original or licensed action SFX timed to real events below the narration. Signal noise is an accent, not a default soundtrack.
 - Never add click SFX on shot cuts.
-- Under the `scripts/b3_crt_engine.py` production lock: a 60 Hz broadcast drone and at most 4 sparse story-motivated horror SFX cues triggered on exact `WordBoundary` cues.
+- Under the `styles/b3-retro-tv/scripts/b3_crt_engine.py` production lock: a 60 Hz broadcast drone and at most 4 sparse story-motivated horror SFX cues triggered on exact `WordBoundary` cues.
 - Each shot's ledger records the SFX cue alongside spoken idea, start/end, focal subject, state progression, affected layers, local timing/pivots, ground/contact anchors, occlusion order and the connection to the next shot.
 - Reference comparison listens to the actual mix for intelligible unchanged native-rate voice, motivated material-aware SFX, balanced beds and clean joins; compare pacing and sound function rather than requiring the sample's voice vendor or copying its track.
 - No creator watermark by default.
@@ -97,7 +97,7 @@
 
 - B3 uses zero AI raster image calls. Apply these decisions only to B3; preserve A/B1/B2.
 - Never reduce B3 to colored flowchart boxes and never add click SFX on shot cuts.
-- Under the `scripts/b3_crt_engine.py` visual lock: target 100% stark monochrome white/slate/red psychological horror pictograms (night house windows → armchair CRT static → `RULE 01` remote prohibition → CRT white-noise snow → `CAM 00` hallway silhouette → pulling cord → bricked wall reveal), with ZERO rainbow color bars, ZERO colored server-rack flowcharts, ZERO clicks on shot cuts and ZERO machine-gun text bursts.
+- Under the `styles/b3-retro-tv/scripts/b3_crt_engine.py` visual lock: target 100% stark monochrome white/slate/red psychological horror pictograms (night house windows → armchair CRT static → `RULE 01` remote prohibition → CRT white-noise snow → `CAM 00` hallway silhouette → pulling cord → bricked wall reveal), with ZERO rainbow color bars, ZERO colored server-rack flowcharts, ZERO clicks on shot cuts and ZERO machine-gun text bursts.
 - Global pan, CRT noise or another frozen dog/human pose is not evidence of local action. Camera-only fixed-pose footage fails the motion gate even if it decodes and its captions align.
 - Wrong targets, false direction and unrelated filler fail even when geometry/pixel checks pass or capability is limited. Normal restrained signal styling remains legal without counting as semantic action.
 - Unregistered marks cannot silently disappear from the review inventory; relabeled decoration cannot be credited as principal action. No connector is required when the idea is clearer without one.
@@ -119,7 +119,7 @@
 - The semantic-line and purposeful-motion contract is required for new B3 shot planning and independent review in both 16:9 and 9:16.
 - The [native portrait contract](../../references/b1-b2-b3-native-portrait.md) applies whenever height exceeds width, shared with B1–B3. It repairs phone-size typography, native composition and review; it does not turn B3 into a poster opening or require caption micro-animation.
 - Design plane: 1280 units wide, height `1280 × outputHeight / outputWidth` (about 2275.56 for 9:16). Uniform output scaling preserves proportions; changing width/height or shrinking a whole landscape scene does not create a native composition.
-- Approved internal 10-second native portrait effect reference: [assets/b3/portrait-approved-2026-11-13.mp4](../../assets/b3/portrait-approved-2026-11-13.mp4) with its [scope/fingerprint manifest](../../assets/b3/portrait-approved-2026-11-13.json). It preserves the original dark field, white/gray artwork, local action and restrained CRT character in 9:16. Acceptance covers that exact clip, not unseen full films or future outputs.
+- Approved internal 10-second native portrait effect reference: [styles/b3-retro-tv/assets/b3/portrait-approved-2026-11-13.mp4](./assets/b3/portrait-approved-2026-11-13.mp4) with its [scope/fingerprint manifest](./assets/b3/portrait-approved-2026-11-13.json). It preserves the original dark field, white/gray artwork, local action and restrained CRT character in 9:16. Acceptance covers that exact clip, not unseen full films or future outputs.
 - Portrait safe-area defaults: left .06, right .12, top .08, bottom .18 of the native stage; allowed ranges left .04–.30, right .08–.30, top .04–.30, bottom .12–.30, with each opposing pair totaling no more than .50. These are engineering guardrails, not platform-certified margins.
 - Every shot registers a native `portrait` descriptor: `intent` (at least 12 characters, describing the actual native decision), optional `background_ids`, and `regions[]` with `id`, `role` (`actor`, `prop`, `information`, `contact`), `layer_ids`, `region` and `intent`. Regions must stay inside the computed picture-safe bounds, with their bottom no lower than `caption.band_top - 24`.
 - Caption placement: the preset centers captions at the safe rectangle's bottom minus `font_size × .75 + 16`; `band_top` is that center minus `font_size × .5 + 18 + 48`.
@@ -129,15 +129,15 @@
 
 ## Files to read
 
-- Entry: [references/b3-television.md](../../references/b3-television.md)
-- Style references: [references/b3-semantic-motion.md](../../references/b3-semantic-motion.md), [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md), [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
+- Entry: [styles/b3-retro-tv/references/b3-television.md](./references/b3-television.md)
+- Style references: [styles/b3-retro-tv/references/b3-semantic-motion.md](./references/b3-semantic-motion.md), [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md), [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
 - Shared references the B3 sources point at: [references/autopilot.md](../../references/autopilot.md), [references/autopilot-runtime.md](../../references/autopilot-runtime.md), [references/autopilot-production-qa.md](../../references/autopilot-production-qa.md)
-- Scripts: [scripts/b3-graphics.mjs](../../scripts/b3-graphics.mjs), [scripts/b3-semantic-motion.mjs](../../scripts/b3-semantic-motion.mjs), [scripts/b3_crt_engine.py](../../scripts/b3_crt_engine.py)
-- Assets: [assets/b3](../../assets/b3) — [reference manifest](../../assets/b3/reference-manifest.json), [accepted implementation board](../../assets/b3/accepted-implementation-board.jpg), [public showcase manifest](../../assets/b3/public-showcase.json), [night-signal sample](../../assets/b3/public-showcases/b3-tv-night-signal.mp4), [dog sample](../../assets/b3/public-showcases/b3-tv-dog.mp4), [approved portrait clip](../../assets/b3/portrait-approved-2026-11-13.mp4)
+- Scripts: [styles/b3-retro-tv/scripts/b3-graphics.mjs](./scripts/b3-graphics.mjs), [styles/b3-retro-tv/scripts/b3-semantic-motion.mjs](./scripts/b3-semantic-motion.mjs), [styles/b3-retro-tv/scripts/b3_crt_engine.py](./scripts/b3_crt_engine.py)
+- Assets: [styles/b3-retro-tv/assets/b3](./assets/b3) — [reference manifest](./assets/b3/reference-manifest.json), [accepted implementation board](./assets/b3/accepted-implementation-board.jpg), [public showcase manifest](./assets/b3/public-showcase.json), [night-signal sample](./assets/b3/public-showcases/b3-tv-night-signal.mp4), [dog sample](./assets/b3/public-showcases/b3-tv-dog.mp4), [approved portrait clip](./assets/b3/portrait-approved-2026-11-13.mp4)
 - Preview image: [assets/style-previews/b3.jpg](../../assets/style-previews/b3.jpg)
 - Examples: none listed in `styles/index.json` for this style
 - Index card: [STYLE.md](STYLE.md) · resolve with `node scripts/style-index.mjs show B3`
 
 ## Source of truth
 
-This file is a derived, human-readable summary of [references/b3-television.md](../../references/b3-television.md), [references/b3-semantic-motion.md](../../references/b3-semantic-motion.md), [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md) and [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md), with quick facts taken from `styles/index.json`. Those reference files and the index remain authoritative; where this summary and a reference differ, follow the reference.
+This file is a derived, human-readable summary of [styles/b3-retro-tv/references/b3-television.md](./references/b3-television.md), [styles/b3-retro-tv/references/b3-semantic-motion.md](./references/b3-semantic-motion.md), [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md) and [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md), with quick facts taken from `styles/index.json`. Those reference files and the index remain authoritative; where this summary and a reference differ, follow the reference.

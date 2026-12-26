@@ -7,7 +7,7 @@ import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import {planBStylePortrait, isBStylePortrait} from './b-style-portrait.mjs';
-import {planB3Semantics} from './b3-semantic-motion.mjs';
+import {planB3Semantics} from '../styles/b3-retro-tv/scripts/b3-semantic-motion.mjs';
 import {canonicalJson} from './canonical-json.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -74,30 +74,30 @@ function referenceSet(style, project = {}) {
     need(text(r.id)&&!refs.some(x=>x.id===r.id),'duplicate/missing reference id');refs.push(r);
   };
   if(style==='B1') {
-    const m=manifest('assets/b1/approved-baseline.json');
+    const m=manifest('styles/b1-minimal-line-art/assets/b1/approved-baseline.json');
     need(m.data.schema==='b1-reference-evidence-v1'&&m.data.baseline_id==='b1-2026-10-23-ryan-v4','unexpected B1 baseline identity');
     const expected=[['approved-2026-10-23.mp4','b1-ryan-v4','video'],['approved-2026-10-23-contact-sheet.png','b1-ryan-contact-sheet','image'],['approved-2026-10-23-motion-sheet.png','b1-ryan-motion-sheet','image']];
     for(const [p,id,kind] of expected) {
       const item=m.data.evidence.find(e=>e.path===p);need(item,'missing B1 baseline evidence');
       add(m.base,item,{id,kind,role:'approved_baseline',duration:kind==='video'?item.duration_seconds:null,has_audio:kind==='video',required_comparison:kind==='video',limitations:kind==='image'?['Static sheet cannot demonstrate continuous motion, subtitle timing or listening.']:[]});
     }
-    const full=manifest('assets/b1/approved-production-standard.json');
+    const full=manifest('styles/b1-minimal-line-art/assets/b1/approved-production-standard.json');
     need(full.data.schema==='b1-production-standard-v1'&&full.data.standard_id==='b1-2026-10-24-longform-v4','unexpected B1 long-form identity');
     const sheet=full.data.evidence.find(e=>e.path==='approved-2026-10-24-longform-contact-sheet.jpg');need(sheet,'missing B1 long-form sheet');
     add(full.base,sheet,{id:'b1-full-v4-contact-sheet',kind:'image',role:'approved_longform_sampled_sheet',limitations:['Full V4 film is not bundled. This sampled sheet cannot establish continuous long-form motion or audio.']});
   } else if(style==='B2') {
-    const pub=manifest('assets/b2/public-showcase.json');
+    const pub=manifest('styles/b2-colorful-handdrawn/assets/b2/public-showcase.json');
     need(pub.data.schema===1&&pub.data.style==='B2'&&pub.data.path_base==='manifest_directory','unexpected B2 public showcase manifest');
     need(Array.isArray(pub.data.evidence)&&pub.data.evidence.length===2,'both B2 public full samples must be locked');
     for(const id of ['b2-colorful-sleep','b2-colorful-phone-weather']) {
       const item=pub.data.evidence.find(e=>e.id===id);need(item?.kind==='video'&&item.role==='public_showcase'&&Number.isFinite(item.duration)&&item.duration>0,'missing B2 public full sample');
       add(pub.base,item,{id,kind:'video',role:'public_showcase',duration:item.duration,has_audio:true,required_comparison:true,limitations:[...(pub.data.limitations||[]),...(item.limitations||[])]});
     }
-    const board=manifest('assets/b2/approved-style-board.json');
+    const board=manifest('styles/b2-colorful-handdrawn/assets/b2/approved-style-board.json');
     need(board.data.board==='approved-style-board.jpg'&&board.data.source_sha256===refs.find(r=>r.id==='b2-colorful-phone-weather').sha256,'B2 sampled board must name the locked accepted phone/weather source');
     add(board.base,{path:board.data.board,sha256:board.data.board_sha256},{id:'b2-approved-style-board',kind:'image',role:'approved_style_board',limitations:['Sampled still board supports drawing, color and caption appearance only; it cannot demonstrate continuous action, timing or sound.']});
   } else {
-    const m=manifest('assets/b3/reference-manifest.json');
+    const m=manifest('styles/b3-retro-tv/assets/b3/reference-manifest.json');
     need(m.data.schema==='b3-public-reference-lock-v1'&&m.data.style==='B3','unexpected B3 reference manifest');
     for(const id of ['accepted-dog','accepted-chair']) {
       const item=m.data.supplements.find(e=>e.id===id);need(item?.motion,'missing B3 accepted implementation evidence');
@@ -106,7 +106,7 @@ function referenceSet(style, project = {}) {
     }
     for(const [i,item] of (m.data.boards||[]).entries()) add(m.base,item,{id:'b3-implementation-board-'+i,kind:'image',role:'browsing_board',limitations:['Labeled static browsing board, not a clean artwork or movement reference.']});
     {
-      const pub=manifest('assets/b3/public-showcase.json');
+      const pub=manifest('styles/b3-retro-tv/assets/b3/public-showcase.json');
       need(pub.data.schema===1&&pub.data.style==='B3'&&pub.data.path_base==='manifest_directory','unexpected B3 public showcase manifest');
       need(Array.isArray(pub.data.evidence)&&pub.data.evidence.length===2,'both B3 public full samples must be locked');
       for(const id of ['b3-tv-night-signal','b3-tv-dog']) {

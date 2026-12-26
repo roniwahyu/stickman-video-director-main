@@ -7,7 +7,7 @@
 - Engine: A · Model Engine
 - Aliases: Voxel Sandbox
 - Module: `styles/a9-voxel-sandbox/`
-- Entry reference: [references/a9-voxel-sandbox.md](../../references/a9-voxel-sandbox.md)
+- Entry reference: [styles/a9-voxel-sandbox/references/a9-voxel-sandbox.md](./references/a9-voxel-sandbox.md)
 - Preview image: [assets/style-previews/a9.jpg](../../assets/style-previews/a9.jpg)
 - Shared packs: Core guidance (both engines) (`core`); A · Model Engine workflow (`a-workflow`)
 - Style-specific scripts, assets and examples: none listed in `styles/index.json`
@@ -105,7 +105,7 @@ Watch the complete candidate at normal speed from the opening through the last r
 
 ## Files to read
 
-- Entry reference: [references/a9-voxel-sandbox.md](../../references/a9-voxel-sandbox.md)
+- Entry reference: [styles/a9-voxel-sandbox/references/a9-voxel-sandbox.md](./references/a9-voxel-sandbox.md)
 - Shared Model Engine workflow required by the entry reference: [references/mode-execution-boundaries.md](../../references/mode-execution-boundaries.md) (section `a-unified-workflow`)
 - Shared production and review contract required by the entry reference: [references/a-production-and-review.md](../../references/a-production-and-review.md)
 - Preview image: [assets/style-previews/a9.jpg](../../assets/style-previews/a9.jpg)
@@ -113,4 +113,4 @@ Watch the complete candidate at normal speed from the opening through the last r
 
 ## Source of truth
 
-This file is a derived summary of [references/a9-voxel-sandbox.md](../../references/a9-voxel-sandbox.md) and the shared `core` and `a-workflow` packs it points to. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/a9-voxel-sandbox/references/a9-voxel-sandbox.md](./references/a9-voxel-sandbox.md) and the shared `core` and `a-workflow` packs it points to. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

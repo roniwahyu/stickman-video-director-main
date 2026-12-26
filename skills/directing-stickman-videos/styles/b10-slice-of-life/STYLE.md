@@ -12,14 +12,14 @@ Slice-of-life scenes in dark or warm palettes with semantic captions, Foley and 
 
 ## Read first
 
-- [references/b10-scene-storytelling.md](../../references/b10-scene-storytelling.md)
+- [styles/b10-slice-of-life/references/b10-scene-storytelling.md](references/b10-scene-storytelling.md)
 
 ## Style references
 
-- [references/b10-installed-workflow.md](../../references/b10-installed-workflow.md)
-- [references/b10-scene-storytelling-acceptance.md](../../references/b10-scene-storytelling-acceptance.md)
-- [references/b10-scene-storytelling-review-template.json](../../references/b10-scene-storytelling-review-template.json)
-- [references/b10-performance-direction.md](../../references/b10-performance-direction.md)
+- [styles/b10-slice-of-life/references/b10-installed-workflow.md](references/b10-installed-workflow.md)
+- [styles/b10-slice-of-life/references/b10-scene-storytelling-acceptance.md](references/b10-scene-storytelling-acceptance.md)
+- [styles/b10-slice-of-life/references/b10-scene-storytelling-review-template.json](references/b10-scene-storytelling-review-template.json)
+- [styles/b10-slice-of-life/references/b10-performance-direction.md](references/b10-performance-direction.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -106,7 +106,7 @@ Slice-of-life scenes in dark or warm palettes with semantic captions, Foley and 
 
 ## Assets
 
-- [assets/b10](../../assets/b10)
+- [styles/b10-slice-of-life/assets/b10](assets/b10)
 
 ## Resolve
 

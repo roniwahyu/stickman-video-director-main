@@ -7,7 +7,7 @@
 - **Engine:** B · Code Engine (local rendering; `node scripts/autopilot.mjs` plus project-local Python).
 - **Aliases:** Dynamic Meme.
 - **Module:** `styles/b6-dynamic-meme/`.
-- **Entry reference:** [references/b6-dynamic-meme.md](../../references/b6-dynamic-meme.md).
+- **Entry reference:** [styles/b6-dynamic-meme/references/b6-dynamic-meme.md](./references/b6-dynamic-meme.md).
 - **Preview image:** [assets/style-previews/b6.jpg](../../assets/style-previews/b6.jpg).
 - **Shared packs:** `core` (Core guidance, both engines), `b-runtime` (B · Code Engine runtime), `b-code-playbook` (B1–B9 cross-platform code playbook), `b6-b8-stage` (B6/B8 shared stage engine).
 - **Examples:** none listed for B6 in `styles/index.json`.
@@ -37,7 +37,7 @@
 - **Optional drawing mode:** `ink_path: {"mode":"continuous","sag":N}` draws one continuous pressure-varying stroke from sleeve root to wrist instead of the visible two-bone path.
 - **Optional constraints:** per-arm `action_envelopes` for named actions; `visibility_min` readable fractions; `min_screen_segment_px` (default 4); `max_joint_step_ratio` (default 0.5).
 - Static background people also need a registered package and validated resting pose; version-2 projects reject `rigid_cast` declarations.
-- Import is checked by `scripts/b6_character_preflight.py` after fitting and before new paid narration or full encoding.
+- Import is checked by `styles/b6-dynamic-meme/scripts/b6_character_preflight.py` after fitting and before new paid narration or full encoding.
 
 ## Typography and captions
 
@@ -115,44 +115,44 @@
 
 ## Files to read
 
-- **Entry:** [references/b6-dynamic-meme.md](../../references/b6-dynamic-meme.md)
+- **Entry:** [styles/b6-dynamic-meme/references/b6-dynamic-meme.md](./references/b6-dynamic-meme.md)
 - **Style references:**
-  - [references/b6-installed-production.md](../../references/b6-installed-production.md)
-  - [references/b6-character-binding.md](../../references/b6-character-binding.md)
-  - [references/b6-character-preflight.md](../../references/b6-character-preflight.md)
-  - [references/b6-art-direction.md](../../references/b6-art-direction.md)
-  - [references/b6-actions.md](../../references/b6-actions.md)
-  - [references/b6-code-runtime.md](../../references/b6-code-runtime.md)
-  - [references/b6-puppet-api.md](../../references/b6-puppet-api.md)
-  - [references/b6-native-formats.md](../../references/b6-native-formats.md)
-  - [references/b6-motion-review.md](../../references/b6-motion-review.md)
-  - [references/b6-sample-1-acceptance.md](../../references/b6-sample-1-acceptance.md)
-  - [references/b6-fast-iteration.md](../../references/b6-fast-iteration.md)
-  - [references/b6-hong-kong-v90.md](../../references/b6-hong-kong-v90.md)
+  - [styles/b6-dynamic-meme/references/b6-installed-production.md](./references/b6-installed-production.md)
+  - [styles/b6-dynamic-meme/references/b6-character-binding.md](./references/b6-character-binding.md)
+  - [styles/b6-dynamic-meme/references/b6-character-preflight.md](./references/b6-character-preflight.md)
+  - [styles/b6-dynamic-meme/references/b6-art-direction.md](./references/b6-art-direction.md)
+  - [styles/b6-dynamic-meme/references/b6-actions.md](./references/b6-actions.md)
+  - [styles/b6-dynamic-meme/references/b6-code-runtime.md](./references/b6-code-runtime.md)
+  - [styles/b6-dynamic-meme/references/b6-puppet-api.md](./references/b6-puppet-api.md)
+  - [styles/b6-dynamic-meme/references/b6-native-formats.md](./references/b6-native-formats.md)
+  - [styles/b6-dynamic-meme/references/b6-motion-review.md](./references/b6-motion-review.md)
+  - [styles/b6-dynamic-meme/references/b6-sample-1-acceptance.md](./references/b6-sample-1-acceptance.md)
+  - [styles/b6-dynamic-meme/references/b6-fast-iteration.md](./references/b6-fast-iteration.md)
+  - [styles/b6-dynamic-meme/references/b6-hong-kong-v90.md](./references/b6-hong-kong-v90.md)
 - **Shared stage engine (B6/B8):** [references/b6-b8-cross-platform-production.md](../../references/b6-b8-cross-platform-production.md)
 - **Other shared packs:** `core`, `b-runtime`, `b-code-playbook` — see [STYLE.md](STYLE.md) for their file lists.
 - **Scripts:**
-  - [scripts/b6-dynamic-meme.mjs](../../scripts/b6-dynamic-meme.mjs)
-  - [scripts/b6-production.mjs](../../scripts/b6-production.mjs)
-  - [scripts/b6-scene.mjs](../../scripts/b6-scene.mjs)
-  - [scripts/b6-fonts.mjs](../../scripts/b6-fonts.mjs)
-  - [scripts/b6-hong-kong.mjs](../../scripts/b6-hong-kong.mjs)
-  - [scripts/b6_puppet.py](../../scripts/b6_puppet.py)
-  - [scripts/b6_production.py](../../scripts/b6_production.py)
-  - [scripts/b6_production_example.py](../../scripts/b6_production_example.py)
-  - [scripts/b6_motion_review.py](../../scripts/b6_motion_review.py)
-  - [scripts/b6_asset_roles.py](../../scripts/b6_asset_roles.py)
-  - [scripts/b6_actions.py](../../scripts/b6_actions.py)
-  - [scripts/b6_caption.py](../../scripts/b6_caption.py)
-  - [scripts/b6_character_preflight.py](../../scripts/b6_character_preflight.py)
-  - [scripts/b6_character_example.py](../../scripts/b6_character_example.py)
-  - [scripts/b6_hong_kong.py](../../scripts/b6_hong_kong.py)
-  - [scripts/b6_iteration.py](../../scripts/b6_iteration.py)
-  - [scripts/b6_space.py](../../scripts/b6_space.py)
+  - [styles/b6-dynamic-meme/scripts/b6-dynamic-meme.mjs](./scripts/b6-dynamic-meme.mjs)
+  - [styles/b6-dynamic-meme/scripts/b6-production.mjs](./scripts/b6-production.mjs)
+  - [styles/b6-dynamic-meme/scripts/b6-scene.mjs](./scripts/b6-scene.mjs)
+  - [styles/b6-dynamic-meme/scripts/b6-fonts.mjs](./scripts/b6-fonts.mjs)
+  - [styles/b6-dynamic-meme/scripts/b6-hong-kong.mjs](./scripts/b6-hong-kong.mjs)
+  - [styles/b6-dynamic-meme/scripts/b6_puppet.py](./scripts/b6_puppet.py)
+  - [styles/b6-dynamic-meme/scripts/b6_production.py](./scripts/b6_production.py)
+  - [styles/b6-dynamic-meme/scripts/b6_production_example.py](./scripts/b6_production_example.py)
+  - [styles/b6-dynamic-meme/scripts/b6_motion_review.py](./scripts/b6_motion_review.py)
+  - [styles/b6-dynamic-meme/scripts/b6_asset_roles.py](./scripts/b6_asset_roles.py)
+  - [styles/b6-dynamic-meme/scripts/b6_actions.py](./scripts/b6_actions.py)
+  - [styles/b6-dynamic-meme/scripts/b6_caption.py](./scripts/b6_caption.py)
+  - [styles/b6-dynamic-meme/scripts/b6_character_preflight.py](./scripts/b6_character_preflight.py)
+  - [styles/b6-dynamic-meme/scripts/b6_character_example.py](./scripts/b6_character_example.py)
+  - [styles/b6-dynamic-meme/scripts/b6_hong_kong.py](./scripts/b6_hong_kong.py)
+  - [styles/b6-dynamic-meme/scripts/b6_iteration.py](./scripts/b6_iteration.py)
+  - [styles/b6-dynamic-meme/scripts/b6_space.py](./scripts/b6_space.py)
   - [scripts/b6_b8_youtube_stage_engine.py](../../scripts/b6_b8_youtube_stage_engine.py)
   - [scripts/b6_b8_plate_compositor.py](../../scripts/b6_b8_plate_compositor.py)
-- **Assets:** [assets/b6](../../assets/b6)
-- **Negative regression to run after runtime/fitting changes:** [tests/b6_puppet_test.py](../../tests/b6_puppet_test.py)
+- **Assets:** [styles/b6-dynamic-meme/assets/b6](./assets/b6)
+- **Negative regression to run after runtime/fitting changes:** [styles/b6-dynamic-meme/tests/b6_puppet_test.py](./tests/b6_puppet_test.py)
 
 ## Source of truth
 

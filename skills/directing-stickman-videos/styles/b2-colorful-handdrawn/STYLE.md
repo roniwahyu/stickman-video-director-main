@@ -12,12 +12,7 @@ Colorful hand-drawn explainer look rendered locally by the Code Engine.
 
 ## Read first
 
-- [references/b2-colorful-handdrawn.md](../../references/b2-colorful-handdrawn.md)
-
-## Style references
-
-- [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md)
-- [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
+- [styles/b2-colorful-handdrawn/references/b2-colorful-handdrawn.md](references/b2-colorful-handdrawn.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -109,9 +104,16 @@ Colorful hand-drawn explainer look rendered locally by the Code Engine.
 - [references/cross-platform-code-animation.md](../../references/cross-platform-code-animation.md)
 - [references/b-style-installed-workflow.md](../../references/b-style-installed-workflow.md)
 
+## Shared pack: B1–B3 native portrait and reference acceptance (`b1-b3-portrait`)
+
+### references
+
+- [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md)
+- [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
+
 ## Assets
 
-- [assets/b2](../../assets/b2)
+- [styles/b2-colorful-handdrawn/assets/b2](assets/b2)
 
 ## Resolve
 

@@ -1,7 +1,7 @@
 // Bounded paint evidence for authored B1–B3 portrait layouts. This is not
 // causal/contact/aesthetic acceptance or a substitute for actual film review.
 import {planBStylePortrait} from './b-style-portrait.mjs';
-import {keyState} from './b3-graphics.mjs';
+import {keyState} from '../styles/b3-retro-tv/scripts/b3-graphics.mjs';
 
 const STEP = .25, DIFFERENCE = 3, EPS = 1e-7;
 const fail = message => { throw Error('B portrait paint: ' + message); };

@@ -485,7 +485,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
   </tr>
   <tr>
     <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 极简线稿风样片 1：点击查看或下载不露脸的 YouTube 视频创作有声样片" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 极简线稿风样片 2：点击查看或下载 Bodi 有声样片，含字幕、手绘角色与微动画" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 极简线稿风样片 2：点击查看或下载 Bodi 有声样片，含字幕、手绘角色与微动画" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">手绘角色 · 重点文字 · 微动画</td>

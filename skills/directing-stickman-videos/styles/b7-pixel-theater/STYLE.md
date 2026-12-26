@@ -12,12 +12,12 @@ Pixel theater with preserved pixel geometry, causal contact and story-led sound;
 
 ## Read first
 
-- [references/b7-pixel-theater.md](../../references/b7-pixel-theater.md)
+- [styles/b7-pixel-theater/references/b7-pixel-theater.md](references/b7-pixel-theater.md)
 
 ## Style references
 
-- [references/b7-native-portrait.md](../../references/b7-native-portrait.md)
-- [references/b7-review.md](../../references/b7-review.md)
+- [styles/b7-pixel-theater/references/b7-native-portrait.md](references/b7-native-portrait.md)
+- [styles/b7-pixel-theater/references/b7-review.md](references/b7-review.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -104,21 +104,21 @@ Pixel theater with preserved pixel geometry, causal contact and story-led sound;
 
 ## Scripts
 
-- [scripts/b7-review.mjs](../../scripts/b7-review.mjs)
-- [scripts/b7_pure_pixel_kit.py](../../scripts/b7_pure_pixel_kit.py)
-- [scripts/b7_pixel_primitives.py](../../scripts/b7_pixel_primitives.py)
-- [scripts/b7_reflective_ending.py](../../scripts/b7_reflective_ending.py)
+- [styles/b7-pixel-theater/scripts/b7-review.mjs](scripts/b7-review.mjs)
+- [styles/b7-pixel-theater/scripts/b7_pure_pixel_kit.py](scripts/b7_pure_pixel_kit.py)
+- [styles/b7-pixel-theater/scripts/b7_pixel_primitives.py](scripts/b7_pixel_primitives.py)
+- [styles/b7-pixel-theater/scripts/b7_reflective_ending.py](scripts/b7_reflective_ending.py)
 
 ## Assets
 
-- [assets/b7](../../assets/b7)
+- [styles/b7-pixel-theater/assets/b7](assets/b7)
 
 ## Tests
 
-- [tests/b7-review.test.mjs](../../tests/b7-review.test.mjs)
-- [tests/b7-reference-pack.test.mjs](../../tests/b7-reference-pack.test.mjs)
-- [tests/b7_pixel_primitives_test.py](../../tests/b7_pixel_primitives_test.py)
-- [tests/b7_reflective_ending_test.py](../../tests/b7_reflective_ending_test.py)
+- [styles/b7-pixel-theater/tests/b7-review.test.mjs](tests/b7-review.test.mjs)
+- [styles/b7-pixel-theater/tests/b7-reference-pack.test.mjs](tests/b7-reference-pack.test.mjs)
+- [styles/b7-pixel-theater/tests/b7_pixel_primitives_test.py](tests/b7_pixel_primitives_test.py)
+- [styles/b7-pixel-theater/tests/b7_reflective_ending_test.py](tests/b7_reflective_ending_test.py)
 
 ## Resolve
 

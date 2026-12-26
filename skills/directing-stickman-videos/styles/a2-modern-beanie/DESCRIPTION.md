@@ -10,7 +10,7 @@
 - Entry reference: [references/style-catalog.md](../../references/style-catalog.md)
 - Preview image: [assets/style-previews/a2.jpg](../../assets/style-previews/a2.jpg)
 - Shared packs: `core`, `a-workflow`, `a1-a5-catalog`
-- Style-specific assets: [assets/a2](../../assets/a2) — [assets/a2/zeke-2a-style.jpg](../../assets/a2/zeke-2a-style.jpg) and [assets/a2/zeke-2b-style.jpg](../../assets/a2/zeke-2b-style.jpg)
+- Style-specific assets: [styles/a2-modern-beanie/assets/a2](./assets/a2) — [styles/a2-modern-beanie/assets/a2/zeke-2a-style.jpg](./assets/a2/zeke-2a-style.jpg) and [styles/a2-modern-beanie/assets/a2/zeke-2b-style.jpg](./assets/a2/zeke-2b-style.jpg)
 - Index summary: "Red-beanie, yellow-tee stickman staged either in a white studio-tech space with glass UI (2A) or in full-color cinematic scenes (2B)."
 - Style-specific references, scripts, examples and tests: none listed in `styles/index.json` beyond the entry reference
 
@@ -37,7 +37,7 @@
 - No realistic facial features: hollow circular head or minimal dot eyes only. Never request detailed pupils, irises or photorealistic facial contours, which trigger alien bug-eye deformation.
 - No pom-poms: specify a smooth rounded beanie top to prevent erratic pom-poms or winter tassels.
 - Always include both beanie and t-shirt. Omitting the shirt produces naked stick bodies; omitting the beanie produces a standard Style 1 character.
-- Bundled reference workflow: attach [assets/a2/zeke-2a-style.jpg](../../assets/a2/zeke-2a-style.jpg) for 2A or [assets/a2/zeke-2b-style.jpg](../../assets/a2/zeke-2b-style.jpg) for 2B in Flow Ingredients rather than as a start frame.
+- Bundled reference workflow: attach [styles/a2-modern-beanie/assets/a2/zeke-2a-style.jpg](./assets/a2/zeke-2a-style.jpg) for 2A or [styles/a2-modern-beanie/assets/a2/zeke-2b-style.jpg](./assets/a2/zeke-2b-style.jpg) for 2B in Flow Ingredients rather than as a start frame.
 - Open such a prompt with an explicit scene-isolation line stating that the attached image locks only Zeke's exact tall slim 2D stick-figure proportions, bright red ribbed beanie, round white face, yellow t-shirt, slender black stick limbs and clean 2D drawing style, and that the clip starts directly in the new scene below — explicitly excluding the reference glass bridge, dark cave or backpack.
 - Text-only generation remains available by repeating the verbatim character anchor.
 
@@ -147,7 +147,7 @@ Shared `core` scripts and assets:
 
 Style-specific assets:
 
-- [assets/a2](../../assets/a2) — [assets/a2/zeke-2a-style.jpg](../../assets/a2/zeke-2a-style.jpg), [assets/a2/zeke-2b-style.jpg](../../assets/a2/zeke-2b-style.jpg)
+- [styles/a2-modern-beanie/assets/a2](./assets/a2) — [styles/a2-modern-beanie/assets/a2/zeke-2a-style.jpg](./assets/a2/zeke-2a-style.jpg), [styles/a2-modern-beanie/assets/a2/zeke-2b-style.jpg](./assets/a2/zeke-2b-style.jpg)
 
 Style-specific scripts, examples and tests: none listed in `styles/index.json`.
 

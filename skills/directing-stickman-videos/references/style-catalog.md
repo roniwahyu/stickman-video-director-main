@@ -3,7 +3,7 @@
 This catalog defines the supported visual styles for `directing-stickman-videos`, including character DNA locks, environment specifications, motion pacing, and negative constraints.
 
 
-Scope: the matrix and formulas below describe **A1–A5 only**. A6 uses [Amber Noir](amber-noir.md). A7 uses [Rubber Hose Animation](rubber-hose.md), its [frozen prompts](a7-prompt-contract.md) and [acceptance](a7-acceptance.md). Do not apply this matrix's general constraints or voice/pacing rules to A6/A7.
+Scope: the matrix and formulas below describe **A1–A5 only**. A6 uses [Amber Noir](../styles/a6-amber-noir/references/amber-noir.md). A7 uses [Rubber Hose Animation](../styles/a7-rubber-hose/references/rubber-hose.md), its [frozen prompts](../styles/a7-rubber-hose/references/a7-prompt-contract.md) and [acceptance](../styles/a7-rubber-hose/references/a7-acceptance.md). Do not apply this matrix's general constraints or voice/pacing rules to A6/A7.
 
 ---
 
@@ -18,11 +18,11 @@ Scope: the matrix and formulas below describe **A1–A5 only**. A6 uses [Amber N
 | **Style 4** | Cozy Storytelling | Full-color 2D cartoon locations, gentle atmospheric light, varied cinematic shots | Relatable life stories, emotional growth, educational storytelling | White filled round head and slim torso, dark stick limbs, simple expressive face |
 | **Style 5** | Historical Cartoon | Full-color painterly historical settings, clean cel shading, era-specific wardrobe and props | History explainers, historical daily life, civilization stories and historical comedy | White filled round heads with connected short white necks, expressive individual faces, solid black oval eyes, thin black exposed limbs and small solid black mitten-shaped palms continuous with the wrists, one subtle integrated thumb lobe, no individual fingers, finger separations, white fills or gloves |
 
-For Style 3 read `prehistoric-dark-comedy.md`. It overrides this catalog's generic motion and piano rules. Fix the drawing grammar across stories, not one universal face; fix each approved character within a story.
+For Style 3 read `../styles/a3-prehistoric-dark-comedy/references/prehistoric-dark-comedy.md`. It overrides this catalog's generic motion and piano rules. Fix the drawing grammar across stories, not one universal face; fix each approved character within a story.
 
-For Style 4 read `cozy-storytelling.md`. Treat locations as story beats, not one universal room. Its English display name is **Cozy Storytelling**; do not rename it Sketchbook Stories, hand-drawn, or prehistoric.
+For Style 4 read `../styles/a4-cozy-storytelling/references/cozy-storytelling.md`. Treat locations as story beats, not one universal room. Its English display name is **Cozy Storytelling**; do not rename it Sketchbook Stories, hand-drawn, or prehistoric.
 
-For Style 5 read `historical-cartoon.md`. Freeze the drawing grammar; change the era pack, not the character rendering system. Use its cast cards, historical palette and story-appropriate music together with `voice-continuity.md`.
+For Style 5 read `../styles/a5-historical-cartoon/references/historical-cartoon.md`. Freeze the drawing grammar; change the era pack, not the character rendering system. Use its cast cards, historical palette and story-appropriate music together with `voice-continuity.md`.
 
 ---
 
@@ -125,7 +125,7 @@ Negative constraints: no photorealistic human skin or faces, no 3D humanoid CGI 
 
 ### Bundled Reference Images & 15s Flow Stability (2026-12-11 Verified)
 
-- **Default Flow workflow with bundled Zeke references (`2A` & `2B`)**: Attach [zeke-2a-style.jpg](../assets/a2/zeke-2a-style.jpg) (for Sub-Style 2A) or [zeke-2b-style.jpg](../assets/a2/zeke-2b-style.jpg) (for Sub-Style 2B) in Flow **Ingredients** rather than as a start frame. Open the prompt with an explicit scene-isolation line stating that the attached image locks only Zeke's exact tall slim 2D stick-figure proportions, bright red ribbed beanie, round white face, yellow t-shirt, slender black stick limbs, and clean 2D drawing style—starting directly in the new scene below (explicitly excluding the reference glass bridge, dark cave, or backpack). Text-only generation remains available by repeating the verbatim Character DNA Anchor above.
+- **Default Flow workflow with bundled Zeke references (`2A` & `2B`)**: Attach [zeke-2a-style.jpg](../styles/a2-modern-beanie/assets/a2/zeke-2a-style.jpg) (for Sub-Style 2A) or [zeke-2b-style.jpg](../styles/a2-modern-beanie/assets/a2/zeke-2b-style.jpg) (for Sub-Style 2B) in Flow **Ingredients** rather than as a start frame. Open the prompt with an explicit scene-isolation line stating that the attached image locks only Zeke's exact tall slim 2D stick-figure proportions, bright red ribbed beanie, round white face, yellow t-shirt, slender black stick limbs, and clean 2D drawing style—starting directly in the new scene below (explicitly excluding the reference glass bridge, dark cave, or backpack). Text-only generation remains available by repeating the verbatim Character DNA Anchor above.
 - **Explicit 2D video opener & flat 2B scenery lock**: Always open prompts with `2D stickman vector-animated video` (never bare `video`). For Sub-Style 2B, specify `flat 2D cel-shaded vector scenery with clean black ink outlines and solid flat color blocks` rather than photorealistic or volumetric depth-of-field phrasing that can pull live-action environments.
 - **Closing beat framing (`11.5–15s`)**: Keep the final beats in stable `medium-wide` framing so Zeke's tall slim proportions hold cleanly without leg stretching or face loss.
 - **Policy-safe staging**: Avoid combining despair or failure narration with high rooftops, ledges, cliffs, or railings (which can trigger Flow content-policy false positives); use grounded everyday locations such as desks, studios, or trails.
@@ -138,7 +138,7 @@ Minimalist expressive characters inside colorful cartoon worlds: an office, a me
 
 Each new planned narrative segment normally establishes a different location; its duration follows the approved plan and selected model's capabilities. Keep the character, important props, screen direction and full voice profile consistent, while deliberately changing scenery. A new camera angle on the same desk is not a substitute for a new story location. Single-location requests and approved callbacks remain valid exceptions.
 
-Use the full character anchor, prop-state rules and acceptance checklist in `cozy-storytelling.md`; do not inherit Style 1's hollow-head/no-face/no-filled-body bans or Style 3's crude sketch/animal-hide rules.
+Use the full character anchor, prop-state rules and acceptance checklist in `../styles/a4-cozy-storytelling/references/cozy-storytelling.md`; do not inherit Style 1's hollow-head/no-face/no-filled-body bans or Style 3's crude sketch/animal-hide rules.
 
 ---
 
@@ -146,7 +146,7 @@ Use the full character anchor, prop-state rules and acceptance checklist in `coz
 
 Expressive stick-figure characters in historical costume, staged in colorful painted landscapes and architecture. Use wide establishing views, readable character actions, reaction close-ups and motivated cuts. Design the cast for the story: a Roman soldier, an Edo-period student or an Egyptian temple attendant need different wardrobe and props, not different drawing grammar.
 
-Use `historical-cartoon.md` for the full style anchor, era-pack template, cast cards and prompt assembly. Visual concept and Roman era-pack contribution: [@leksautomate](https://github.com/leksautomate).
+Use `../styles/a5-historical-cartoon/references/historical-cartoon.md` for the full style anchor, era-pack template, cast cards and prompt assembly. Visual concept and Roman era-pack contribution: [@leksautomate](https://github.com/leksautomate).
 
 ---
 

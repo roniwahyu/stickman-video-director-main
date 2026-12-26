@@ -170,7 +170,7 @@ test('sample validation/rendering/approval do not require unproduced later media
   r = command(['preview', f.file, '--seconds', '0.4']); assert.equal(r.status, 0, r.stderr);
   r = command(['approve', f.file, '--visual-review', writeSyntheticReferenceReview(f.dir), '--note', 'Synthetic test approval only; not user production.']); assert.equal(r.status, 0, r.stderr);
   r = command(['render', f.file]); assert.notEqual(r.status, 0); assert.match(r.stderr, /later\.png/);
-  fs.copyFileSync(path.join(ROOT, 'assets/b1/calendar-crayon.png'), path.join(f.dir, 'later.png'));
+  fs.copyFileSync(path.join(ROOT, 'styles/b1-minimal-line-art/assets/b1/calendar-crayon.png'), path.join(f.dir, 'later.png'));
   r = command(['render', f.file]); assert.equal(r.status, 0, r.stderr);
   const report = JSON.parse(fs.readFileSync(path.join(f.dir, 'output/film-report.json')));
   assert.equal(report.cache_hits, 1, 'Completed tail must reuse the unchanged first shot');
@@ -193,7 +193,7 @@ test('a layer appearing only after the sample does not need its media yet', t =>
 });
 test('tail edits preserve sample approval and invalidate only dependent shot caches', t => {
   const f = fixture(t), later = path.join(f.dir, 'later.png');
-  fs.copyFileSync(path.join(ROOT, 'assets/b1/calendar-crayon.png'), later);
+  fs.copyFileSync(path.join(ROOT, 'styles/b1-minimal-line-art/assets/b1/calendar-crayon.png'), later);
   f.project.captions = [{start: 0.05, end: 0.3, text: 'Opening.'}, {start: 0.5, end: 0.8, text: 'Later.'}];
   f.project.shots[1].layers = [{type: 'image', path: 'later.png', x: 80, y: 110, w: 100}];
   save(f.file, f.project);
@@ -202,7 +202,7 @@ test('tail edits preserve sample approval and invalidate only dependent shot cac
   r = command(['render', f.file]); assert.equal(r.status, 0, r.stderr);
   const sample = hashFile(path.join(f.dir, 'output/preview.mp4'));
   const approval = hashFile(path.join(f.dir, 'output/approval.json'));
-  fs.copyFileSync(path.join(ROOT, 'assets/b1/idea-bulb-crayon.png'), later);
+  fs.copyFileSync(path.join(ROOT, 'styles/b1-minimal-line-art/assets/b1/idea-bulb-crayon.png'), later);
   f.project.captions[1].text = 'Revised later.';
   f.project.shots[1].layers[0].x = 100;
   f.project.sfx.push({time: 0.6, kind: 'pop', gain: 0.02});

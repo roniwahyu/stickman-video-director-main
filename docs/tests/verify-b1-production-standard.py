@@ -7,7 +7,7 @@ from pathlib import Path
 
 repo = Path(__file__).resolve().parents[2]
 skill = repo / "skills/directing-stickman-videos"
-assets = skill / "assets/b1"
+assets = skill / "styles/b1-minimal-line-art/assets/b1"
 manifest_path = assets / "approved-production-standard.json"
 manifest = json.loads(manifest_path.read_text())
 assert manifest["schema"] == "b1-production-standard-v1"

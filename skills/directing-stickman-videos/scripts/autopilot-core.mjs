@@ -4,14 +4,14 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
-import {walkLayers, validateB3, visibleLayers} from './b3-graphics.mjs';
-import {prepareB4, prepareAudioTracks} from './b4-runtime.mjs';
+import {walkLayers, validateB3, visibleLayers} from '../styles/b3-retro-tv/scripts/b3-graphics.mjs';
+import {prepareB4, prepareAudioTracks} from '../styles/b4-survival-thriller/scripts/b4-runtime.mjs';
 import {prepareBStyleQuality, defaultBStyleCaptionFont} from './b-style-quality.mjs';
-import {B4_HOOK, B4_PORTRAIT, portraitHook, planB4Opening} from './b4-opening.mjs';
-import {planB4Typography} from './b4-typography-review.mjs';
-import {planB4Picture} from './b4-picture-review.mjs';
+import {B4_HOOK, B4_PORTRAIT, portraitHook, planB4Opening} from '../styles/b4-survival-thriller/scripts/b4-opening.mjs';
+import {planB4Typography} from '../styles/b4-survival-thriller/scripts/b4-typography-review.mjs';
+import {planB4Picture} from '../styles/b4-survival-thriller/scripts/b4-picture-review.mjs';
 import {referenceInputs} from './b-style-reference-review.mjs';
-import {assertB4StoryAsset} from './b4-asset-origin.mjs';
+import {assertB4StoryAsset} from '../styles/b4-survival-thriller/scripts/b4-asset-origin.mjs';
 import {canonicalJson} from './canonical-json.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -38,8 +38,8 @@ export function probe(file) {
 export function mediaPath(base, file) {
   if (typeof file !== 'string' || !file || /^(?:[a-z]+:|\/\/)/i.test(file.replace(/^[A-Z]:[\\/]/i, ''))) throw new Error('Media must be a local path');
   const bundled = file.startsWith('@b1/');
-  const target = bundled ? path.resolve(ROOT, 'assets/b1', file.slice(4)) : path.resolve(base, file);
-  if (bundled && !target.startsWith(path.join(ROOT, 'assets/b1') + path.sep)) throw new Error('Bundled path escapes asset directory');
+  const target = bundled ? path.resolve(ROOT, 'styles/b1-minimal-line-art/assets/b1', file.slice(4)) : path.resolve(base, file);
+  if (bundled && !target.startsWith(path.join(ROOT, 'styles/b1-minimal-line-art/assets/b1') + path.sep)) throw new Error('Bundled path escapes asset directory');
   if (!fs.statSync(target).isFile()) throw new Error(`Missing file: ${file}`);
   return fs.realpathSync(target);
 }
@@ -226,7 +226,7 @@ export function loadProject(file, {seconds} = {}) {
   if (p.style === 'B4' && portraitHook(project) && hashFile(fontPaths(project).cinematic) !== B4_PORTRAIT.font_sha256) throw new Error('B4 portrait: bundled poster font changed; restore Anton instead of silently substituting it');
   if (['B1', 'B2', 'B3'].includes(p.style)) for (const f of referenceInputs(p.style, project)) assets.add(f);
   const inputs = [...assets].sort().map(f => ({path: f, sha256: hashFile(f)}));
-  const engine = ['autopilot-core.mjs', 'autopilot-render.mjs', 'b3-graphics.mjs', 'b-style-quality.mjs', 'b-style-motion-geometry.mjs', 'b-style-portrait.mjs', 'b-style-portrait-paint.mjs', 'b4-runtime.mjs', ...(['B1', 'B2', 'B3'].includes(p.style) ? ['b-style-reference-review.mjs', 'canonical-json.mjs', 'b4-font-coverage.mjs'] : []), ...(p.style === 'B3' ? ['b3-semantic-motion.mjs'] : []), ...(p.style === 'B4' ? ['b4-style-lock.mjs', 'b4-opening-audio-check.mjs', 'b4-opening.mjs', 'b4-opening-visual-check.mjs', 'b4-typography-review.mjs', 'b4-picture-review.mjs', 'b4-font-coverage.mjs', 'b4-asset-origin.mjs'] : [])].map(f => hashFile(path.join(ROOT, 'scripts', f)));
+  const engine = ['autopilot-core.mjs', 'autopilot-render.mjs', '../styles/b3-retro-tv/scripts/b3-graphics.mjs', 'b-style-quality.mjs', 'b-style-motion-geometry.mjs', 'b-style-portrait.mjs', 'b-style-portrait-paint.mjs', '../styles/b4-survival-thriller/scripts/b4-runtime.mjs', ...(['B1', 'B2', 'B3'].includes(p.style) ? ['b-style-reference-review.mjs', 'canonical-json.mjs', '../styles/b4-survival-thriller/scripts/b4-font-coverage.mjs'] : []), ...(p.style === 'B3' ? ['../styles/b3-retro-tv/scripts/b3-semantic-motion.mjs'] : []), ...(p.style === 'B4' ? ['../styles/b4-survival-thriller/scripts/b4-style-lock.mjs', '../styles/b4-survival-thriller/scripts/b4-opening-audio-check.mjs', '../styles/b4-survival-thriller/scripts/b4-opening.mjs', '../styles/b4-survival-thriller/scripts/b4-opening-visual-check.mjs', '../styles/b4-survival-thriller/scripts/b4-typography-review.mjs', '../styles/b4-survival-thriller/scripts/b4-picture-review.mjs', '../styles/b4-survival-thriller/scripts/b4-font-coverage.mjs', '../styles/b4-survival-thriller/scripts/b4-asset-origin.mjs'] : [])].map(f => hashFile(path.join(ROOT, 'scripts', f)));
   return {...project, inputs, fingerprint: sha(JSON.stringify({project: timeline, rangeEnd, inputs, engine}))};
 }
 export function outputDir(p) {

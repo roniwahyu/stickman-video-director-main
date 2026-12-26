@@ -6,7 +6,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[2]
 SKILL = ROOT / "skills/directing-stickman-videos"
-REF = SKILL / "references/cozy-storytelling.md"
+REF = SKILL / "styles/a4-cozy-storytelling/references/cozy-storytelling.md"
 
 
 def validate_plan(plan):

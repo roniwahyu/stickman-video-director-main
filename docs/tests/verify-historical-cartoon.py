@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Style 5 routing and source-anchor regression; not a provider quality score."""
 from pathlib import Path
+from skill_paths import resolve
 import hashlib
 import re
 
 root = Path(__file__).resolve().parents[2]
 skill = root / "skills/directing-stickman-videos"
-ref = (skill / "references/historical-cartoon.md").read_text()
+ref = (skill / "styles/a5-historical-cartoon/references/historical-cartoon.md").read_text()
 anchor = ref.split("```text\n", 1)[1].split("```", 1)[0]
 # Exact CHARACTER/FACE/PALMS/EXPOSED LIMBS from the owner-selected prompt.
 # Fingerprint verifies source preservation, not reliable generated anatomy.
@@ -104,7 +105,7 @@ baseline = {
     "voice-continuity.md": "1767a3eb3853603f1a2fc38c4cb7d2f1590e636e8ef3b26ffe8ce4e7391f19fa",
 }
 for filename, fingerprint in baseline.items():
-    text = (skill / "references" / filename).read_text()
+    text = resolve(skill, Path("references") / filename).read_text()
     if filename == "prehistoric-dark-comedy.md":
         frozen = text.split("## Story and timing", 1)[0]
     else:

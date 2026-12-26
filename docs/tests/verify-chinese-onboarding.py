@@ -245,18 +245,18 @@ assert re.findall(r'<th width="50%" align="center">(.*?)</th>', rows[0]) == [
 cells = re.findall(r'<td width="50%" align="center">(.*?)</td>', rows[1], re.S)
 assert len(cells) == 2, "Keep both preview columns equally sized and centered"
 assert 'href="../../assets/readme/b1-minimal-handdrawn.mp4"' in cells[0] and "/b1-minimal-handdrawn.gif\"" in cells[0]
-assert 'href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"' in cells[1] and "/b1-minimal-handdrawn-2026-10-23.gif\"" in cells[1]
+assert 'href="../../skills/directing-stickman-videos/styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4"' in cells[1] and "/b1-minimal-handdrawn-2026-10-23.gif\"" in cells[1]
 assert all('width="360"' in cell for cell in cells), "Match A's lightweight preview width"
 assert len(re.findall(r'<td align="center">.*?</td>', rows[2])) == 2
 assert "待更新" not in table, "Both short cases already exist"
 assert re.findall(r'href="([^"]+\.mp4)"', b1) == [
-    "../../assets/readme/b1-minimal-handdrawn.mp4", "../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"
+    "../../assets/readme/b1-minimal-handdrawn.mp4", "../../skills/directing-stickman-videos/styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4"
 ], "Show only the two approved short samples, not the new longform film"
 assert "播放有声样片" not in b1 and "画风与制作说明" not in b1, "Do not restore the removed redundant link row"
 assert re.search(r'<img src="https://cdn\.jsdelivr\.net/gh/doorlessai/stickman-video-director@[0-9a-f]{40}/assets/readme/previews/b1-minimal-handdrawn-2026-10-23\.gif"[^>]+width="360">', b1), "Keep the immutable B1 preview route and match A's preview width"
-assert 'href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"' in b1, "Click the preview to view/download the approved sample with sound"
+assert 'href="../../skills/directing-stickman-videos/styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4"' in b1, "Click the preview to view/download the approved sample with sound"
 assert "点击查看或下载 Bodi 有声样片" in b1, "GitHub MP4 blob links must not promise inline playback"
-current_sample = root / "skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"
+current_sample = root / "skills/directing-stickman-videos/styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4"
 assert hashlib.sha256(current_sample.read_bytes()).hexdigest() == "111c241a836a0c26b27df2cbff3ba5697b97460dbb873b68dd2f6eda2383b3fc", "Publish the accepted Ryan V4, not the runtime fixture"
 sample = root / "assets/readme/b1-minimal-handdrawn.mp4"
 assert hashlib.sha256(sample.read_bytes()).hexdigest() == "9d2a1789eec25ad3b825631ee3d1ea3cb7417aafb0a5c223ccce08434cedcc3a", "Restore the original V15 sample without regenerating it"

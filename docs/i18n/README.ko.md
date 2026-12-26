@@ -485,7 +485,7 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
   </tr>
   <tr>
     <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 미니멀 손그림 예시 1: 얼굴을 공개하지 않는 YouTube 영상 제작을 소개하는 음성 포함 샘플" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 미니멀 손그림 예시 2: Bodi 내레이션, 자막, 손그림 캐릭터, 부분 애니메이션이 담긴 음성 포함 샘플" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 미니멀 손그림 예시 2: Bodi 내레이션, 자막, 손그림 캐릭터, 부분 애니메이션이 담긴 음성 포함 샘플" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">손그림 캐릭터 · 핵심 문구 · 부분 애니메이션</td>

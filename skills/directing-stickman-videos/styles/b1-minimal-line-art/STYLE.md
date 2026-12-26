@@ -12,13 +12,11 @@ Minimal hand-drawn line art rendered locally by the Code Engine, with a handwrit
 
 ## Read first
 
-- [references/b1-minimal-handdrawn.md](../../references/b1-minimal-handdrawn.md)
+- [styles/b1-minimal-line-art/references/b1-minimal-handdrawn.md](references/b1-minimal-handdrawn.md)
 
 ## Style references
 
-- [references/b1-production-qa.md](../../references/b1-production-qa.md)
-- [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md)
-- [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
+- [styles/b1-minimal-line-art/references/b1-production-qa.md](references/b1-production-qa.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -110,17 +108,24 @@ Minimal hand-drawn line art rendered locally by the Code Engine, with a handwrit
 - [references/cross-platform-code-animation.md](../../references/cross-platform-code-animation.md)
 - [references/b-style-installed-workflow.md](../../references/b-style-installed-workflow.md)
 
+## Shared pack: B1–B3 native portrait and reference acceptance (`b1-b3-portrait`)
+
+### references
+
+- [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md)
+- [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
+
 ## Scripts
 
-- [scripts/b1-ui-kit.mjs](../../scripts/b1-ui-kit.mjs)
+- [styles/b1-minimal-line-art/scripts/b1-ui-kit.mjs](scripts/b1-ui-kit.mjs)
 
 ## Assets
 
-- [assets/b1](../../assets/b1)
+- [styles/b1-minimal-line-art/assets/b1](assets/b1)
 
 ## Examples
 
-- [examples/b1](../../examples/b1)
+- [styles/b1-minimal-line-art/examples/b1](examples/b1)
 
 ## Resolve
 

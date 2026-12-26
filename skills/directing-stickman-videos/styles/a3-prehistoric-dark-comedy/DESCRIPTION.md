@@ -7,7 +7,7 @@
 - Engine: A · Model Engine
 - Aliases: Style 3, Prehistoric Hand-Drawn, Dark Comedy
 - Module: `styles/a3-prehistoric-dark-comedy/`
-- Entry reference: [references/prehistoric-dark-comedy.md](../../references/prehistoric-dark-comedy.md)
+- Entry reference: [styles/a3-prehistoric-dark-comedy/references/prehistoric-dark-comedy.md](./references/prehistoric-dark-comedy.md)
 - Preview image: [assets/style-previews/a3.jpg](../../assets/style-previews/a3.jpg)
 - Shared packs: `core`, `a-workflow`, `a1-a5-catalog`
 - Index summary: "Earthy prehistoric world with white filled heads, expressive faces and dark-comedy beats; overrides the generic A1–A5 motion and music rules."
@@ -114,11 +114,11 @@
 
 Entry reference (read first):
 
-- [references/prehistoric-dark-comedy.md](../../references/prehistoric-dark-comedy.md)
+- [styles/a3-prehistoric-dark-comedy/references/prehistoric-dark-comedy.md](./references/prehistoric-dark-comedy.md)
 
 Style references listed in `styles/index.json`:
 
-- [references/prehistoric-dark-comedy.md](../../references/prehistoric-dark-comedy.md)
+- [styles/a3-prehistoric-dark-comedy/references/prehistoric-dark-comedy.md](./references/prehistoric-dark-comedy.md)
 
 Style 3 parts of the shared catalog (matrix row and the Style 3 override note):
 
@@ -159,4 +159,4 @@ Style-specific scripts, assets and examples: none listed in `styles/index.json`.
 
 ## Source of truth
 
-This file is a derived summary of [references/prehistoric-dark-comedy.md](../../references/prehistoric-dark-comedy.md) and the Style 3 parts of [references/style-catalog.md](../../references/style-catalog.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/a3-prehistoric-dark-comedy/references/prehistoric-dark-comedy.md](./references/prehistoric-dark-comedy.md) and the Style 3 parts of [references/style-catalog.md](../../references/style-catalog.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

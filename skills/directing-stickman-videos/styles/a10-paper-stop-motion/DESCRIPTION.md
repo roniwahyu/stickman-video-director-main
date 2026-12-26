@@ -7,10 +7,10 @@
 - Engine: A · Model Engine
 - Aliases: Paper Stop Motion
 - Module: `styles/a10-paper-stop-motion/`
-- Entry reference: [references/a10-paper-stop-motion.md](../../references/a10-paper-stop-motion.md)
+- Entry reference: [styles/a10-paper-stop-motion/references/a10-paper-stop-motion.md](./references/a10-paper-stop-motion.md)
 - Preview image: [assets/style-previews/a10.jpg](../../assets/style-previews/a10.jpg)
 - Shared packs: Core guidance (both engines) (`core`); A · Model Engine workflow (`a-workflow`)
-- Style-specific script: [scripts/a10-prompt-preflight.py](../../scripts/a10-prompt-preflight.py)
+- Style-specific script: [styles/a10-paper-stop-motion/scripts/a10-prompt-preflight.py](./scripts/a10-prompt-preflight.py)
 - Style-specific assets and examples: none listed in `styles/index.json`
 
 ## Visual identity
@@ -24,7 +24,7 @@
 
 ## Character design
 
-- The character is defined by one fixed sentence in [references/a10-character.txt](../../references/a10-character.txt): exactly one flat stick figure with a round ivory cardstock head, two black ink dot eyes, a tiny curved ink smile and thin charcoal cut-paper limbs.
+- The character is defined by one fixed sentence in [styles/a10-paper-stop-motion/references/a10-character.txt](./references/a10-character.txt): exactly one flat stick figure with a round ivory cardstock head, two black ink dot eyes, a tiny curved ink smile and thin charcoal cut-paper limbs.
 - Copy that sentence verbatim into each A10 prompt, for new stories and for revisions, even when the rest of the prompt is in another language.
 - Leave the character sentence unchanged when editing the setting, story or action, keep the wording identical in the submitted prompt, and omit separate face, body or costume descriptions.
 - Identity checks compare the flat round ivory head, ink-dot eyes, tiny smile, slim dark stick body, limb proportions and attached paper hands. Simple eyebrows pass when they are consistent.
@@ -73,7 +73,7 @@
 
 ## Hard rules and negative constraints
 
-- Submit only text that has passed preflight. Save the final text that will be sent and run, from the Skill directory: `python3 scripts/a10-prompt-preflight.py /path/to/final-prompt.txt`. The script checks that the original character sentence occurs exactly once.
+- Submit only text that has passed preflight. Save the final text that will be sent and run, from the Skill directory: `python3 styles/a10-paper-stop-motion/scripts/a10-prompt-preflight.py /path/to/final-prompt.txt`. The script checks that the original character sentence occurs exactly once.
 - Repeat preflight after any edit, including changes made after pasting into a browser.
 - Read the rest of the submitted text for added character descriptions, and check the story beats, before submission.
 - For a revision, compare against the approved take's character before writing; use a clean approved frame as an identity reference when the generation route permits it, and for a text-only request compare with the approved take during review.
@@ -113,9 +113,9 @@ The producing agent watches the complete candidate at 1x speed, from the opening
 
 ## Files to read
 
-- Entry reference: [references/a10-paper-stop-motion.md](../../references/a10-paper-stop-motion.md)
-- Fixed character sentence: [references/a10-character.txt](../../references/a10-character.txt)
-- Prompt preflight script: [scripts/a10-prompt-preflight.py](../../scripts/a10-prompt-preflight.py)
+- Entry reference: [styles/a10-paper-stop-motion/references/a10-paper-stop-motion.md](./references/a10-paper-stop-motion.md)
+- Fixed character sentence: [styles/a10-paper-stop-motion/references/a10-character.txt](./references/a10-character.txt)
+- Prompt preflight script: [styles/a10-paper-stop-motion/scripts/a10-prompt-preflight.py](./scripts/a10-prompt-preflight.py)
 - Shared Model Engine workflow required by the entry reference: [references/mode-execution-boundaries.md](../../references/mode-execution-boundaries.md) (section `a-unified-workflow`)
 - Shared production and review contract required by the entry reference: [references/a-production-and-review.md](../../references/a-production-and-review.md)
 - Preview image: [assets/style-previews/a10.jpg](../../assets/style-previews/a10.jpg)
@@ -123,4 +123,4 @@ The producing agent watches the complete candidate at 1x speed, from the opening
 
 ## Source of truth
 
-This file is a derived summary of [references/a10-paper-stop-motion.md](../../references/a10-paper-stop-motion.md) and [references/a10-character.txt](../../references/a10-character.txt), together with the shared `core` and `a-workflow` packs the entry reference points to. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/a10-paper-stop-motion/references/a10-paper-stop-motion.md](./references/a10-paper-stop-motion.md) and [styles/a10-paper-stop-motion/references/a10-character.txt](./references/a10-character.txt), together with the shared `core` and `a-workflow` packs the entry reference points to. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

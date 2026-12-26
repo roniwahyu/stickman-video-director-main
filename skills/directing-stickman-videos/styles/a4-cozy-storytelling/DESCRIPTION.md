@@ -7,7 +7,7 @@
 - Engine: A · Model Engine
 - Aliases: Style 4, Cozy Storytelling
 - Module: `styles/a4-cozy-storytelling/`
-- Entry reference: [references/cozy-storytelling.md](../../references/cozy-storytelling.md)
+- Entry reference: [styles/a4-cozy-storytelling/references/cozy-storytelling.md](./references/cozy-storytelling.md)
 - Preview image: [assets/style-previews/a4.jpg](../../assets/style-previews/a4.jpg)
 - Shared packs: `core`, `a-workflow`, `a1-a5-catalog`
 - Index summary: "Minimal expressive stickman cast inside colorful cartoon locations with gentle light; each narrative segment normally establishes a new location."
@@ -120,11 +120,11 @@
 
 Entry reference (read first):
 
-- [references/cozy-storytelling.md](../../references/cozy-storytelling.md)
+- [styles/a4-cozy-storytelling/references/cozy-storytelling.md](./references/cozy-storytelling.md)
 
 Style references listed in `styles/index.json`:
 
-- [references/cozy-storytelling.md](../../references/cozy-storytelling.md)
+- [styles/a4-cozy-storytelling/references/cozy-storytelling.md](./references/cozy-storytelling.md)
 
 Style 4 parts of the shared catalog (matrix row, the Style 4 note and the Style 4 section):
 
@@ -165,4 +165,4 @@ Style-specific scripts, assets and examples: none listed in `styles/index.json`.
 
 ## Source of truth
 
-This file is a derived summary of [references/cozy-storytelling.md](../../references/cozy-storytelling.md) and the Style 4 parts of [references/style-catalog.md](../../references/style-catalog.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/a4-cozy-storytelling/references/cozy-storytelling.md](./references/cozy-storytelling.md) and the Style 4 parts of [references/style-catalog.md](../../references/style-catalog.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

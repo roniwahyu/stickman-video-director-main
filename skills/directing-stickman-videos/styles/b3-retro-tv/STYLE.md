@@ -12,13 +12,11 @@ Retro CRT television look with semantic lines and purposeful motion; pure code w
 
 ## Read first
 
-- [references/b3-television.md](../../references/b3-television.md)
+- [styles/b3-retro-tv/references/b3-television.md](references/b3-television.md)
 
 ## Style references
 
-- [references/b3-semantic-motion.md](../../references/b3-semantic-motion.md)
-- [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md)
-- [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
+- [styles/b3-retro-tv/references/b3-semantic-motion.md](references/b3-semantic-motion.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -110,21 +108,28 @@ Retro CRT television look with semantic lines and purposeful motion; pure code w
 - [references/cross-platform-code-animation.md](../../references/cross-platform-code-animation.md)
 - [references/b-style-installed-workflow.md](../../references/b-style-installed-workflow.md)
 
+## Shared pack: B1–B3 native portrait and reference acceptance (`b1-b3-portrait`)
+
+### references
+
+- [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md)
+- [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
+
 ## Scripts
 
-- [scripts/b3-graphics.mjs](../../scripts/b3-graphics.mjs)
-- [scripts/b3-semantic-motion.mjs](../../scripts/b3-semantic-motion.mjs)
-- [scripts/b3_crt_engine.py](../../scripts/b3_crt_engine.py)
+- [styles/b3-retro-tv/scripts/b3-graphics.mjs](scripts/b3-graphics.mjs)
+- [styles/b3-retro-tv/scripts/b3-semantic-motion.mjs](scripts/b3-semantic-motion.mjs)
+- [styles/b3-retro-tv/scripts/b3_crt_engine.py](scripts/b3_crt_engine.py)
 
 ## Assets
 
-- [assets/b3](../../assets/b3)
+- [styles/b3-retro-tv/assets/b3](assets/b3)
 
 ## Tests
 
-- [tests/b3-reference-pack.test.mjs](../../tests/b3-reference-pack.test.mjs)
-- [tests/b3-runtime.test.mjs](../../tests/b3-runtime.test.mjs)
-- [tests/b3-semantic-motion.test.mjs](../../tests/b3-semantic-motion.test.mjs)
+- [styles/b3-retro-tv/tests/b3-reference-pack.test.mjs](tests/b3-reference-pack.test.mjs)
+- [styles/b3-retro-tv/tests/b3-runtime.test.mjs](tests/b3-runtime.test.mjs)
+- [styles/b3-retro-tv/tests/b3-semantic-motion.test.mjs](tests/b3-semantic-motion.test.mjs)
 
 ## Resolve
 

@@ -485,7 +485,7 @@ B1、B2、B3…の順に追加し、各画風に対応する完成動画のサ�
   </tr>
   <tr>
     <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1ミニマル線画の作例1：顔出しなしのYouTube動画制作を紹介する音声付きサンプル" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1ミニマル線画の作例2：Bodiのナレーション、字幕、手描きキャラクター、部分アニメーション付き" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1ミニマル線画の作例2：Bodiのナレーション、字幕、手描きキャラクター、部分アニメーション付き" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">手描きキャラクター · 強調テキスト · 部分アニメーション</td>

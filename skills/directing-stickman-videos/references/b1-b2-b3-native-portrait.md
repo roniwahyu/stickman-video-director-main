@@ -6,9 +6,9 @@ The package includes three **user-approved 10-second native portrait effect refe
 
 | Style | Exact approved clip | Fingerprints and scope | What to preserve |
 | --- | --- | --- | --- |
-| B1 | [Native portrait, 10s](../assets/b1/portrait-approved-2026-11-13.mp4) | [Manifest](../assets/b1/portrait-approved-2026-11-13.json) | Slender fine-line Ryan artwork, near-white faint grid, handwritten hierarchy and semantic sequential reveals |
-| B2 | [Native portrait, 10s](../assets/b2/portrait-approved-2026-11-13.mp4) | [Manifest](../assets/b2/portrait-approved-2026-11-13.json) | Original warm paper, irregular fine ink, colorful illustrated world and story-led small actions |
-| B3 | [Native portrait, 10s](../assets/b3/portrait-approved-2026-11-13.mp4) | [Manifest](../assets/b3/portrait-approved-2026-11-13.json) | Original dark field, refined white/gray artwork, local action and restrained CRT finish |
+| B1 | [Native portrait, 10s](../styles/b1-minimal-line-art/assets/b1/portrait-approved-2026-11-13.mp4) | [Manifest](../styles/b1-minimal-line-art/assets/b1/portrait-approved-2026-11-13.json) | Slender fine-line Ryan artwork, near-white faint grid, handwritten hierarchy and semantic sequential reveals |
+| B2 | [Native portrait, 10s](../styles/b2-colorful-handdrawn/assets/b2/portrait-approved-2026-11-13.mp4) | [Manifest](../styles/b2-colorful-handdrawn/assets/b2/portrait-approved-2026-11-13.json) | Original warm paper, irregular fine ink, colorful illustrated world and story-led small actions |
+| B3 | [Native portrait, 10s](../styles/b3-retro-tv/assets/b3/portrait-approved-2026-11-13.mp4) | [Manifest](../styles/b3-retro-tv/assets/b3/portrait-approved-2026-11-13.json) | Original dark field, refined white/gray artwork, local action and restrained CRT finish |
 
 The user's acceptance covers these exact clips and their effect, including the revised B1 sequential build. It does not approve unseen full films, future outputs, every platform interface or unperformed independent playback/listening. Keep that human acceptance separate from technical diagnostics and independent production review. The original landscape references remain valid style/source evidence; preserve their media and original-rate audio. A new engineering fixture, preset or successful export never inherits the samples' acceptance.
 
@@ -22,7 +22,7 @@ For each shot, state the portrait intent: what the eye reads first, where the pr
 
 B2 and B3 keep their own motion and editing language. B2's contextual prop/information changes and restrained reactions must retain its warm illustrated world; B3's supported local action, progressive relationships and clean silhouettes must survive its television finish. A ratio change must not replace either with B1 line art, a generic poster, or stronger global effects. Review the complete semantic action, rather than requiring constant raised arms or continuous limb cycling.
 
-For B3, also apply the [semantic-line and purposeful-motion contract](b3-semantic-motion.md): re-author each connector from its actual source to target after the portrait layout changes, preserve its meaning/direction and readable reveal order, and check the whole path at 1× phone size. Local-anchor geometry and safe boxes cannot prove that the intended object is identified correctly or that the final CRT/overlap/caption placement leaves the connection intelligible. Include every event/graphic and the complete visible inventory in independent review; do not reuse landscape review as portrait acceptance.
+For B3, also apply the [semantic-line and purposeful-motion contract](../styles/b3-retro-tv/references/b3-semantic-motion.md): re-author each connector from its actual source to target after the portrait layout changes, preserve its meaning/direction and readable reveal order, and check the whole path at 1× phone size. Local-anchor geometry and safe boxes cannot prove that the intended object is identified correctly or that the final CRT/overlap/caption placement leaves the connection intelligible. Include every event/graphic and the complete visible inventory in independent review; do not reuse landscape review as portrait acceptance.
 
 The `b123-native-portrait-v1` preset uses these **portrait-only** caption defaults:
 

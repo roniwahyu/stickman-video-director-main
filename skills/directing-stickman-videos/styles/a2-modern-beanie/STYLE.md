@@ -66,7 +66,7 @@ Red-beanie, yellow-tee stickman staged either in a white studio-tech space with 
 
 ## Assets
 
-- [assets/a2](../../assets/a2)
+- [styles/a2-modern-beanie/assets/a2](assets/a2)
 
 ## Resolve
 

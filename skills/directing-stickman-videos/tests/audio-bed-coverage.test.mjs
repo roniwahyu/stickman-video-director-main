@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'node:path';
-import {prepareAudioTracks, appendAudioTracks} from '../scripts/b4-runtime.mjs';
+import {prepareAudioTracks, appendAudioTracks} from '../styles/b4-survival-thriller/scripts/b4-runtime.mjs';
 
 // Metadata-only unit fixtures. A positive gain is not proof that a source file
 // or final encoded mix is perceptibly audible; those retain separate review.

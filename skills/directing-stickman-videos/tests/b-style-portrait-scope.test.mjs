@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {ROOT, loadProject} from '../scripts/autopilot-core.mjs';
-import {walkLayers} from '../scripts/b3-graphics.mjs';
+import {walkLayers} from '../styles/b3-retro-tv/scripts/b3-graphics.mjs';
 
 // Free local tone and a bundled prop exercise project loading and prefix
 // boundaries only. They do not establish story quality or visual approval.
@@ -24,7 +24,7 @@ function fixture(t, style, {groupReference = false} = {}) {
   const dir = fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(), 'b-portrait-scope-')));
   t.after(() => fs.rmSync(dir, {recursive: true, force: true}));
   tone(path.join(dir, 'tone.wav'));
-  fs.copyFileSync(path.join(ROOT, 'assets/b1/idea-bulb-crayon.png'), path.join(dir, 'future-prop.png'));
+  fs.copyFileSync(path.join(ROOT, 'styles/b1-minimal-line-art/assets/b1/idea-bulb-crayon.png'), path.join(dir, 'future-prop.png'));
   const initial = {id: 'early-actor', type: 'image', path: '@b1/idea-bulb-crayon.png', x: 300, y: 500, w: 200,
     motion: {role: 'prop', reason: 'Local prop movement exercises the complete three-second fixture.'},
     keys: [{t: 0, x: 300}, {t: 3, x: 400}]};

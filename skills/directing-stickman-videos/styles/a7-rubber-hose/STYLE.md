@@ -12,12 +12,12 @@
 
 ## Read first
 
-- [references/rubber-hose.md](../../references/rubber-hose.md)
+- [styles/a7-rubber-hose/references/rubber-hose.md](references/rubber-hose.md)
 
 ## Style references
 
-- [references/a7-prompt-contract.md](../../references/a7-prompt-contract.md)
-- [references/a7-acceptance.md](../../references/a7-acceptance.md)
+- [styles/a7-rubber-hose/references/a7-prompt-contract.md](references/a7-prompt-contract.md)
+- [styles/a7-rubber-hose/references/a7-acceptance.md](references/a7-acceptance.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -63,7 +63,7 @@
 
 ## Assets
 
-- [assets/a7](../../assets/a7)
+- [styles/a7-rubber-hose/assets/a7](assets/a7)
 
 ## Resolve
 

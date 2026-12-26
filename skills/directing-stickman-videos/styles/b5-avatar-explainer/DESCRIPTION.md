@@ -7,7 +7,7 @@
 - **Engine:** B · Code Engine (`engine: "B"`).
 - **Aliases:** Avatar Explainer, CrazyMei. Select B5 explicitly; do not alias it to B1 or B4.
 - **Module:** `styles/b5-avatar-explainer/`
-- **Entry reference:** [references/b5-character-explainer.md](../../references/b5-character-explainer.md)
+- **Entry reference:** [styles/b5-avatar-explainer/references/b5-character-explainer.md](./references/b5-character-explainer.md)
 - **Preview image:** [assets/style-previews/b5.jpg](../../assets/style-previews/b5.jpg)
 - **Shared packs:** `core` (Core guidance, both engines), `b-runtime` (B · Code Engine runtime), `b-code-playbook` (B1–B9 cross-platform code playbook).
 - **Index summary:** avatar explainer built on the CrazyMei/Spider drawing standard, event-relay motion and semantic captions; code-authored, not manifest-rendered.
@@ -19,7 +19,7 @@
 - Composition: one frame shared by the left stage, an optional editorial title, the bottom-right presenter and voice-aligned semantic captions. Warm paper, decisive dark contours, restrained red.
 - Palette in the 1920×1080 reference composition: paper `#EBE7E1`, ink `#1E1C1A`, red `#D7372C`, secondary gray `#858079`.
 - Caption word-flash runs `#B5AFA7` → `#1E1C1A` with a `4px` snap; the emphasis box is `#D7372C`, tied to continuous `WordBoundary` `words.json`.
-- Paper ground is the real `assets/b5/example/assets/paper.png` at `0.48` alpha, with zero `@handle` watermark and zero outer grey border container.
+- Paper ground is the real `styles/b5-avatar-explainer/assets/b5/example/assets/paper.png` at `0.48` alpha, with zero `@handle` watermark and zero outer grey border container.
 - Layout (1920×1080 reference): left stage approximately x=68–1180 with a starting ground reference near y=985, not a compulsory placement for every shot. The approved Mei relay clips its own stage to x78–1158, y211–1011.
 - Presenter: approximately (1615,770), scale 0.84, head about 425 px / 22% of width, anchored large and flush at the bottom-right edge; head plus shoulders/partial torso, neither head-only nor a giant full body, and not the oversized 1.10-scale version.
 - Objects are large enough to drive the scene; oversized props and absurd consequences are welcome when the action is concrete and causal. Preserve natural negative space and purposeful variation rather than uniform UI tags.
@@ -54,7 +54,7 @@
 
 ## Motion, camera and pacing
 
-- **Macro structure:** GOAL → Critical Animation Directives → scenes containing Voiceover / On-Screen Text / multi-step Animation Action / SFX. Fill the [Mei scene template](../../references/b5-mei-scene-template.md) against actual approved word timing before coding.
+- **Macro structure:** GOAL → Critical Animation Directives → scenes containing Voiceover / On-Screen Text / multi-step Animation Action / SFX. Fill the [Mei scene template](./references/b5-mei-scene-template.md) against actual approved word timing before coding.
 - **Event relay:** each event is entrance → decisive change → readable result → handoff/exit. Name leading image before → leading image after → spoken meaning gained. A camera-size change alone is local coverage, not a new relay event; each conceptual handoff needs a visibly new lead, representation or relationship.
 - **Main visual** means the pictured lead: its silhouette, scale, contrast and placement take precedence at delivery-size thumbnails. At takeover, exit, replace or demote the former main group and draw the new lead independently.
 - **Action cards before code:** `id / kind (physical or visual) / narration span / actual word anchor / start–end / fps`, plus `meaning`, `before_state`, `visual_change`, `composition`, `timing`, `richness`, `hold_exit`, `sound_event`.
@@ -81,7 +81,7 @@
 - If an impact is weak, inspect source/material, transient shape, crop, distance, timing and masking before raising gain.
 - The accepted sample measured about −14.95 LUFS integrated / −2.49 dBTP; that is a reference observation, not a mandatory loudness prescription or proof of listening.
 - Manifest `sound[]` entries carry `kind` (ambience | sfx | dialogue | quiet), `start`, `end`, `reason`, `path`, `sha256`, `rights`; a `quiet` entry omits file and rights and explains the quiet beat. `sound_review` records actual listening; `mix` is the reviewed final mix, not dry narration.
-- The bundled [sample cue ledger](../../assets/b5/sound-spotting.json) is an authored timing reference, not a downloadable raw sound library. Do not redistribute raw commercial/library sources inside the Skill.
+- The bundled [sample cue ledger](./assets/b5/sound-spotting.json) is an authored timing reference, not a downloadable raw sound library. Do not redistribute raw commercial/library sources inside the Skill.
 - Sample voice credits are not defaults: the Spider-Man example and the historical Jensen example use The Pharaoh 3 – Energetic, Lively & Cheerful; CrazyMei B5.2 uses Claire. Explicit user choices prevail, otherwise use the common B settings order; do not inherit B4 Brian or force a celebrity's real voice.
 
 ## Best for / not for
@@ -142,39 +142,39 @@
 
 **Entry and style references**
 
-- [references/b5-character-explainer.md](../../references/b5-character-explainer.md) — route entry, capability boundaries, installed execution
-- [references/b5-first-preview.md](../../references/b5-first-preview.md) — default execution, single-pass review, caption/presenter rig kit
-- [references/b5-mei-filled-example.md](../../references/b5-mei-filled-example.md) — latest user-approved filled instance (mandatory on first use and every new story)
-- [references/b5-mei-original-prompt.md](../../references/b5-mei-original-prompt.md) — verified original action brief
-- [references/b5-mei-scene-template.md](../../references/b5-mei-scene-template.md) — fillable four-field scene template
-- [references/b5-crazymei-directing-structure.md](../../references/b5-crazymei-directing-structure.md) — macro structure, source timing study
-- [references/b5-left-stage-motion.md](../../references/b5-left-stage-motion.md) — mandatory left-stage action contract
-- [references/b5-art-kit.md](../../references/b5-art-kit.md) — executable artwork and relay kit API
-- [references/b5-avatar-motion.md](../../references/b5-avatar-motion.md) — presenter route, actor model, reference composition, rig safety
-- [references/b5-accepted-baselines.md](../../references/b5-accepted-baselines.md) — baseline registry and review contract
-- [references/b5-production-gate.md](../../references/b5-production-gate.md) — production manifest, typography override, renderer contract
-- [references/b5-sound-qa.md](../../references/b5-sound-qa.md) — action sound design, mix and acceptance gates
-- [references/b5-v5-causal-workflow.md](../../references/b5-v5-causal-workflow.md) — optional local contact/timing study and internal repair loop
-- [references/b5-visual-acceptance.md](../../references/b5-visual-acceptance.md) — optional strict formal acceptance protocol
+- [styles/b5-avatar-explainer/references/b5-character-explainer.md](./references/b5-character-explainer.md) — route entry, capability boundaries, installed execution
+- [styles/b5-avatar-explainer/references/b5-first-preview.md](./references/b5-first-preview.md) — default execution, single-pass review, caption/presenter rig kit
+- [styles/b5-avatar-explainer/references/b5-mei-filled-example.md](./references/b5-mei-filled-example.md) — latest user-approved filled instance (mandatory on first use and every new story)
+- [styles/b5-avatar-explainer/references/b5-mei-original-prompt.md](./references/b5-mei-original-prompt.md) — verified original action brief
+- [styles/b5-avatar-explainer/references/b5-mei-scene-template.md](./references/b5-mei-scene-template.md) — fillable four-field scene template
+- [styles/b5-avatar-explainer/references/b5-crazymei-directing-structure.md](./references/b5-crazymei-directing-structure.md) — macro structure, source timing study
+- [styles/b5-avatar-explainer/references/b5-left-stage-motion.md](./references/b5-left-stage-motion.md) — mandatory left-stage action contract
+- [styles/b5-avatar-explainer/references/b5-art-kit.md](./references/b5-art-kit.md) — executable artwork and relay kit API
+- [styles/b5-avatar-explainer/references/b5-avatar-motion.md](./references/b5-avatar-motion.md) — presenter route, actor model, reference composition, rig safety
+- [styles/b5-avatar-explainer/references/b5-accepted-baselines.md](./references/b5-accepted-baselines.md) — baseline registry and review contract
+- [styles/b5-avatar-explainer/references/b5-production-gate.md](./references/b5-production-gate.md) — production manifest, typography override, renderer contract
+- [styles/b5-avatar-explainer/references/b5-sound-qa.md](./references/b5-sound-qa.md) — action sound design, mix and acceptance gates
+- [styles/b5-avatar-explainer/references/b5-v5-causal-workflow.md](./references/b5-v5-causal-workflow.md) — optional local contact/timing study and internal repair loop
+- [styles/b5-avatar-explainer/references/b5-visual-acceptance.md](./references/b5-visual-acceptance.md) — optional strict formal acceptance protocol
 
 **Scripts**
 
-- [scripts/character-explainer.mjs](../../scripts/character-explainer.mjs) — `init`, `check`, `validate`, `frames`, `encode` and the strict-route commands
-- [scripts/b5-art-kit.cjs](../../scripts/b5-art-kit.cjs)
-- [scripts/b5-caption-rig-kit.mjs](../../scripts/b5-caption-rig-kit.mjs)
-- [scripts/b5-preview-gate.mjs](../../scripts/b5-preview-gate.mjs)
-- [scripts/b5-png-review-gate.mjs](../../scripts/b5-png-review-gate.mjs)
-- [scripts/b5-png-revision.mjs](../../scripts/b5-png-revision.mjs)
-- [scripts/b5-production-quality.mjs](../../scripts/b5-production-quality.mjs)
-- [scripts/b5-reference-study.mjs](../../scripts/b5-reference-study.mjs)
-- [scripts/b5-visual-review.mjs](../../scripts/b5-visual-review.mjs)
+- [styles/b5-avatar-explainer/scripts/character-explainer.mjs](./scripts/character-explainer.mjs) — `init`, `check`, `validate`, `frames`, `encode` and the strict-route commands
+- [styles/b5-avatar-explainer/scripts/b5-art-kit.cjs](./scripts/b5-art-kit.cjs)
+- [styles/b5-avatar-explainer/scripts/b5-caption-rig-kit.mjs](./scripts/b5-caption-rig-kit.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-preview-gate.mjs](./scripts/b5-preview-gate.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-png-review-gate.mjs](./scripts/b5-png-review-gate.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-png-revision.mjs](./scripts/b5-png-revision.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-production-quality.mjs](./scripts/b5-production-quality.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-reference-study.mjs](./scripts/b5-reference-study.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-visual-review.mjs](./scripts/b5-visual-review.mjs)
 
 **Assets and examples**
 
-- [assets/b5](../../assets/b5) — approved composites, local baselines, reference frames, motion rig, sound spotting ledger, provenance
+- [styles/b5-avatar-explainer/assets/b5](./assets/b5) — approved composites, local baselines, reference frames, motion rig, sound spotting ledger, provenance
 - [assets/style-previews/b5.jpg](../../assets/style-previews/b5.jpg)
-- [examples/b5-causal-interruption](../../examples/b5-causal-interruption) — optional V5 causal/timing study
-- [examples/b5-mei-event-relay](../../examples/b5-mei-event-relay) — approved relay source, worked takeover mechanisms, neutral new-story stage
+- [styles/b5-avatar-explainer/examples/b5-causal-interruption](./examples/b5-causal-interruption) — optional V5 causal/timing study
+- [styles/b5-avatar-explainer/examples/b5-mei-event-relay](./examples/b5-mei-event-relay) — approved relay source, worked takeover mechanisms, neutral new-story stage
 
 **Shared packs:** `core`, `b-runtime`, `b-code-playbook` — see [STYLE.md](STYLE.md) for their full file lists.
 

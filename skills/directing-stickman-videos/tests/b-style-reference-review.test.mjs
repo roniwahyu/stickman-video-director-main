@@ -31,7 +31,7 @@ async function fixture(t,style='B1',mutate=()=>{}) {
   const dir=fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'b-style-reference-test-')));
   t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
   const file=path.join(dir,'video.mp4'),out=path.join(dir,'evidence'),reviewFile=path.join(dir,'review.json');fs.mkdirSync(out);
-  const source=path.join(ROOT,'assets/b1/approved-2026-10-23.mp4');
+  const source=path.join(ROOT,'styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4');
   const p=project(style);mutate(p);
   const r=spawnSync(FFMPEG,['-v','error','-ss','4','-i',source,'-t','0.8','-vf',`scale=${p.width}:${p.height}`,'-r','30','-frames:v','24','-map','0:v:0','-map','0:a:0','-c:v','libx264','-threads:v','1','-pix_fmt','yuv420p','-c:a','aac','-threads:a','1','-y',file]);assert.equal(r.status,0,String(r.stderr));
   const args={file,out,projectFingerprint:'synthetic-fixture-fingerprint',ffmpeg:FFMPEG};
@@ -237,14 +237,14 @@ test('a portable B2 installation requires both full sources and verifies the boa
   const scripts=path.join(dir,'scripts'),assets=path.join(dir,'assets','b2');fs.mkdirSync(scripts,{recursive:true});fs.mkdirSync(path.dirname(assets),{recursive:true});
   const moduleFile=path.join(scripts,'b-style-reference-review.mjs');
   for(const file of ['b-style-reference-review.mjs','canonical-json.mjs','b-style-portrait.mjs','b3-semantic-motion.mjs','b-style-motion-geometry.mjs','b3-graphics.mjs'])fs.copyFileSync(path.join(ROOT,'scripts',file),path.join(scripts,file));
-  fs.cpSync(path.join(ROOT,'assets/b2'),assets,{recursive:true});
+  fs.cpSync(path.join(ROOT,'styles/b2-colorful-handdrawn/assets/b2'),assets,{recursive:true});
   const portable=await import(pathToFileURL(moduleFile).href),pubFile=path.join(assets,'public-showcase.json'),boardFile=path.join(assets,'approved-style-board.json'),originalPub=fs.readFileSync(pubFile),originalBoard=fs.readFileSync(boardFile);
   assert.equal(portable.referenceInputs('B2').length,5);
   fs.unlinkSync(pubFile);assert.throws(()=>portable.referenceInputs('B2'),/file missing/);fs.writeFileSync(pubFile,originalPub);
   let pub=read(pubFile);pub.evidence.pop();write(pubFile,pub);assert.throws(()=>portable.referenceInputs('B2'),/both B2 public full samples/);fs.writeFileSync(pubFile,originalPub);
   pub=read(pubFile);pub.evidence[1].id='invented-replacement';write(pubFile,pub);assert.throws(()=>portable.referenceInputs('B2'),/missing B2 public full sample/);fs.writeFileSync(pubFile,originalPub);
   let board=read(boardFile);board.source_sha256='0'.repeat(64);write(boardFile,board);assert.throws(()=>portable.referenceInputs('B2'),/locked accepted phone/);fs.writeFileSync(boardFile,originalBoard);
-  const boardMedia=path.join(assets,'approved-style-board.jpg');fs.appendFileSync(boardMedia,'deliberate stale board');assert.throws(()=>portable.referenceInputs('B2'),/reference hash mismatch/);fs.copyFileSync(path.join(ROOT,'assets/b2/approved-style-board.jpg'),boardMedia);
+  const boardMedia=path.join(assets,'approved-style-board.jpg');fs.appendFileSync(boardMedia,'deliberate stale board');assert.throws(()=>portable.referenceInputs('B2'),/reference hash mismatch/);fs.copyFileSync(path.join(ROOT,'styles/b2-colorful-handdrawn/assets/b2/approved-style-board.jpg'),boardMedia);
   pub=read(pubFile);pub.evidence[0].path='../../../escape.mp4';write(pubFile,pub);assert.throws(()=>portable.referenceInputs('B2'),/escapes the installed/);fs.writeFileSync(pubFile,originalPub);
   fs.appendFileSync(path.join(assets,read(pubFile).evidence[0].path),'deliberate stale full sample');assert.throws(()=>portable.referenceInputs('B2'),/reference hash mismatch/);
 });
@@ -330,7 +330,7 @@ test('submitted input hashes stay bound while future-only project-file edits pre
 
 test('concat timestamp rounding retains actual frame evidence while true wrong fps is rejected',async t=>{
   const dir=fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'b-style-concat-test-')));t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
-  const source=path.join(ROOT,'assets/b1/approved-2026-10-23.mp4'),parts=[];
+  const source=path.join(ROOT,'styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4'),parts=[];
   for(const [i,n] of [5,6].entries()) {
     const part=path.join(dir,'part-'+i+'.mp4');parts.push(part);
     media(['-ss',String(4+i*.4),'-i',source,'-an','-vf','scale=160:90','-r','12','-frames:v',String(n),'-c:v','libx264','-threads:v','1','-pix_fmt','yuv420p','-y',part]);
@@ -346,7 +346,7 @@ test('concat timestamp rounding retains actual frame evidence while true wrong f
 
 test('bounded timestamp probing covers a complete available sample across ten-second boundaries',async t=>{
   const dir=fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'b-style-long-probe-test-')));t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
-  const file=path.join(ROOT,'assets/b1/approved-2026-10-23.mp4'),out=path.join(dir,'evidence');fs.mkdirSync(out);
+  const file=path.join(ROOT,'styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4'),out=path.join(dir,'evidence');fs.mkdirSync(out);
   const p=project();Object.assign(p,{width:1280,height:720,duration:21.3,rangeEnd:21.3,shots:[{start:0,end:21.3}]});
   const ledger=await buildBStyleReferenceEvidence(p,{file,out,projectFingerprint:'synthetic-long-probe-fingerprint'});
   assert.equal(ledger.metadata.frames,639);assert.equal(ledger.artifacts.find(a=>a.id==='shot-0-end').frame_index,638);assert.ok(ledger.metadata.max_step_error<.0021);
@@ -356,9 +356,9 @@ test('bounded timestamp probing covers a complete available sample across ten-se
 // original workspace, while leaving its legacy landscape call usable.
 test('portable portrait references cannot be omitted, substituted or accepted through stale binding',async t=>{
   const dir=fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'b2-portrait-reference-test-')));t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
-  const scripts=path.join(dir,'scripts'),assets=path.join(dir,'assets/b2');fs.mkdirSync(scripts,{recursive:true});fs.mkdirSync(path.dirname(assets),{recursive:true});
+  const scripts=path.join(dir,'scripts'),assets=path.join(dir,'styles/b2-colorful-handdrawn/assets/b2');fs.mkdirSync(scripts,{recursive:true});fs.mkdirSync(path.dirname(assets),{recursive:true});
   for(const file of ['b-style-reference-review.mjs','canonical-json.mjs','b-style-portrait.mjs','b3-semantic-motion.mjs','b-style-motion-geometry.mjs','b3-graphics.mjs'])fs.copyFileSync(path.join(ROOT,'scripts',file),path.join(scripts,file));
-  fs.cpSync(path.join(ROOT,'assets/b2'),assets,{recursive:true});
+  fs.cpSync(path.join(ROOT,'styles/b2-colorful-handdrawn/assets/b2'),assets,{recursive:true});
   const portable=await import(pathToFileURL(path.join(scripts,'b-style-reference-review.mjs')).href),manifest=path.join(assets,'portrait-approved-2026-11-13.json'),original=fs.readFileSync(manifest),p=project('B2');portraitProject(p);
   const inputs=portable.referenceInputs('B2',p),fingerprint=()=>inputs.map(f=>[f,hash(f)]);
   assert.equal(inputs.length,8);assert.equal(portable.referenceInputs('B2').length,5);

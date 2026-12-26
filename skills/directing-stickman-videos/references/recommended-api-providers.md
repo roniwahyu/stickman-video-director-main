@@ -37,16 +37,16 @@ This guide supplements [selected-provider execution](autopilot.md#selected-provi
 
 | Style | Needs Image API? | Recommended APIMart Model & Flags (`scripts/apimart-image.mjs`) | Mandatory Bundled `--reference` Anchor |
 | --- | --- | --- | --- |
-| **B1 · Minimal Line Art** | Yes (character/prop cels) | `--model gpt-image-2` (prioritized default, `--size 1K --cutout`; optional `nano-banana-2`) | `assets/b1/character-acting-reference.png`, `assets/b1/approved-2026-10-23-motion-sheet.png` |
-| **B2 · Colorful Hand-Drawn** | Yes (empty `16:9` room/table plates; stickman animated in code!) | `--model gpt-image-2` (prioritized default, `--aspect 16:9 --size 1K`, zero characters in plate PNG!; optional `nano-banana-2`) | `assets/b2/approved-style-board.jpg` |
-| **B3 · Retro TV** | **No (`0` API calls)** | 100% declarative/procedural CRT code (`scripts/b3_crt_engine.py`) | Compare against portable B3 showcase films |
-| **B4 · Survival Thriller** | Yes (dark-comic state pairs + `--lock-before`) | `--model gpt-image-2` (prioritized default, `--size 1K` + `--lock-before`/`scripts/b4-lock-region.mjs`; optional `nano-banana-2`) | `assets/b4/reference-01-motor-room.png`, `assets/b4/reference-03-driver.png` + `style-lock.txt` |
-| **B5 · Avatar Explainer** | Yes (custom presenter head) | `--model gpt-image-2` (prioritized default, `--size 1K --cutout`; optional `nano-banana-2`) | `assets/b5/reference/0000.png` |
-| **B6 · Dynamic Meme** | Yes (`2K` stages + puppets) | `--model gpt-image-2` (prioritized default, `--size 2K` stages, `--size 1K --cutout` closed coats/heads; optional `nano-banana-2`/`2.1`) | `assets/b6/reference/approved-character-v21b.png` (`see b6-b8-cross-platform-production.md`) |
-| **B7 · Pixel Theater** | **No (`0` API calls)** | 100% native `320×180 -> 6×` integer pixel code (`scripts/b7_pure_pixel_kit.py`) | Bundled B7 pixel helpers & showcases |
+| **B1 · Minimal Line Art** | Yes (character/prop cels) | `--model gpt-image-2` (prioritized default, `--size 1K --cutout`; optional `nano-banana-2`) | `styles/b1-minimal-line-art/assets/b1/character-acting-reference.png`, `styles/b1-minimal-line-art/assets/b1/approved-2026-10-23-motion-sheet.png` |
+| **B2 · Colorful Hand-Drawn** | Yes (empty `16:9` room/table plates; stickman animated in code!) | `--model gpt-image-2` (prioritized default, `--aspect 16:9 --size 1K`, zero characters in plate PNG!; optional `nano-banana-2`) | `styles/b2-colorful-handdrawn/assets/b2/approved-style-board.jpg` |
+| **B3 · Retro TV** | **No (`0` API calls)** | 100% declarative/procedural CRT code (`styles/b3-retro-tv/scripts/b3_crt_engine.py`) | Compare against portable B3 showcase films |
+| **B4 · Survival Thriller** | Yes (dark-comic state pairs + `--lock-before`) | `--model gpt-image-2` (prioritized default, `--size 1K` + `--lock-before`/`styles/b4-survival-thriller/scripts/b4-lock-region.mjs`; optional `nano-banana-2`) | `styles/b4-survival-thriller/assets/b4/reference-01-motor-room.png`, `styles/b4-survival-thriller/assets/b4/reference-03-driver.png` + `style-lock.txt` |
+| **B5 · Avatar Explainer** | Yes (custom presenter head) | `--model gpt-image-2` (prioritized default, `--size 1K --cutout`; optional `nano-banana-2`) | `styles/b5-avatar-explainer/assets/b5/reference/0000.png` |
+| **B6 · Dynamic Meme** | Yes (`2K` stages + puppets) | `--model gpt-image-2` (prioritized default, `--size 2K` stages, `--size 1K --cutout` closed coats/heads; optional `nano-banana-2`/`2.1`) | `styles/b6-dynamic-meme/assets/b6/reference/approved-character-v21b.png` (`see b6-b8-cross-platform-production.md`) |
+| **B7 · Pixel Theater** | **No (`0` API calls)** | 100% native `320×180 -> 6×` integer pixel code (`styles/b7-pixel-theater/scripts/b7_pure_pixel_kit.py`) | Bundled B7 pixel helpers & showcases |
 | **B8 · Greek Mythology** | Yes (`2K` cel worlds + stickmen) | `--model gpt-image-2` (prioritized default, `--size 2K` stages, `--size 1K --cutout` pure stickmen; optional `nano-banana-2`/`2.1`) | **Exclusively** `assets/b8/olympian-pantheon-v1/` or `assets/b8/approved-midas-r3-v1/` (never non-stickman stills!) |
-| **B9 · Whiteboard Sketch** | **No (`0` API calls)** | 100% editable vector stroke-queue code (`scripts/b9_sketch_kit.py` + `scripts/b9_check_stroke_schedule.py`) | `assets/b9/reference-index.json` |
-| **B10 · Slice of Life** | **No (`0` API calls)** | 100% local layered Python `Painter` + procedural 3-layer soundscape | `assets/b10/reference-index.json` |
+| **B9 · Whiteboard Sketch** | **No (`0` API calls)** | 100% editable vector stroke-queue code (`styles/b9-whiteboard-live-sketch/scripts/b9_sketch_kit.py` + `styles/b9-whiteboard-live-sketch/scripts/b9_check_stroke_schedule.py`) | `styles/b9-whiteboard-live-sketch/assets/b9/reference-index.json` |
+| **B10 · Slice of Life** | **No (`0` API calls)** | 100% local layered Python `Painter` + procedural 3-layer soundscape | `styles/b10-slice-of-life/assets/b10/reference-index.json` |
 
 ### Safe Environment Setup & Execution Boundaries (`APIMart`)
 
@@ -64,7 +64,7 @@ This guide supplements [selected-provider execution](autopilot.md#selected-provi
      --aspect 1:1 \
      --size 1K \
      --cutout \
-     --reference assets/b8/olympian-pantheon-v1/hades-turnaround-3view.jpg \
+     --reference styles/b8-greek-mythology/assets/b8/olympian-pantheon-v1/hades-turnaround-3view.jpg \
      --prompt-file /absolute/project/prompts/hero.txt \
      --output /absolute/project/assets/hero.png \
      --allow-network

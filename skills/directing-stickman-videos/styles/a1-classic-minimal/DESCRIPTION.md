@@ -7,7 +7,7 @@
 - Engine: A · Model Engine (prompt-first; no local Code Engine rendering)
 - Aliases: Style 1, Classic Minimalist, minimal line art
 - Module: `styles/a1-classic-minimal/`
-- Entry reference: [references/a1-prompt-structure.md](../../references/a1-prompt-structure.md)
+- Entry reference: [styles/a1-classic-minimal/references/a1-prompt-structure.md](./references/a1-prompt-structure.md)
 - Preview image: [assets/style-previews/a1.jpg](../../assets/style-previews/a1.jpg)
 - Shared packs: `core`, `a-workflow`, `a1-a5-catalog`
 - Index summary: "Monochrome line-art stickman on a pure white or pitch-black canvas with up to three accent colors. Prompt-first Model Engine route."
@@ -111,11 +111,11 @@
 
 Entry reference (read first):
 
-- [references/a1-prompt-structure.md](../../references/a1-prompt-structure.md)
+- [styles/a1-classic-minimal/references/a1-prompt-structure.md](./references/a1-prompt-structure.md)
 
 Style references listed in `styles/index.json`:
 
-- [references/a1-prompt-structure.md](../../references/a1-prompt-structure.md)
+- [styles/a1-classic-minimal/references/a1-prompt-structure.md](./references/a1-prompt-structure.md)
 
 Shared pack `a1-a5-catalog` — A1–A5 catalog and prompt contract:
 
@@ -152,4 +152,4 @@ Style-specific scripts, assets and examples: none listed in `styles/index.json`.
 
 ## Source of truth
 
-This file is a derived summary of [references/a1-prompt-structure.md](../../references/a1-prompt-structure.md), the Style 1 parts of [references/style-catalog.md](../../references/style-catalog.md), and [references/a1-a5-direction.md](../../references/a1-a5-direction.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/a1-classic-minimal/references/a1-prompt-structure.md](./references/a1-prompt-structure.md), the Style 1 parts of [references/style-catalog.md](../../references/style-catalog.md), and [references/a1-a5-direction.md](../../references/a1-a5-direction.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

@@ -1,11 +1,11 @@
 // Shared B1–B3 production checks. These establish evidence, not creative acceptance.
 import fs from 'node:fs';
 import path from 'node:path';
-import {walkLayers} from './b3-graphics.mjs';
+import {walkLayers} from '../styles/b3-retro-tv/scripts/b3-graphics.mjs';
 import {isSceneScaleMotion} from './b-style-motion-geometry.mjs';
-import {requireB4Glyphs} from './b4-font-coverage.mjs';
+import {requireB4Glyphs} from '../styles/b4-survival-thriller/scripts/b4-font-coverage.mjs';
 import {planBStylePortrait, bStyleCaptionLayout, isBStylePortrait} from './b-style-portrait.mjs';
-import {planB3Semantics} from './b3-semantic-motion.mjs';
+import {planB3Semantics} from '../styles/b3-retro-tv/scripts/b3-semantic-motion.mjs';
 
 export const CAPTION_PRESETS = Object.freeze({B1: 34, B2: 40, B3: 34});
 const text = x => typeof x === 'string' && x.trim().length > 0;

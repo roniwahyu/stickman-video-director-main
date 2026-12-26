@@ -7,7 +7,7 @@
 - Engine: A · Model Engine
 - Aliases: Style 5, Historical Cartoon
 - Module: `styles/a5-historical-cartoon/`
-- Entry reference: [references/historical-cartoon.md](../../references/historical-cartoon.md)
+- Entry reference: [styles/a5-historical-cartoon/references/historical-cartoon.md](./references/historical-cartoon.md)
 - Preview image: ![A5 preview](../../assets/style-previews/a5.jpg)
 - Shared packs: Core guidance (both engines) (`core`); A · Model Engine workflow (`a-workflow`); A1–A5 catalog and prompt contract (`a1-a5-catalog`)
 
@@ -98,11 +98,11 @@
 
 Entry reference:
 
-- [references/historical-cartoon.md](../../references/historical-cartoon.md)
+- [styles/a5-historical-cartoon/references/historical-cartoon.md](./references/historical-cartoon.md)
 
 Style references listed for this style in `styles/index.json`:
 
-- [references/historical-cartoon.md](../../references/historical-cartoon.md)
+- [styles/a5-historical-cartoon/references/historical-cartoon.md](./references/historical-cartoon.md)
 
 Scripts: none listed in `styles/index.json` for this style.
 
@@ -142,4 +142,4 @@ Shared pack `a1-a5-catalog` — A1–A5 catalog and prompt contract:
 
 ## Source of truth
 
-This file is a derived summary of [references/historical-cartoon.md](../../references/historical-cartoon.md), the Style 5 parts of [references/style-catalog.md](../../references/style-catalog.md) and the A1–A5 rules in [references/voice-continuity.md](../../references/voice-continuity.md), with file lists taken from `styles/index.json`. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/a5-historical-cartoon/references/historical-cartoon.md](./references/historical-cartoon.md), the Style 5 parts of [references/style-catalog.md](../../references/style-catalog.md) and the A1–A5 rules in [references/voice-continuity.md](../../references/voice-continuity.md), with file lists taken from `styles/index.json`. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

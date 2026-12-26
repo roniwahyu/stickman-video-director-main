@@ -12,7 +12,7 @@ Monochrome line-art stickman on a pure white or pitch-black canvas with up to th
 
 ## Read first
 
-- [references/a1-prompt-structure.md](../../references/a1-prompt-structure.md)
+- [styles/a1-classic-minimal/references/a1-prompt-structure.md](references/a1-prompt-structure.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 

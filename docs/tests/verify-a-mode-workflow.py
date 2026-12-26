@@ -10,6 +10,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
+from skill_paths import resolve
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--scope', choices=('integrated', 'a', 'published'), default='published')
@@ -21,7 +22,7 @@ refs = skill / 'references'
 
 
 def read(name):
-    return (refs / name).read_text()
+    return resolve(skill, Path("references") / name).read_text()
 
 
 def require(text, terms, label):
@@ -37,9 +38,9 @@ routes = ('a1-a5-direction.md', 'amber-noir.md', 'rubber-hose.md',
           'a-audio-timeline-and-review.md')
 require(entry, routes, 'A1–A8 installed entry routes')
 a1_a5_entry = next(line for line in entry.splitlines() if ' / A1–A5:**' in line)
-require(a1_a5_entry, ('[A1 Classic prompt structure](references/a1-prompt-structure.md)',
-                     '[A4 Cozy Storytelling](references/cozy-storytelling.md)',
-                     '[A5 Historical Cartoon](references/historical-cartoon.md)'),
+require(a1_a5_entry, ('[A1 Classic prompt structure](styles/a1-classic-minimal/references/a1-prompt-structure.md)',
+                     '[A4 Cozy Storytelling](styles/a4-cozy-storytelling/references/cozy-storytelling.md)',
+                     '[A5 Historical Cartoon](styles/a5-historical-cartoon/references/historical-cartoon.md)'),
         'A1, A4 and A5 style routing')
 direction = read('a1-a5-direction.md')
 for style in range(1, 6):
@@ -117,16 +118,16 @@ require(a8_guide, ('Source Footage Acceptance', 'Body connections', 'Clipping an
                    'Multi-character consistency', 'Drawing style consistency',
                    'Finished Video Acceptance'), 'A8 acceptance')
 for filename in ('coastal-courier-style.jpg', 'mountain-workshop-style.jpg'):
-    assert f'../assets/a8/{filename}' in a8_guide and (skill / 'assets/a8' / filename).is_file()
+    assert f'../assets/a8/{filename}' in a8_guide and (skill / 'styles/a8-ghibli/assets/a8' / filename).is_file()
 if args.scope == 'published':
-    assert '(references/a10-paper-stop-motion.md)' in entry, 'A10 production route missing'
-    assert (skill / 'scripts/a10-prompt-preflight.py').is_file(), 'A10 prompt preflight missing'
+    assert '(styles/a10-paper-stop-motion/references/a10-paper-stop-motion.md)' in entry, 'A10 production route missing'
+    assert (skill / 'styles/a10-paper-stop-motion/scripts/a10-prompt-preflight.py').is_file(), 'A10 prompt preflight missing'
 else:
     assert not re.search(r'references/a10[-/.]', entry), 'A10 route outside its release scope'
 if args.scope == 'a':
-    assert 'references/a9-voxel-sandbox.md' not in entry, 'A9 route leaked into the A1–A8 baseline'
+    assert 'styles/a9-voxel-sandbox/references/a9-voxel-sandbox.md' not in entry, 'A9 route leaked into the A1–A8 baseline'
 else:
-    require(entry, ('references/a9-voxel-sandbox.md',), 'A9 installed entry route')
+    require(entry, ('styles/a9-voxel-sandbox/references/a9-voxel-sandbox.md',), 'A9 installed entry route')
     require(read('a9-voxel-sandbox.md'), ('Two action blocks',), 'A9 prompt structure')
 
 # A-only scope is a different approved baseline, not an exemption for B edits.
@@ -147,8 +148,8 @@ if args.scope == 'published':
     assert len(b_intro) == 1, 'B must have its chat introduction'
     assert hashlib.sha256('\n'.join(b_intro).encode()).hexdigest() == expected['b_engine_intro_sha256'], 'B scope boundary changed: engine introduction'
     assert re.search(r'references/b8[-/.]', entry), 'Published B8 route is missing'
-    assert 'references/b9-live-sketch.md' in entry, 'Published B9 route is missing'
-    assert 'references/b10-installed-workflow.md' in entry, 'Published B10 route is missing'
+    assert 'styles/b9-whiteboard-live-sketch/references/b9-live-sketch.md' in entry, 'Published B9 route is missing'
+    assert 'styles/b10-slice-of-life/references/b10-installed-workflow.md' in entry, 'Published B10 route is missing'
 else:
     guide = read('getting-started.md')
     welcome = guide.split('### Welcome to the Stickman Video Skill\n', 1)[1].split('### Adapt instead of replaying the README', 1)[0]

@@ -12,23 +12,23 @@ Avatar explainer built on the CrazyMei/Spider drawing standard, event-relay moti
 
 ## Read first
 
-- [references/b5-character-explainer.md](../../references/b5-character-explainer.md)
+- [styles/b5-avatar-explainer/references/b5-character-explainer.md](references/b5-character-explainer.md)
 
 ## Style references
 
-- [references/b5-first-preview.md](../../references/b5-first-preview.md)
-- [references/b5-mei-filled-example.md](../../references/b5-mei-filled-example.md)
-- [references/b5-mei-original-prompt.md](../../references/b5-mei-original-prompt.md)
-- [references/b5-mei-scene-template.md](../../references/b5-mei-scene-template.md)
-- [references/b5-crazymei-directing-structure.md](../../references/b5-crazymei-directing-structure.md)
-- [references/b5-left-stage-motion.md](../../references/b5-left-stage-motion.md)
-- [references/b5-art-kit.md](../../references/b5-art-kit.md)
-- [references/b5-avatar-motion.md](../../references/b5-avatar-motion.md)
-- [references/b5-accepted-baselines.md](../../references/b5-accepted-baselines.md)
-- [references/b5-production-gate.md](../../references/b5-production-gate.md)
-- [references/b5-sound-qa.md](../../references/b5-sound-qa.md)
-- [references/b5-v5-causal-workflow.md](../../references/b5-v5-causal-workflow.md)
-- [references/b5-visual-acceptance.md](../../references/b5-visual-acceptance.md)
+- [styles/b5-avatar-explainer/references/b5-first-preview.md](references/b5-first-preview.md)
+- [styles/b5-avatar-explainer/references/b5-mei-filled-example.md](references/b5-mei-filled-example.md)
+- [styles/b5-avatar-explainer/references/b5-mei-original-prompt.md](references/b5-mei-original-prompt.md)
+- [styles/b5-avatar-explainer/references/b5-mei-scene-template.md](references/b5-mei-scene-template.md)
+- [styles/b5-avatar-explainer/references/b5-crazymei-directing-structure.md](references/b5-crazymei-directing-structure.md)
+- [styles/b5-avatar-explainer/references/b5-left-stage-motion.md](references/b5-left-stage-motion.md)
+- [styles/b5-avatar-explainer/references/b5-art-kit.md](references/b5-art-kit.md)
+- [styles/b5-avatar-explainer/references/b5-avatar-motion.md](references/b5-avatar-motion.md)
+- [styles/b5-avatar-explainer/references/b5-accepted-baselines.md](references/b5-accepted-baselines.md)
+- [styles/b5-avatar-explainer/references/b5-production-gate.md](references/b5-production-gate.md)
+- [styles/b5-avatar-explainer/references/b5-sound-qa.md](references/b5-sound-qa.md)
+- [styles/b5-avatar-explainer/references/b5-v5-causal-workflow.md](references/b5-v5-causal-workflow.md)
+- [styles/b5-avatar-explainer/references/b5-visual-acceptance.md](references/b5-visual-acceptance.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -122,42 +122,42 @@ Avatar explainer built on the CrazyMei/Spider drawing standard, event-relay moti
 
 ## Scripts
 
-- [scripts/character-explainer.mjs](../../scripts/character-explainer.mjs)
-- [scripts/b5-art-kit.cjs](../../scripts/b5-art-kit.cjs)
-- [scripts/b5-caption-rig-kit.mjs](../../scripts/b5-caption-rig-kit.mjs)
-- [scripts/b5-preview-gate.mjs](../../scripts/b5-preview-gate.mjs)
-- [scripts/b5-png-review-gate.mjs](../../scripts/b5-png-review-gate.mjs)
-- [scripts/b5-png-revision.mjs](../../scripts/b5-png-revision.mjs)
-- [scripts/b5-production-quality.mjs](../../scripts/b5-production-quality.mjs)
-- [scripts/b5-reference-study.mjs](../../scripts/b5-reference-study.mjs)
-- [scripts/b5-visual-review.mjs](../../scripts/b5-visual-review.mjs)
+- [styles/b5-avatar-explainer/scripts/character-explainer.mjs](scripts/character-explainer.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-art-kit.cjs](scripts/b5-art-kit.cjs)
+- [styles/b5-avatar-explainer/scripts/b5-caption-rig-kit.mjs](scripts/b5-caption-rig-kit.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-preview-gate.mjs](scripts/b5-preview-gate.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-png-review-gate.mjs](scripts/b5-png-review-gate.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-png-revision.mjs](scripts/b5-png-revision.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-production-quality.mjs](scripts/b5-production-quality.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-reference-study.mjs](scripts/b5-reference-study.mjs)
+- [styles/b5-avatar-explainer/scripts/b5-visual-review.mjs](scripts/b5-visual-review.mjs)
 
 ## Assets
 
-- [assets/b5](../../assets/b5)
+- [styles/b5-avatar-explainer/assets/b5](assets/b5)
 
 ## Examples
 
-- [examples/b5-causal-interruption](../../examples/b5-causal-interruption)
-- [examples/b5-mei-event-relay](../../examples/b5-mei-event-relay)
+- [styles/b5-avatar-explainer/examples/b5-causal-interruption](examples/b5-causal-interruption)
+- [styles/b5-avatar-explainer/examples/b5-mei-event-relay](examples/b5-mei-event-relay)
 
 ## Tests
 
-- [tests/character-explainer.test.mjs](../../tests/character-explainer.test.mjs)
-- [tests/b5-art-init.test.mjs](../../tests/b5-art-init.test.mjs)
-- [tests/b5-art-kit.test.cjs](../../tests/b5-art-kit.test.cjs)
-- [tests/b5-example-verifier.test.mjs](../../tests/b5-example-verifier.test.mjs)
-- [tests/b5-first-entry-template.test.mjs](../../tests/b5-first-entry-template.test.mjs)
-- [tests/b5-left-stage-contract.test.mjs](../../tests/b5-left-stage-contract.test.mjs)
-- [tests/b5-local-baseline.test.mjs](../../tests/b5-local-baseline.test.mjs)
-- [tests/b5-png-review-gate.test.mjs](../../tests/b5-png-review-gate.test.mjs)
-- [tests/b5-preview-gate.test.mjs](../../tests/b5-preview-gate.test.mjs)
-- [tests/b5-production-quality.test.mjs](../../tests/b5-production-quality.test.mjs)
-- [tests/b5-reference-study.test.mjs](../../tests/b5-reference-study.test.mjs)
-- [tests/b5-visual-review.test.mjs](../../tests/b5-visual-review.test.mjs)
-- [tests/b5-windows-paths.test.mjs](../../tests/b5-windows-paths.test.mjs)
-- [tests/helpers/b5-png-review-fixture.mjs](../../tests/helpers/b5-png-review-fixture.mjs)
-- [tests/helpers/b5-rehearsal-fixture.mjs](../../tests/helpers/b5-rehearsal-fixture.mjs)
+- [styles/b5-avatar-explainer/tests/character-explainer.test.mjs](tests/character-explainer.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-art-init.test.mjs](tests/b5-art-init.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-art-kit.test.cjs](tests/b5-art-kit.test.cjs)
+- [styles/b5-avatar-explainer/tests/b5-example-verifier.test.mjs](tests/b5-example-verifier.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-first-entry-template.test.mjs](tests/b5-first-entry-template.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-left-stage-contract.test.mjs](tests/b5-left-stage-contract.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-local-baseline.test.mjs](tests/b5-local-baseline.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-png-review-gate.test.mjs](tests/b5-png-review-gate.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-preview-gate.test.mjs](tests/b5-preview-gate.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-production-quality.test.mjs](tests/b5-production-quality.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-reference-study.test.mjs](tests/b5-reference-study.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-visual-review.test.mjs](tests/b5-visual-review.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-windows-paths.test.mjs](tests/b5-windows-paths.test.mjs)
+- [styles/b5-avatar-explainer/tests/b5-png-review-fixture.mjs](tests/b5-png-review-fixture.mjs)
+- [styles/b5-avatar-explainer/tests/b5-rehearsal-fixture.mjs](tests/b5-rehearsal-fixture.mjs)
 
 ## Resolve
 

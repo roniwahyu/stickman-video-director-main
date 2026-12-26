@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 skill = Path(__file__).resolve().parents[2] / "skills/directing-stickman-videos"
-assets = skill / "assets/b1"
+assets = skill / "styles/b1-minimal-line-art/assets/b1"
 manifest = json.loads((assets / "approved-baseline.json").read_text())
 assert manifest["schema"] == "b1-reference-evidence-v1"
 assert manifest["style"] == "B1"
@@ -32,7 +32,7 @@ for relative in re.findall(r"\]\(([^)]+)\)", doc):
     if "://" not in relative:
         in_skill(relative, standard.parent)
 entry = (skill / "SKILL.md").read_text()
-assert "references/b1-minimal-handdrawn.md" in entry
+assert "styles/b1-minimal-line-art/references/b1-minimal-handdrawn.md" in entry
 assert manifest["narration_provenance"]["voice"] == "Bodi"
 assert manifest["narration_provenance"]["speed"] == "native_unstretched"
 assert "Ryan V4" in manifest["scope"]["public_showcase"]

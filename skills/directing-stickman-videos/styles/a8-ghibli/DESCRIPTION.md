@@ -7,7 +7,7 @@
 - Engine: A · Model Engine
 - Aliases: Studio Ghibli Style
 - Module: `styles/a8-ghibli/`
-- Entry reference: [references/a8-production-guide.md](../../references/a8-production-guide.md)
+- Entry reference: [styles/a8-ghibli/references/a8-production-guide.md](./references/a8-production-guide.md)
 - Preview image: ![A8 preview](../../assets/style-previews/a8.jpg)
 - Shared packs: Core guidance (both engines) (`core`); A · Model Engine workflow (`a-workflow`)
 
@@ -85,18 +85,18 @@
 
 Entry reference:
 
-- [references/a8-production-guide.md](../../references/a8-production-guide.md)
+- [styles/a8-ghibli/references/a8-production-guide.md](./references/a8-production-guide.md)
 
 Style references listed for this style in `styles/index.json`:
 
-- [references/a8-production-guide.md](../../references/a8-production-guide.md)
-- [references/a8-summer-two-roles-prompts.md](../../references/a8-summer-two-roles-prompts.md)
+- [styles/a8-ghibli/references/a8-production-guide.md](./references/a8-production-guide.md)
+- [styles/a8-ghibli/references/a8-summer-two-roles-prompts.md](./references/a8-summer-two-roles-prompts.md)
 
 Scripts: none listed in `styles/index.json` for this style.
 
 Assets listed for this style:
 
-- [assets/a8](../../assets/a8) — the coastal courier and mountain workshop sample screenshots used as review comparisons.
+- [styles/a8-ghibli/assets/a8](./assets/a8) — the coastal courier and mountain workshop sample screenshots used as review comparisons.
 
 Examples: none listed in `styles/index.json` for this style.
 
@@ -126,4 +126,4 @@ Shared pack `a-workflow` — A · Model Engine workflow:
 
 ## Source of truth
 
-This file is a derived summary of [references/a8-production-guide.md](../../references/a8-production-guide.md) and [references/a8-summer-two-roles-prompts.md](../../references/a8-summer-two-roles-prompts.md), with file lists taken from `styles/index.json`. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/a8-ghibli/references/a8-production-guide.md](./references/a8-production-guide.md) and [styles/a8-ghibli/references/a8-summer-two-roles-prompts.md](./references/a8-summer-two-roles-prompts.md), with file lists taken from `styles/index.json`. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

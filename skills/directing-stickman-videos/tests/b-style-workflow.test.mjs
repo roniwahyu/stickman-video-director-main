@@ -95,11 +95,11 @@ function assertTemplateRoutes(workflow, projectDir = '<NEW_PROJECT_DIR>') {
     assert.ok(workflow.preview_review.strict_qa.completeness_commands.every(item => item.argv[1] === path.join(ROOT, 'scripts/b-delivery-completeness.mjs')));
     assert.ok(!workflow.commands.some(item => ['init-delivery-completeness', 'check-delivery-completeness'].includes(item.id)));
     assert.ok(fs.statSync(workflow.preview_review.strict_qa.guide).isFile());
-    assert.equal(workflow.acceptance.documents[0], path.join(ROOT, 'references/b5-first-preview.md'));
-    assert.equal(workflow.references[0].path, path.join(ROOT, 'assets/b5/local-baselines/mei-event-relay/approved-sample.mp4'));
+    assert.equal(workflow.acceptance.documents[0], path.join(ROOT, 'styles/b5-avatar-explainer/references/b5-first-preview.md'));
+    assert.equal(workflow.references[0].path, path.join(ROOT, 'styles/b5-avatar-explainer/assets/b5/local-baselines/mei-event-relay/approved-sample.mp4'));
     for (const [id, action] of [['validate', 'validate'], ['frames', 'frames'], ['encode-candidate', 'encode']]) {
       const argv = command(workflow, id);
-      assert.equal(argv[1], path.join(ROOT, 'scripts/character-explainer.mjs'));
+      assert.equal(argv[1], path.join(ROOT, 'styles/b5-avatar-explainer/scripts/character-explainer.mjs'));
       assert.equal(argv[2], action);
     }
     assert.ok(!workflow.commands.some(item => ['approve-preview', 'render-film', 'review-pack', 'accept-candidate'].includes(item.id)));
@@ -155,7 +155,7 @@ for (const style of STYLES) for (const ratio of RATIOS) {
       assert.ok(workflow.production.documents.some(file => file.endsWith('b1-b2-b3-native-portrait.md')));
       assert.ok(workflow.references.some(item => item.path.endsWith('portrait-approved-2026-11-13.mp4')));
     }
-    if (style === 'B6') assert.equal(workflow.references.find(item => item.role === 'strict-primary-style-and-animation').path, path.join(ROOT, 'assets/b6/reference/eiffel-portrait-v44.mp4'));
+    if (style === 'B6') assert.equal(workflow.references.find(item => item.role === 'strict-primary-style-and-animation').path, path.join(ROOT, 'styles/b6-dynamic-meme/assets/b6/reference/eiffel-portrait-v44.mp4'));
     assertTemplateRoutes(workflow);
     assert.deepEqual(tree(dir), before);
   });
@@ -289,14 +289,14 @@ test('installed B4 effect samples retain the original manifest hashes and are co
     'b4-dispatch.mp4': '9f69521a561d2bd51cee972c33ab7ce9f5238ac680cd573139a870ef8434da2b',
     'b4-death-clock.mp4': 'd63dbf0036c1f9bfea757c32136143f0b7998afec45579591c7cfe2541bfaddf'
   };
-  const manifest = read(path.join(ROOT, 'assets/b4/approved-style.json'));
+  const manifest = read(path.join(ROOT, 'styles/b4-survival-thriller/assets/b4/approved-style.json'));
   const entries = manifest.publication.accepted_showcases;
   assert.equal(entries.length, Object.keys(originals).length);
   const workflow = success(cli(dir, 'workflow', '--style', 'B4', '--ratio', '16:9'));
   for (const entry of entries) {
     const name = path.basename(entry.repository_path);
     assert.equal(entry.sha256, originals[name], 'The accepted source manifest must not be replaced by a new test');
-    const installed = path.join(ROOT, 'assets/b4/public-showcases', name);
+    const installed = path.join(ROOT, 'styles/b4-survival-thriller/assets/b4/public-showcases', name);
     assert.equal(hash(installed), entry.sha256);
     const reference = workflow.references.find(item => item.path === installed);
     assert.equal(reference?.role, 'approved-effect-comparison');

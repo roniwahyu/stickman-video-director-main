@@ -12,16 +12,16 @@ Survival thriller with story-specific artwork, a three-second shot limit, white-
 
 ## Read first
 
-- [references/b4-survival-storytelling.md](../../references/b4-survival-storytelling.md)
+- [styles/b4-survival-thriller/references/b4-survival-storytelling.md](references/b4-survival-storytelling.md)
 
 ## Style references
 
-- [references/b4-asset-origin.md](../../references/b4-asset-origin.md)
-- [references/b4-picture-animation.md](../../references/b4-picture-animation.md)
-- [references/b4-audio-direction.md](../../references/b4-audio-direction.md)
-- [references/b4-opening-direction.md](../../references/b4-opening-direction.md)
-- [references/b4-typography-acceptance.md](../../references/b4-typography-acceptance.md)
-- [references/b4-repeatability-check.md](../../references/b4-repeatability-check.md)
+- [styles/b4-survival-thriller/references/b4-asset-origin.md](references/b4-asset-origin.md)
+- [styles/b4-survival-thriller/references/b4-picture-animation.md](references/b4-picture-animation.md)
+- [styles/b4-survival-thriller/references/b4-audio-direction.md](references/b4-audio-direction.md)
+- [styles/b4-survival-thriller/references/b4-opening-direction.md](references/b4-opening-direction.md)
+- [styles/b4-survival-thriller/references/b4-typography-acceptance.md](references/b4-typography-acceptance.md)
+- [styles/b4-survival-thriller/references/b4-repeatability-check.md](references/b4-repeatability-check.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -115,36 +115,36 @@ Survival thriller with story-specific artwork, a three-second shot limit, white-
 
 ## Scripts
 
-- [scripts/b4-runtime.mjs](../../scripts/b4-runtime.mjs)
-- [scripts/b4-opening.mjs](../../scripts/b4-opening.mjs)
-- [scripts/b4-opening-visual-check.mjs](../../scripts/b4-opening-visual-check.mjs)
-- [scripts/b4-opening-audio-check.mjs](../../scripts/b4-opening-audio-check.mjs)
-- [scripts/b4-picture-review.mjs](../../scripts/b4-picture-review.mjs)
-- [scripts/b4-production-check.mjs](../../scripts/b4-production-check.mjs)
-- [scripts/b4-typography-review.mjs](../../scripts/b4-typography-review.mjs)
-- [scripts/b4-style-lock.mjs](../../scripts/b4-style-lock.mjs)
-- [scripts/b4-lock-region.mjs](../../scripts/b4-lock-region.mjs)
-- [scripts/b4-asset-origin.mjs](../../scripts/b4-asset-origin.mjs)
-- [scripts/b4-font-coverage.mjs](../../scripts/b4-font-coverage.mjs)
+- [styles/b4-survival-thriller/scripts/b4-runtime.mjs](scripts/b4-runtime.mjs)
+- [styles/b4-survival-thriller/scripts/b4-opening.mjs](scripts/b4-opening.mjs)
+- [styles/b4-survival-thriller/scripts/b4-opening-visual-check.mjs](scripts/b4-opening-visual-check.mjs)
+- [styles/b4-survival-thriller/scripts/b4-opening-audio-check.mjs](scripts/b4-opening-audio-check.mjs)
+- [styles/b4-survival-thriller/scripts/b4-picture-review.mjs](scripts/b4-picture-review.mjs)
+- [styles/b4-survival-thriller/scripts/b4-production-check.mjs](scripts/b4-production-check.mjs)
+- [styles/b4-survival-thriller/scripts/b4-typography-review.mjs](scripts/b4-typography-review.mjs)
+- [styles/b4-survival-thriller/scripts/b4-style-lock.mjs](scripts/b4-style-lock.mjs)
+- [styles/b4-survival-thriller/scripts/b4-lock-region.mjs](scripts/b4-lock-region.mjs)
+- [styles/b4-survival-thriller/scripts/b4-asset-origin.mjs](scripts/b4-asset-origin.mjs)
+- [styles/b4-survival-thriller/scripts/b4-font-coverage.mjs](scripts/b4-font-coverage.mjs)
 
 ## Assets
 
-- [assets/b4](../../assets/b4)
+- [styles/b4-survival-thriller/assets/b4](assets/b4)
 
 ## Tests
 
-- [tests/b4-runtime.test.mjs](../../tests/b4-runtime.test.mjs)
-- [tests/b4-portrait-runtime.test.mjs](../../tests/b4-portrait-runtime.test.mjs)
-- [tests/b4-opening-runtime.test.mjs](../../tests/b4-opening-runtime.test.mjs)
-- [tests/b4-opening-policy.test.mjs](../../tests/b4-opening-policy.test.mjs)
-- [tests/b4-opening-audio-check.test.mjs](../../tests/b4-opening-audio-check.test.mjs)
-- [tests/b4-audio-policy.test.mjs](../../tests/b4-audio-policy.test.mjs)
-- [tests/b4-picture-review.test.mjs](../../tests/b4-picture-review.test.mjs)
-- [tests/b4-production-check.test.mjs](../../tests/b4-production-check.test.mjs)
-- [tests/b4-typography-review.test.mjs](../../tests/b4-typography-review.test.mjs)
-- [tests/b4-typography-scope.test.mjs](../../tests/b4-typography-scope.test.mjs)
-- [tests/b4-style-lock.test.mjs](../../tests/b4-style-lock.test.mjs)
-- [tests/b4-asset-origin.test.mjs](../../tests/b4-asset-origin.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-runtime.test.mjs](tests/b4-runtime.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-portrait-runtime.test.mjs](tests/b4-portrait-runtime.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-opening-runtime.test.mjs](tests/b4-opening-runtime.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-opening-policy.test.mjs](tests/b4-opening-policy.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-opening-audio-check.test.mjs](tests/b4-opening-audio-check.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-audio-policy.test.mjs](tests/b4-audio-policy.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-picture-review.test.mjs](tests/b4-picture-review.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-production-check.test.mjs](tests/b4-production-check.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-typography-review.test.mjs](tests/b4-typography-review.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-typography-scope.test.mjs](tests/b4-typography-scope.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-style-lock.test.mjs](tests/b4-style-lock.test.mjs)
+- [styles/b4-survival-thriller/tests/b4-asset-origin.test.mjs](tests/b4-asset-origin.test.mjs)
 
 ## Resolve
 

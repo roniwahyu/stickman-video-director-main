@@ -12,16 +12,16 @@ Greek mythology six-beat cinema with the Olympian pantheon cast, whole-cel check
 
 ## Read first
 
-- [references/b8-greek-mythology.md](../../references/b8-greek-mythology.md)
+- [styles/b8-greek-mythology/references/b8-greek-mythology.md](references/b8-greek-mythology.md)
 
 ## Style references
 
-- [references/b8-approved-standard.md](../../references/b8-approved-standard.md)
-- [references/b8-visual-quality-gates.md](../../references/b8-visual-quality-gates.md)
-- [references/b8-installed-workflow.md](../../references/b8-installed-workflow.md)
-- [references/b8-local-delivery.md](../../references/b8-local-delivery.md)
-- [references/b8-director-proposal-board.md](../../references/b8-director-proposal-board.md)
-- [references/b8-inspiration-source.md](../../references/b8-inspiration-source.md)
+- [styles/b8-greek-mythology/references/b8-approved-standard.md](references/b8-approved-standard.md)
+- [styles/b8-greek-mythology/references/b8-visual-quality-gates.md](references/b8-visual-quality-gates.md)
+- [styles/b8-greek-mythology/references/b8-installed-workflow.md](references/b8-installed-workflow.md)
+- [styles/b8-greek-mythology/references/b8-local-delivery.md](references/b8-local-delivery.md)
+- [styles/b8-greek-mythology/references/b8-director-proposal-board.md](references/b8-director-proposal-board.md)
+- [styles/b8-greek-mythology/references/b8-inspiration-source.md](references/b8-inspiration-source.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -124,41 +124,41 @@ Greek mythology six-beat cinema with the Olympian pantheon cast, whole-cel check
 
 ## Scripts
 
-- [scripts/b8-workflow.mjs](../../scripts/b8-workflow.mjs)
-- [scripts/b8_workflow.py](../../scripts/b8_workflow.py)
-- [scripts/b8_scene.py](../../scripts/b8_scene.py)
-- [scripts/b8_portable.py](../../scripts/b8_portable.py)
-- [scripts/b8_cinema_presentation_engine.py](../../scripts/b8_cinema_presentation_engine.py)
-- [scripts/b8_captions.py](../../scripts/b8_captions.py)
-- [scripts/b8_drawing_jobs.py](../../scripts/b8_drawing_jobs.py)
-- [scripts/b8_midas_replay.py](../../scripts/b8_midas_replay.py)
-- [scripts/b8_visual_review.py](../../scripts/b8_visual_review.py)
-- [scripts/_b8_midas_intro.py](../../scripts/_b8_midas_intro.py)
-- [scripts/check-b8-character-contract.mjs](../../scripts/check-b8-character-contract.mjs)
-- [scripts/check-b8-evidence.mjs](../../scripts/check-b8-evidence.mjs)
-- [scripts/check-b8-reference-pack.mjs](../../scripts/check-b8-reference-pack.mjs)
-- [scripts/test-b8.mjs](../../scripts/test-b8.mjs)
-- [scripts/requirements-b8.txt](../../scripts/requirements-b8.txt)
+- [styles/b8-greek-mythology/scripts/b8-workflow.mjs](scripts/b8-workflow.mjs)
+- [styles/b8-greek-mythology/scripts/b8_workflow.py](scripts/b8_workflow.py)
+- [styles/b8-greek-mythology/scripts/b8_scene.py](scripts/b8_scene.py)
+- [styles/b8-greek-mythology/scripts/b8_portable.py](scripts/b8_portable.py)
+- [styles/b8-greek-mythology/scripts/b8_cinema_presentation_engine.py](scripts/b8_cinema_presentation_engine.py)
+- [styles/b8-greek-mythology/scripts/b8_captions.py](scripts/b8_captions.py)
+- [styles/b8-greek-mythology/scripts/b8_drawing_jobs.py](scripts/b8_drawing_jobs.py)
+- [styles/b8-greek-mythology/scripts/b8_midas_replay.py](scripts/b8_midas_replay.py)
+- [styles/b8-greek-mythology/scripts/b8_visual_review.py](scripts/b8_visual_review.py)
+- [styles/b8-greek-mythology/scripts/_b8_midas_intro.py](scripts/_b8_midas_intro.py)
+- [styles/b8-greek-mythology/scripts/check-b8-character-contract.mjs](scripts/check-b8-character-contract.mjs)
+- [styles/b8-greek-mythology/scripts/check-b8-evidence.mjs](scripts/check-b8-evidence.mjs)
+- [styles/b8-greek-mythology/scripts/check-b8-reference-pack.mjs](scripts/check-b8-reference-pack.mjs)
+- [styles/b8-greek-mythology/scripts/test-b8.mjs](scripts/test-b8.mjs)
+- [styles/b8-greek-mythology/scripts/requirements-b8.txt](scripts/requirements-b8.txt)
 
 ## Assets
 
-- [assets/b8](../../assets/b8)
+- [styles/b8-greek-mythology/assets/b8](assets/b8)
 
 ## Examples
 
-- [examples/b8](../../examples/b8)
+- [styles/b8-greek-mythology/examples/b8](examples/b8)
 
 ## Tests
 
-- [tests/b8-character-contract.test.mjs](../../tests/b8-character-contract.test.mjs)
-- [tests/b8-evidence-check.test.mjs](../../tests/b8-evidence-check.test.mjs)
-- [tests/b8-reference-pack.test.mjs](../../tests/b8-reference-pack.test.mjs)
-- [tests/b8_workflow_test.py](../../tests/b8_workflow_test.py)
-- [tests/b8_scene_test.py](../../tests/b8_scene_test.py)
-- [tests/b8_portable_test.py](../../tests/b8_portable_test.py)
-- [tests/b8_captions_test.py](../../tests/b8_captions_test.py)
-- [tests/b8_drawing_jobs_test.py](../../tests/b8_drawing_jobs_test.py)
-- [tests/b8_installation_test.py](../../tests/b8_installation_test.py)
+- [styles/b8-greek-mythology/tests/b8-character-contract.test.mjs](tests/b8-character-contract.test.mjs)
+- [styles/b8-greek-mythology/tests/b8-evidence-check.test.mjs](tests/b8-evidence-check.test.mjs)
+- [styles/b8-greek-mythology/tests/b8-reference-pack.test.mjs](tests/b8-reference-pack.test.mjs)
+- [styles/b8-greek-mythology/tests/b8_workflow_test.py](tests/b8_workflow_test.py)
+- [styles/b8-greek-mythology/tests/b8_scene_test.py](tests/b8_scene_test.py)
+- [styles/b8-greek-mythology/tests/b8_portable_test.py](tests/b8_portable_test.py)
+- [styles/b8-greek-mythology/tests/b8_captions_test.py](tests/b8_captions_test.py)
+- [styles/b8-greek-mythology/tests/b8_drawing_jobs_test.py](tests/b8_drawing_jobs_test.py)
+- [styles/b8-greek-mythology/tests/b8_installation_test.py](tests/b8_installation_test.py)
 
 ## Resolve
 

@@ -7,12 +7,12 @@
 - Engine: B · Code Engine
 - Aliases: Minimal Line Art; minimal hand-drawn
 - Module: `styles/b1-minimal-line-art/`
-- Entry reference: [references/b1-minimal-handdrawn.md](../../references/b1-minimal-handdrawn.md)
+- Entry reference: [styles/b1-minimal-line-art/references/b1-minimal-handdrawn.md](./references/b1-minimal-handdrawn.md)
 - Preview image: [assets/style-previews/b1.jpg](../../assets/style-previews/b1.jpg)
 - Shared packs: Core guidance (both engines) (`core`); B · Code Engine runtime (`b-runtime`); B1–B9 cross-platform code playbook (`b-code-playbook`)
-- Style-specific script: [scripts/b1-ui-kit.mjs](../../scripts/b1-ui-kit.mjs)
-- Style-specific assets: [assets/b1](../../assets/b1)
-- Style-specific examples: [examples/b1](../../examples/b1)
+- Style-specific script: [styles/b1-minimal-line-art/scripts/b1-ui-kit.mjs](./scripts/b1-ui-kit.mjs)
+- Style-specific assets: [styles/b1-minimal-line-art/assets/b1](./assets/b1)
+- Style-specific examples: [styles/b1-minimal-line-art/examples/b1](./examples/b1)
 
 ## Visual identity
 
@@ -40,7 +40,7 @@
 
 ### Cross-platform asset locks
 
-- When calling any image generator or API adapter (for example `scripts/apimart-image.mjs`, which prioritises `gpt-image-2` by default with optional `nano-banana-2`/`3`, or `scripts/gemini-media.mjs`), always attach `--reference assets/b1/character-acting-reference.png` and `--reference assets/b1/approved-2026-10-23-motion-sheet.png` as actual image inputs.
+- When calling any image generator or API adapter (for example `scripts/apimart-image.mjs`, which prioritises `gpt-image-2` by default with optional `nano-banana-2`/`3`, or `scripts/gemini-media.mjs`), always attach `--reference styles/b1-minimal-line-art/assets/b1/character-acting-reference.png` and `--reference styles/b1-minimal-line-art/assets/b1/approved-2026-10-23-motion-sheet.png` as actual image inputs.
 - **Three-image face lock:** first generate one story-specific anchor character (`char-anchor.png`) from those two references, then pass all three for every subsequent pose, explicitly requiring tiny close-set solid black vertical oval eyes, two curved top hair tufts and thin black ink on pure `#FFFFFF`, and forbidding cartoon eyes, shading and filled torsos.
 - **Character and prop separation:** generate characters and props as separate transparent `--cutout` PNGs (flood-fill outer white so the interior white head stays opaque). Never bake props into character PNGs; pop props with `relWordAt(words, ...)` in sync with narration.
 - **Safe-zone scaling and planted feet:** compute rendered character width and height from the trimmed PNG aspect ratio and clamp `bottomY <= 566` (`maxH <= 405`) on 1280x720. Keep planted characters stationary (`x` unchanged across keyframes); never horizontally slide a standing stickman.
@@ -71,7 +71,7 @@
 ## Motion, camera and pacing
 
 - Voice leads at native 1x continuous speed (`scripts/edge-tts-narrate.mjs` `WordBoundary`). Never slow speech or insert artificial pauses to inflate length.
-- Every visual reveal (second heading lines, icons, comparison cards, underlines, sticky notes, props) must anchor its `from`/`keys` to the exact spoken word onset via `relWordAt(words, shotStart, ...)` in `scripts/b1-ui-kit.mjs`, never hardcoded `0.12s / 0.30s / 0.45s` bursts before the word is spoken.
+- Every visual reveal (second heading lines, icons, comparison cards, underlines, sticky notes, props) must anchor its `from`/`keys` to the exact spoken word onset via `relWordAt(words, shotStart, ...)` in `styles/b1-minimal-line-art/scripts/b1-ui-kit.mjs`, never hardcoded `0.12s / 0.30s / 0.45s` bursts before the word is spoken.
 - Keep `auditBStyleWordRhythm(project, words).ok === true`.
 - Favour in-scene progressive beats (for example evolving states on spoken words such as `Write -> Edit -> Refresh`) and preserve ordered semantic builds: relevant text, diagram parts, prop states or alternatives appear in the order the viewer needs them, with readable final holds and meaningful local action.
 - Showing every element immediately and adding a small wobble later does not retain the accepted build process.
@@ -81,7 +81,7 @@
 - Use semantic match cuts, a prop carried between ideas, closeups and a settled frame after an action. Vary text, character and prop entry order by meaning, and sometimes show the complete composition immediately.
 - Do not apply a repeating title/icon/underline build to every shot, speed up all cuts, or keep the camera moving constantly.
 - Animate relevant hands, head, held objects or props locally with clear contact and weight. Whole-image zooms, pans and fades alone do not satisfy the baseline's micro-animation.
-- UI kit elements available through `scripts/b1-ui-kit.mjs`: `springPop` comparison cards, pastel sticky-note tiles, fingertip callouts and borderless step icons, plus borderless hand-drawn icon strips and clean single-border cards. Native `pivotX`/`pivotY` with `scaleX`/`scaleY` keyframes in `scripts/autopilot-core.mjs` gives centre-pivoted overshoot bounces.
+- UI kit elements available through `styles/b1-minimal-line-art/scripts/b1-ui-kit.mjs`: `springPop` comparison cards, pastel sticky-note tiles, fingertip callouts and borderless step icons, plus borderless hand-drawn icon strips and clean single-border cards. Native `pivotX`/`pivotY` with `scaleX`/`scaleY` keyframes in `scripts/autopilot-core.mjs` gives centre-pivoted overshoot bounces.
 - Shared B gates apply to every B style, not only B1: the first-30-second picture/SFX/copy hook, natural captions, sharp evidence, content-matched icons, no filler repetition, principal-picture progress within 2.5 seconds and whole-film detail gates from the B common checklist. B1 meets them through hand-drawn acting, props and readable hierarchy, preserving settling time rather than forcing faster cuts. For the 2.5-second rule prefer meaningful hand, head or object motion, developing hand-drawn diagrams or relevant real moving media.
 
 ## Sound
@@ -134,27 +134,27 @@
 
 ## Files to read
 
-- Entry reference: [references/b1-minimal-handdrawn.md](../../references/b1-minimal-handdrawn.md)
-- Production and acceptance supplement: [references/b1-production-qa.md](../../references/b1-production-qa.md)
+- Entry reference: [styles/b1-minimal-line-art/references/b1-minimal-handdrawn.md](./references/b1-minimal-handdrawn.md)
+- Production and acceptance supplement: [styles/b1-minimal-line-art/references/b1-production-qa.md](./references/b1-production-qa.md)
 - Shared B1-B3 native portrait contract: [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md)
 - Shared B1-B3 reference-effect acceptance protocol: [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md)
-- Style script: [scripts/b1-ui-kit.mjs](../../scripts/b1-ui-kit.mjs)
-- Style assets: [assets/b1](../../assets/b1)
-- Style examples: [examples/b1](../../examples/b1)
+- Style script: [styles/b1-minimal-line-art/scripts/b1-ui-kit.mjs](./scripts/b1-ui-kit.mjs)
+- Style assets: [styles/b1-minimal-line-art/assets/b1](./assets/b1)
+- Style examples: [styles/b1-minimal-line-art/examples/b1](./examples/b1)
 - Preview image: [assets/style-previews/b1.jpg](../../assets/style-previews/b1.jpg)
 - Module index card: [STYLE.md](STYLE.md)
 
 Baseline media named by the references:
 
-- [assets/b1/approved-2026-10-23.mp4](../../assets/b1/approved-2026-10-23.mp4) (21.3-second Ryan V4 baseline with sound)
-- [assets/b1/approved-2026-10-23-contact-sheet.png](../../assets/b1/approved-2026-10-23-contact-sheet.png)
-- [assets/b1/approved-2026-10-23-motion-sheet.png](../../assets/b1/approved-2026-10-23-motion-sheet.png)
-- [assets/b1/approved-baseline.json](../../assets/b1/approved-baseline.json)
-- [assets/b1/approved-2026-10-24-longform-contact-sheet.jpg](../../assets/b1/approved-2026-10-24-longform-contact-sheet.jpg)
-- [assets/b1/approved-production-standard.json](../../assets/b1/approved-production-standard.json)
-- [assets/b1/character-acting-reference.png](../../assets/b1/character-acting-reference.png)
-- [assets/b1/portrait-approved-2026-11-13.mp4](../../assets/b1/portrait-approved-2026-11-13.mp4) and [assets/b1/portrait-approved-2026-11-13.json](../../assets/b1/portrait-approved-2026-11-13.json)
+- [styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4](./assets/b1/approved-2026-10-23.mp4) (21.3-second Ryan V4 baseline with sound)
+- [styles/b1-minimal-line-art/assets/b1/approved-2026-10-23-contact-sheet.png](./assets/b1/approved-2026-10-23-contact-sheet.png)
+- [styles/b1-minimal-line-art/assets/b1/approved-2026-10-23-motion-sheet.png](./assets/b1/approved-2026-10-23-motion-sheet.png)
+- [styles/b1-minimal-line-art/assets/b1/approved-baseline.json](./assets/b1/approved-baseline.json)
+- [styles/b1-minimal-line-art/assets/b1/approved-2026-10-24-longform-contact-sheet.jpg](./assets/b1/approved-2026-10-24-longform-contact-sheet.jpg)
+- [styles/b1-minimal-line-art/assets/b1/approved-production-standard.json](./assets/b1/approved-production-standard.json)
+- [styles/b1-minimal-line-art/assets/b1/character-acting-reference.png](./assets/b1/character-acting-reference.png)
+- [styles/b1-minimal-line-art/assets/b1/portrait-approved-2026-11-13.mp4](./assets/b1/portrait-approved-2026-11-13.mp4) and [styles/b1-minimal-line-art/assets/b1/portrait-approved-2026-11-13.json](./assets/b1/portrait-approved-2026-11-13.json)
 
 ## Source of truth
 
-This file is a derived summary of [references/b1-minimal-handdrawn.md](../../references/b1-minimal-handdrawn.md), [references/b1-production-qa.md](../../references/b1-production-qa.md) and the two shared B1-B3 contracts, [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md) and [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/b1-minimal-line-art/references/b1-minimal-handdrawn.md](./references/b1-minimal-handdrawn.md), [styles/b1-minimal-line-art/references/b1-production-qa.md](./references/b1-production-qa.md) and the two shared B1-B3 contracts, [references/b1-b2-b3-native-portrait.md](../../references/b1-b2-b3-native-portrait.md) and [references/b1-b2-b3-reference-acceptance.md](../../references/b1-b2-b3-reference-acceptance.md). Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

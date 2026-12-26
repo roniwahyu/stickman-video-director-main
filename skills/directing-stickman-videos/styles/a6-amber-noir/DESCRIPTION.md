@@ -7,7 +7,7 @@
 - Engine: A · Model Engine
 - Aliases: Amber Noir
 - Module: `styles/a6-amber-noir/`
-- Entry reference: [references/amber-noir.md](../../references/amber-noir.md)
+- Entry reference: [styles/a6-amber-noir/references/amber-noir.md](./references/amber-noir.md)
 - Preview image: ![A6 preview](../../assets/style-previews/a6.jpg)
 - Shared packs: Core guidance (both engines) (`core`); A · Model Engine workflow (`a-workflow`)
 
@@ -80,7 +80,7 @@
 - Do not repaint, mask, replace the mouth or hide the face as a workaround for mouth or action faults; keep unresolved faults visible in the report.
 - Verify the entered prompt and settings before one explicit submission, retain the job or result ID, and check its state before retrying after an interruption. No silent paid fallback and no unbounded retry loop.
 - Do not request credentials, switch accounts, recharge or upgrade automatically; the user completes sign-in, verification and billing decisions. Authorize the actual video, reference-image, narration and other billable tasks before submission, and do not say only the video model costs money.
-- Run `python3 scripts/a6_reference_check.py` from the installed Skill directory as a resource and structure gate, not a visual-quality verdict, and read the images and inspect actual generated results too. The checker blocks missing or tampered assets, unreadable image headers, unsafe paths, empty fields, unresolved placeholders and inappropriate package-input roles; it does not judge drawing quality, verify provider attachments, guarantee anatomy or infer story fidelity. Passing JSON checks is not creative approval or permission to spend.
+- Run `python3 styles/a6-amber-noir/scripts/a6_reference_check.py` from the installed Skill directory as a resource and structure gate, not a visual-quality verdict, and read the images and inspect actual generated results too. The checker blocks missing or tampered assets, unreadable image headers, unsafe paths, empty fields, unresolved placeholders and inappropriate package-input roles; it does not judge drawing quality, verify provider attachments, guarantee anatomy or infer story fidelity. Passing JSON checks is not creative approval or permission to spend.
 - A reference plan uses `schema: a6-reference-plan-v1` with a non-empty `images` list. Each image has a unique `id`, a `purpose` of `character_reference`, `environment_reference` or `shot_first_frame`, five complete `image_prompt` fields and non-empty `reference_inputs`; each input has a `role` of `style`, `identity` or `first_frame`. Bundled inputs use `source: package` plus `asset_id`; project inputs use `source: project` plus a safe relative `path` and must be real readable PNG or JPEG files. A package sample may be used as identity only when the user explicitly chooses that sample character and the plan records `reuse_sample_identity: true`; a package example is never a new-story first frame.
 - The bundled night-library and coastal-station plans are complete text fixtures, not approved new-story designs or provider-tested outputs; replace fixture fiction with the approved current story before production.
 - The finishing renderer packages title and captions onto an already edited clean picture plus its approved synchronized final audio mix; it does not generate clips, synthesize speech, choose semantic breaks, add SFX or read a private Flow URL. It requires Python 3 with Pillow, FFmpeg and FFprobe, plus Impact and DIN Condensed Bold or an explicitly approved close substitute passed by path. Do not install dependencies or substitute a different look silently; the renderer makes no external generation calls, and its output directory must be new or empty.
@@ -102,22 +102,22 @@
 
 Entry reference:
 
-- [references/amber-noir.md](../../references/amber-noir.md)
+- [styles/a6-amber-noir/references/amber-noir.md](./references/amber-noir.md)
 
 Style references listed for this style in `styles/index.json`:
 
-- [references/amber-noir.md](../../references/amber-noir.md)
-- [references/a6-reference-prompts.md](../../references/a6-reference-prompts.md)
-- [references/a6-finishing.md](../../references/a6-finishing.md)
+- [styles/a6-amber-noir/references/amber-noir.md](./references/amber-noir.md)
+- [styles/a6-amber-noir/references/a6-reference-prompts.md](./references/a6-reference-prompts.md)
+- [styles/a6-amber-noir/references/a6-finishing.md](./references/a6-finishing.md)
 
 Scripts listed for this style:
 
-- [scripts/a6_reference_check.py](../../scripts/a6_reference_check.py)
-- [scripts/a6_finish.py](../../scripts/a6_finish.py)
+- [styles/a6-amber-noir/scripts/a6_reference_check.py](./scripts/a6_reference_check.py)
+- [styles/a6-amber-noir/scripts/a6_finish.py](./scripts/a6_finish.py)
 
 Assets listed for this style:
 
-- [assets/a6](../../assets/a6) — bundled reference pack, including the reference manifest, the apartment style example, the cafe face-and-light and full-body shop details, and the source notes.
+- [styles/a6-amber-noir/assets/a6](./assets/a6) — bundled reference pack, including the reference manifest, the apartment style example, the cafe face-and-light and full-body shop details, and the source notes.
 
 Examples: none listed in `styles/index.json` for this style.
 
@@ -147,4 +147,4 @@ Shared pack `a-workflow` — A · Model Engine workflow:
 
 ## Source of truth
 
-This file is a derived summary of [references/amber-noir.md](../../references/amber-noir.md), [references/a6-reference-prompts.md](../../references/a6-reference-prompts.md) and [references/a6-finishing.md](../../references/a6-finishing.md), with file lists taken from `styles/index.json`. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.
+This file is a derived summary of [styles/a6-amber-noir/references/amber-noir.md](./references/amber-noir.md), [styles/a6-amber-noir/references/a6-reference-prompts.md](./references/a6-reference-prompts.md) and [styles/a6-amber-noir/references/a6-finishing.md](./references/a6-finishing.md), with file lists taken from `styles/index.json`. Those reference files remain authoritative; if this summary and a reference disagree, follow the reference.

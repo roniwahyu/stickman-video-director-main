@@ -560,7 +560,7 @@ export function registerBundledFonts(skillRoot) {
     const p = path.join(fontDir, f);
     if (fs.existsSync(p)) GlobalFonts.registerFromPath(p, name);
   }
-  const inst = path.join(skillRoot, 'assets/b5/example/assets/fonts/Instrument-Sans-1.ttf');
+  const inst = path.join(skillRoot, 'styles/b5-avatar-explainer/assets/b5/example/assets/fonts/Instrument-Sans-1.ttf');
   if (fs.existsSync(inst)) GlobalFonts.registerFromPath(inst, 'InstrumentSans');
   let chalkPath = path.join(fontDir, 'ComicNeue-Bold.ttf');
   if (process.env.AUTOPILOT_NO_SYSTEM_CHALKBOARD !== '1') {

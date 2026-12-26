@@ -15,7 +15,7 @@ ffmpeg(['-f', 'lavfi', '-i', 'color=c=white:s=160x90:r=10:d=1', '-f', 'lavfi', '
 ffmpeg(['-f', 'lavfi', '-i', 'color=c=white:s=160x90:r=10:d=1', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', silent]);
 ffmpeg(['-f', 'lavfi', '-i', 'color=c=white:s=90x160:r=10:d=1', '-f', 'lavfi', '-i', 'sine=frequency=400:duration=1', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-shortest', portrait]);
 const source = path.join(root, 'self-created.wav'), script = path.join(root, 'script.txt'), rights = path.join(root, 'rights.txt'), authority = path.join(root, 'actual-user-instruction.txt'), voiceAuthority = path.join(root, 'voice-user-instruction.txt'), measurements = path.join(root, 'audio-measurements.json');
-const font = fileURLToPath(new URL('../assets/b10/dark-v18/source/animation/assets/fonts/Poppins-Bold.ttf', import.meta.url)), fontLicense = fileURLToPath(new URL('../assets/b10/dark-v18/source/animation/assets/fonts/OFL-Poppins.txt', import.meta.url));
+const font = fileURLToPath(new URL('../styles/b10-slice-of-life/assets/b10/dark-v18/source/animation/assets/fonts/Poppins-Bold.ttf', import.meta.url)), fontLicense = fileURLToPath(new URL('../styles/b10-slice-of-life/assets/b10/dark-v18/source/animation/assets/fonts/OFL-Poppins.txt', import.meta.url));
 ffmpeg(['-f', 'lavfi', '-i', 'sine=frequency=400:duration=1', source]);
 fs.writeFileSync(script, 'Test narration.'); fs.writeFileSync(rights, 'Test-only author-owned fixture.'); fs.writeFileSync(authority, 'User explicitly asked for no music.');
 fs.writeFileSync(voiceAuthority, 'Synthetic user instruction fixture: add narration.'); save(measurements, {note: 'Synthetic schema fixture, not a measured B10 style film.'});

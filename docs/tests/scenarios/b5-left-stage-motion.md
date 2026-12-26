@@ -1,6 +1,6 @@
 # B5 left-stage motion regression scenarios
 
-Scope: local contract/review fixtures. These are expected decisions, not claims of generated previews or successful motion evaluation. Automated documentation checks live in `skills/directing-stickman-videos/tests/b5-left-stage-contract.test.mjs`; actual choreography still requires project motion strips and playback.
+Scope: local contract/review fixtures. These are expected decisions, not claims of generated previews or successful motion evaluation. Automated documentation checks live in `skills/directing-stickman-videos/styles/b5-avatar-explainer/tests/b5-left-stage-contract.test.mjs`; actual choreography still requires project motion strips and playback.
 
 1. **New psychological explainer, approved presenter/audio.** Ask for left-stage “fear of accepting help.” Expect story-timed action cards with concrete load/resistance/release, conspicuous actor before/after states and varied consequences. Preserve the accepted host and narration. Reject an anxiety circle plus gift icon beside a bobbing actor.
 2. **New celebrity-news explainer.** A giant archive folder can resist a stickman's pull, then release a pile of clearly illustrative photos that changes the actor's balance. Preserve factual uncertainty and distinguish illustration from evidence. Reject fabricated letters, romantic events, incriminating screenshots or a celebrity recast as the left actor. Do not treat the criticized Jensen preview as an approved animation baseline.

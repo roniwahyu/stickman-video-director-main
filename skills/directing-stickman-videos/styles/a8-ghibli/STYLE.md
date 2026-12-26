@@ -12,11 +12,11 @@ Hand-painted Ghibli-style look; start text-to-video and continue scenes by reusi
 
 ## Read first
 
-- [references/a8-production-guide.md](../../references/a8-production-guide.md)
+- [styles/a8-ghibli/references/a8-production-guide.md](references/a8-production-guide.md)
 
 ## Style references
 
-- [references/a8-summer-two-roles-prompts.md](../../references/a8-summer-two-roles-prompts.md)
+- [styles/a8-ghibli/references/a8-summer-two-roles-prompts.md](references/a8-summer-two-roles-prompts.md)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -62,7 +62,7 @@ Hand-painted Ghibli-style look; start text-to-video and continue scenes by reusi
 
 ## Assets
 
-- [assets/a8](../../assets/a8)
+- [styles/a8-ghibli/assets/a8](assets/a8)
 
 ## Resolve
 

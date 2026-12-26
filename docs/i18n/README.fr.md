@@ -485,7 +485,7 @@ Comme un ami qui dessine en expliquant. Visages expressifs, lignes noires et que
   </tr>
   <tr>
     <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1, exemple 1 : regarder ou télécharger l’extrait vidéo avec le son sur la création de vidéos YouTube sans montrer son visage" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1, exemple 2 : regarder ou télécharger l’extrait vidéo avec le son, la voix Bodi, les sous-titres, les personnages dessinés à la main et les micro-animations" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/styles/b1-minimal-line-art/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1, exemple 2 : regarder ou télécharger l’extrait vidéo avec le son, la voix Bodi, les sous-titres, les personnages dessinés à la main et les micro-animations" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Personnages dessinés à la main · Mots-clés · Micro-animations</td>

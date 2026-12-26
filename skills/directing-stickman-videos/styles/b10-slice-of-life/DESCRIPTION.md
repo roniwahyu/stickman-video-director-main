@@ -7,7 +7,7 @@
 - Engine: B · Code Engine
 - Aliases: Slice of Life
 - Module: `styles/b10-slice-of-life/`
-- Entry reference: [references/b10-scene-storytelling.md](../../references/b10-scene-storytelling.md)
+- Entry reference: [styles/b10-slice-of-life/references/b10-scene-storytelling.md](./references/b10-scene-storytelling.md)
 - Preview image: [assets/style-previews/b10.jpg](../../assets/style-previews/b10.jpg)
 - Shared packs: `core`, `b-runtime`
 
@@ -119,7 +119,7 @@
 - Bundled references, all 16 seconds at 60fps: portrait dark V20 and warm V7 at 1080×1920; landscape dark V5 and warm V1 at 1920×1080, each preserving the corresponding portrait story and original audio track.
 - Portrait dark V20 is a local plug-in and two-line ending revision of the original V18; V19 first corrected the ending captions under the at-most-two-lines rule, V20 then completed the handheld plug approaching, inserting into the phone and the charging feedback. Original V18 and V19 are archived in full.
 - Landscape dark V1 is kept as a counterexample (two-room panorama too busy, character not standing out, superfluous right-hand living room). V2 was asked to keep revising because the background was too monotonous, V3 added bedroom material and light and shadow, V4 widened the view outside the window and made the night-to-sunrise change clearly visible, and that composition is confirmed; V5 keeps it and locally completes the plug-in.
-- The four bundled references completed full-speed picture and final-audio review and were accepted for publication on 2026-12-10; fingerprints and reviews are in `assets/b10/release-readiness.json`. New adaptations still require independent acceptance against the actual output.
+- The four bundled references completed full-speed picture and final-audio review and were accepted for publication on 2026-12-10; fingerprints and reviews are in `styles/b10-slice-of-life/assets/b10/release-readiness.json`. New adaptations still require independent acceptance against the actual output.
 - The review template records `reference_format_status`, `requested_formats` and `unrequested_formats`; where no latest 16:9 approved baseline exists, record `reference_format_status=unapproved_native_adaptation`.
 - Caption and time-cue readability is checked in a phone viewport whose short side does not exceed 480px, which exposes phone reading problems and does not fix the finished-video resolution.
 
@@ -127,11 +127,11 @@
 
 Style references (authoritative):
 
-- [references/b10-scene-storytelling.md](../../references/b10-scene-storytelling.md) — entry production standard: references and scope, story and rhythm, shared visual language and the two tone variants, character/props/micro-animation, captions, passage of time, sound default exception, native ratios and delivery.
-- [references/b10-performance-direction.md](../../references/b10-performance-direction.md) — mandatory motion, gait and camera standard, prominent short semantic captions, key passage of time, required review record, confirmed supplementary references.
-- [references/b10-scene-storytelling-acceptance.md](../../references/b10-scene-storytelling-acceptance.md) — the six hard acceptance gates and their evidence requirements.
-- [references/b10-scene-storytelling-review-template.json](../../references/b10-scene-storytelling-review-template.json) — the review template the gates are recorded in.
-- [references/b10-installed-workflow.md](../../references/b10-installed-workflow.md) — installed production workflow, inputs, execution limits, review and handoff.
+- [styles/b10-slice-of-life/references/b10-scene-storytelling.md](./references/b10-scene-storytelling.md) — entry production standard: references and scope, story and rhythm, shared visual language and the two tone variants, character/props/micro-animation, captions, passage of time, sound default exception, native ratios and delivery.
+- [styles/b10-slice-of-life/references/b10-performance-direction.md](./references/b10-performance-direction.md) — mandatory motion, gait and camera standard, prominent short semantic captions, key passage of time, required review record, confirmed supplementary references.
+- [styles/b10-slice-of-life/references/b10-scene-storytelling-acceptance.md](./references/b10-scene-storytelling-acceptance.md) — the six hard acceptance gates and their evidence requirements.
+- [styles/b10-slice-of-life/references/b10-scene-storytelling-review-template.json](./references/b10-scene-storytelling-review-template.json) — the review template the gates are recorded in.
+- [styles/b10-slice-of-life/references/b10-installed-workflow.md](./references/b10-installed-workflow.md) — installed production workflow, inputs, execution limits, review and handoff.
 
 The JSON review template (`schema: b10-native-review/1`, `template_only: true`) encodes, all starting at `not_checked`:
 

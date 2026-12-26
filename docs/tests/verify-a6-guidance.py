@@ -8,10 +8,10 @@ root = Path(__file__).resolve().parents[2]
 skill = root / "skills/directing-stickman-videos"
 entry = (skill / "SKILL.md").read_text()
 guide = (skill / "references/getting-started.md").read_text()
-reference = skill / "references/amber-noir.md"
+reference = skill / "styles/a6-amber-noir/references/amber-noir.md"
 a6 = reference.read_text()
 
-assert "(references/amber-noir.md)" in entry
+assert "(styles/a6-amber-noir/references/amber-noir.md)" in entry
 assert "when selected, before planning" in entry
 assert "bypass the A1–A5 direction reference while following the shared A workflow" in entry
 boundaries = (skill / "references/mode-execution-boundaries.md").read_text()
@@ -49,8 +49,8 @@ for text in (
 ):
     assert text in a6, text
 assert not re.search(r"/Users/|/home/|70847984-|task:366834", a6)
-contract = skill / "references/a6-reference-prompts.md"
-for document in (reference, contract, skill / "assets/a6/SOURCE-NOTES.md"):
+contract = skill / "styles/a6-amber-noir/references/a6-reference-prompts.md"
+for document in (reference, contract, skill / "styles/a6-amber-noir/assets/a6/SOURCE-NOTES.md"):
     content = document.read_text()
     assert not re.search(r"/Users/|/home/", content), document
     for target in re.findall(r"\]\(([^)]+)\)", content):
@@ -59,7 +59,7 @@ for document in (reference, contract, skill / "assets/a6/SOURCE-NOTES.md"):
 for required in ("reference-manifest.json", "a6-reference-prompts.md", "a6_reference_check.py",
                  "Before claiming that references are missing", "not a visual-quality verdict"):
     assert required in a6, required
-spec = importlib.util.spec_from_file_location("a6_reference_check", skill / "scripts/a6_reference_check.py")
+spec = importlib.util.spec_from_file_location("a6_reference_check", skill / "styles/a6-amber-noir/scripts/a6_reference_check.py")
 checker = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(checker)
 assert len(checker.validate_pack(skill)) >= 3
@@ -72,12 +72,12 @@ for readme in root.glob("README*.md"):
     a6_section = readme.read_text().split('<a id="a6"></a>', 1)[1].split('<a id="b-styles"></a>', 1)[0]
     assert "utm_source=crazykaomei-aini-202610" not in a6_section
 
-finishing = (skill / "references/a6-finishing.md").read_text()
+finishing = (skill / "styles/a6-amber-noir/references/a6-finishing.md").read_text()
 for text in ("Gemini TTS · Puck", "curious, exploratory", "ALL CAPS",
              "pure white", "No `@CrazyKaomei`", "a6_finish.py",
              "not a command to reprocess approved audio"):
     assert text in finishing, text
-assert (skill / "scripts/a6_finish.py").is_file()
+assert (skill / "styles/a6-amber-noir/scripts/a6_finish.py").is_file()
 
 print("A6 routing, Flow provenance, separate finishing, bundled references and expanded prompt fixtures: PASS")
 print("Static instruction checks only; no browser, paid generation or fresh media test performed.")

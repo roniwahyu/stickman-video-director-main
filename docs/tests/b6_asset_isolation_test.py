@@ -9,7 +9,7 @@ import hashlib, importlib.util, json, shutil, subprocess, sys, tempfile, unittes
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2] / 'skills/directing-stickman-videos'
-spec=importlib.util.spec_from_file_location('b6_isolation_runtime',ROOT/'scripts/b6_production.py')
+spec=importlib.util.spec_from_file_location('b6_isolation_runtime',ROOT/'styles/b6-dynamic-meme/scripts/b6_production.py')
 runtime=importlib.util.module_from_spec(spec);spec.loader.exec_module(runtime)
 
 def read(p):return json.loads(p.read_text())
@@ -21,7 +21,7 @@ class AssetRoles(unittest.TestCase):
         cls.tmp=tempfile.TemporaryDirectory(prefix='b6-role-contract-');cls.addClassCleanup(cls.tmp.cleanup)
         cls.seed=Path(cls.tmp.name)/'seed'
         subprocess.run(['node',str(ROOT/'scripts/autopilot.mjs'),'init',str(cls.seed),'--style','B6','--ratio','16:9'],check=True,capture_output=True)
-        subprocess.run(['python3',str(ROOT/'scripts/b6_character_example.py'),str(cls.seed)],check=True,capture_output=True)
+        subprocess.run(['python3',str(ROOT/'styles/b6-dynamic-meme/scripts/b6_character_example.py'),str(cls.seed)],check=True,capture_output=True)
     def setUp(self):
         self.base=Path(self.tmp.name)/self.id().split('.')[-1]
         shutil.copytree(self.seed,self.base)
@@ -58,7 +58,7 @@ class AssetRoles(unittest.TestCase):
         self.assertEqual(report['purpose'],'diagnostic');self.assertTrue(report['technical_fixture']);self.assertFalse(report['delivery_ready'])
         frame=Image.open(self.base/'outputs/diagnostic/frame-0000.png');self.assertEqual(frame.getpixel((0,0)),(57,47,47))
     def test_renamed_reference_bytes_are_rejected_as_story_inputs(self):
-        p=self.new_content();dest=self.base/'art/not-a-reference.bin';shutil.copyfile(ROOT/'assets/b6/reference/eiffel-portrait-v44.mp4',dest)
+        p=self.new_content();dest=self.base/'art/not-a-reference.bin';shutil.copyfile(ROOT/'styles/b6-dynamic-meme/assets/b6/reference/eiffel-portrait-v44.mp4',dest)
         p['inputs'].append('art/not-a-reference.bin');self.save_project(p)
         with self.assertRaisesRegex(ValueError,'Protected B6.*not-a-reference.bin'):runtime.load(self.base,'16:9')
     def test_changed_fixture_code_and_removed_flags_do_not_release_its_old_paint(self):
@@ -90,7 +90,7 @@ class AssetRoles(unittest.TestCase):
     def test_external_reference_and_pillow_media_cannot_hide_behind_extensions(self):
         self.new_content()
         outside=Path(self.tmp.name)/'outside-media';outside.mkdir(exist_ok=True)
-        source=ROOT/'assets/b6/paint/paris-panorama.png'
+        source=ROOT/'styles/b6-dynamic-meme/assets/b6/paint/paris-panorama.png'
         cases=[]
         for name in ('copied.jpeg','copied.webp','copied-without-extension','copied.asset'):
             target=outside/name;shutil.copyfile(source,target);cases.append(target)
@@ -121,7 +121,7 @@ class AssetRoles(unittest.TestCase):
         self.assertFalse((self.base/'outputs/outside-audio').exists())
     def test_project_local_readwrite_handle_still_checks_protected_content(self):
         self.new_content()
-        shutil.copyfile(ROOT/'assets/b6/paint/paris-panorama.png',self.base/'art/copied.asset')
+        shutil.copyfile(ROOT/'styles/b6-dynamic-meme/assets/b6/paint/paris-panorama.png',self.base/'art/copied.asset')
         (self.base/'scene.py').write_text("from PIL import Image\ndef frame(t,c):\n    with open(c.base/'art/copied.asset','r+b') as stream:\n        im=Image.open(stream).convert('RGBA').resize((1280,720))\n    return c.puppet_runtime.render_scene((1280,720),actors=[],background=im,frame_index=round(t*30))\n")
         r=self.call('frames','--trusted-code','--seconds',str(1/30),'--output','outputs/readwrite')
         self.assertNotEqual(r.returncode,0);self.assertIn('Protected B6 reference/example/test media',r.stderr)
@@ -184,7 +184,7 @@ def frame(t,c):
             subprocess.run([sys.executable,'-c','pass'],check=True)
     def test_media_inventory_covers_all_bundled_b6_media(self):
         helper=runtime.asset_roles()
-        for file in (ROOT/'assets/b6').rglob('*'):
+        for file in (ROOT/'styles/b6-dynamic-meme/assets/b6').rglob('*'):
             if file.is_file() and file.suffix.lower() in {'.png','.jpg','.jpeg','.webp','.gif','.mp4','.m4a','.wav','.mp3'}:
                 self.assertIn(hashlib.sha256(file.read_bytes()).hexdigest(),helper.PROTECTED_MEDIA,str(file))
     def test_new_story_cannot_call_the_whole_old_performance(self):

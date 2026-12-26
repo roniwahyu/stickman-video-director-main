@@ -12,11 +12,11 @@ Paper stop-motion look with a prompt preflight check before generation.
 
 ## Read first
 
-- [references/a10-paper-stop-motion.md](../../references/a10-paper-stop-motion.md)
+- [styles/a10-paper-stop-motion/references/a10-paper-stop-motion.md](references/a10-paper-stop-motion.md)
 
 ## Style references
 
-- [references/a10-character.txt](../../references/a10-character.txt)
+- [styles/a10-paper-stop-motion/references/a10-character.txt](references/a10-character.txt)
 
 ## Shared pack: Core guidance (both engines) (`core`)
 
@@ -62,7 +62,7 @@ Paper stop-motion look with a prompt preflight check before generation.
 
 ## Scripts
 
-- [scripts/a10-prompt-preflight.py](../../scripts/a10-prompt-preflight.py)
+- [styles/a10-paper-stop-motion/scripts/a10-prompt-preflight.py](scripts/a10-prompt-preflight.py)
 
 ## Resolve
 

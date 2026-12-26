@@ -7,14 +7,14 @@
 - Engine: B · Code Engine
 - Aliases: Greek Mythology
 - Module: `styles/b8-greek-mythology/`
-- Entry reference: [references/b8-greek-mythology.md](../../references/b8-greek-mythology.md)
+- Entry reference: [styles/b8-greek-mythology/references/b8-greek-mythology.md](./references/b8-greek-mythology.md)
 - Preview image: [assets/style-previews/b8.jpg](../../assets/style-previews/b8.jpg)
 - Shared packs: `core`, `b-runtime`, `b6-b8-stage` (stage engine shared with B6)
 
 ## Visual identity
 
 - Code-layered animation, not video generation: independent character, scene and prop assets, choreographed by code. Pushing and pulling one finished image as a whole does not count as layering.
-- Landscape baseline is the bundled Midas R3 v1 20-second test film; portrait baseline is Midas V5 plus its opening, full-body and arm-direction boards. Baseline source-film fingerprint is recorded in `assets/b8/approved-midas-r3-v1/reference-manifest.json`.
+- Landscape baseline is the bundled Midas R3 v1 20-second test film; portrait baseline is Midas V5 plus its opening, full-body and arm-direction boards. Baseline source-film fingerprint is recorded in `styles/b8-greek-mythology/assets/b8/approved-midas-r3-v1/reference-manifest.json`.
 - Drawing grammar: dark-brown contours with similar line weight and detail density, grouped shading, cel colour blocks with painterly texture, directional light, simplified thin-line limbs, compact rounded hands, narrow wrists; face and hands sit at the same level of realism.
 - Environments are layered into foreground, middle ground and background, materials have texture, and subject and environment stay clearly separated. A uniform gold filter over the whole film may not replace texture.
 - Backgrounds may be soft but must not fade into low-contrast grey fog, and must not be so saturated that they overpower the characters.
@@ -37,7 +37,7 @@
 
 ## Typography and captions
 
-- Captions are restrained and semantic, produced with `scripts/b8_captions.py`; single-line, aligned to actual speech, semantically complete.
+- Captions are restrained and semantic, produced with `styles/b8-greek-mythology/scripts/b8_captions.py`; single-line, aligned to actual speech, semantically complete.
 - Reuse the confirmed project's font, size, position and emphasis. Where no caption style is confirmed, record a restrained, readable candidate set for the actual ratio, available fonts and safe area and confirm it in the sample.
 - Noto Sans is bundled by default and covers only its actual glyphs; validation parses the real font cmap, and missing glyphs require switching to a verified font that can legally ship with the project.
 - Check reading time, line breaks and absence of missing, duplicated or out-of-order text in both the sidecar and the encoded picture.
@@ -47,7 +47,7 @@
 
 - Draw accurate poses first, then choreograph animation. The action unit is the completely drawn palm–wrist–forearm or the complete character holding the object; code then applies limited translation/rotation of the whole cel, front/back occlusion, pose or expression replacement, prop states and local material changes.
 - Whole-cel checks: completely drawn cels, prop states, local materials and the camera are the actual execution objects. IK, code-stretched arms and joint-by-joint assembly are not the default; missing poses are drawn, or the action is designed as contact close-up → result → character reaction.
-- Six-beat cinema presentation structure (stage engine, `scripts/b8_cinema_presentation_engine.py`), with zero scissor-leg horizontal stick walking. Across a `20–30s` sequence at an average shot length of roughly `1.8s–2.4s`, cutting on half-sentences, alternate six benchmark shot types:
+- Six-beat cinema presentation structure (stage engine, `styles/b8-greek-mythology/scripts/b8_cinema_presentation_engine.py`), with zero scissor-leg horizontal stick walking. Across a `20–30s` sequence at an average shot length of roughly `1.8s–2.4s`, cutting on half-sentences, alternate six benchmark shot types:
   1. World-before-faces opener (`0–3s`): parting clouds, map or architecture revealing the key landmark, with no walking dolls.
   2. Tip-registered macro hand plus prop contact inserts (`25%–32%` of shots, no body), anchored at the measured prop contact tip so the reach lands with `0.0px` gap.
   3. Tight chest-up or waist-up close-ups (`35%–42%` of shots, no floor or legs), filling `60%–75%` of height, anchored flush below the frame bottom or behind a foreground balustrade, never exposing a flat horizontal bust cut edge.
@@ -104,19 +104,19 @@
 - Stage-engine stage sizes: `2K` at `2752×1536` for 16:9 and `1536×2752` for 9:16, so `2.1x–2.25x` push-ins stay native crisp with no upscaling blur. Sprites are generated at `1K` with `--cutout`.
 - The cross-platform stage engine choreographs at `60fps`. The frame rate of the project-local `b8/` layered runtime is not specified in this style's references.
 - `node scripts/autopilot.mjs demo --style B8 --output ...` re-renders the approved 20-second Midas from the bundled assets, reusing the original complete sound at 1x. It is a sample reproduction and cannot serve as evidence that a new story, multiple characters or portrait have been accepted.
-- Evidence and QA: `node scripts/check-b8-evidence.mjs --manifest <evidence-manifest.json> --qa <qa.json>` and `node scripts/autopilot.mjs validate PROJECT --review REPORT` (read-only final check). Neither proves look, sound or that a new story reached sample quality.
+- Evidence and QA: `node styles/b8-greek-mythology/scripts/check-b8-evidence.mjs --manifest <evidence-manifest.json> --qa <qa.json>` and `node scripts/autopilot.mjs validate PROJECT --review REPORT` (read-only final check). Neither proves look, sound or that a new story reached sample quality.
 
 ## Files to read
 
 Style references (authoritative):
 
-- [references/b8-greek-mythology.md](../../references/b8-greek-mythology.md) — entry contract: scope, reference lock, video structure, per-shot ledger, layering, safeguards, whole-film acceptance.
-- [references/b8-approved-standard.md](../../references/b8-approved-standard.md) — approved default standard, baseline pack, sample-to-method table, shared-style/identity table, native ratio rules.
-- [references/b8-visual-quality-gates.md](../../references/b8-visual-quality-gates.md) — default per-shot checks and the exported `quality_review` records.
-- [references/b8-installed-workflow.md](../../references/b8-installed-workflow.md) — post-install workflow, entry points, dependencies, project data, independent sample reproduction.
-- [references/b8-local-delivery.md](../../references/b8-local-delivery.md) — standalone delivery export and receiving-environment continuation.
-- [references/b8-director-proposal-board.md](../../references/b8-director-proposal-board.md) — pre-production user confirmation gate, story rules and contact audit.
-- [references/b8-inspiration-source.md](../../references/b8-inspiration-source.md) — dated visual-inspiration attribution.
+- [styles/b8-greek-mythology/references/b8-greek-mythology.md](./references/b8-greek-mythology.md) — entry contract: scope, reference lock, video structure, per-shot ledger, layering, safeguards, whole-film acceptance.
+- [styles/b8-greek-mythology/references/b8-approved-standard.md](./references/b8-approved-standard.md) — approved default standard, baseline pack, sample-to-method table, shared-style/identity table, native ratio rules.
+- [styles/b8-greek-mythology/references/b8-visual-quality-gates.md](./references/b8-visual-quality-gates.md) — default per-shot checks and the exported `quality_review` records.
+- [styles/b8-greek-mythology/references/b8-installed-workflow.md](./references/b8-installed-workflow.md) — post-install workflow, entry points, dependencies, project data, independent sample reproduction.
+- [styles/b8-greek-mythology/references/b8-local-delivery.md](./references/b8-local-delivery.md) — standalone delivery export and receiving-environment continuation.
+- [styles/b8-greek-mythology/references/b8-director-proposal-board.md](./references/b8-director-proposal-board.md) — pre-production user confirmation gate, story rules and contact audit.
+- [styles/b8-greek-mythology/references/b8-inspiration-source.md](./references/b8-inspiration-source.md) — dated visual-inspiration attribution.
 - [references/b6-b8-cross-platform-production.md](../../references/b6-b8-cross-platform-production.md) — shared stage engine: model/prompt selection, sprite hygiene, B8 six-beat structure and pantheon purity gate.
 
 Shared packs: `core`, `b-runtime` (autopilot runtime, sound system, production QA, B audio library, delivery completeness, music sourcing) and `b6-b8-stage` (`scripts/b6_b8_youtube_stage_engine.py`, `scripts/b6_b8_plate_compositor.py`).
