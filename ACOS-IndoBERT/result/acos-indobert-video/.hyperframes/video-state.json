@@ -766,13 +766,14 @@
   },
   "renders": {
     "latest": {
-      "id": "403b19ed-8680-451e-9be8-17680b545990",
-      "completedAt": 1798439311168,
-      "output": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\renders\\scene-01.mp4",
+      "id": "680917d1-d75e-4e77-9120-03b5f0b78157",
+      "completedAt": 1798442016127,
+      "output": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\renders\\scene-08.mp4",
       "status": "completed",
-      "revision": "24f7f237-9ca9-4460-aa5c-45ded9d54ee4"
+      "revision": "92c19844-8b7b-44ad-8759-571e93211bb9"
     },
     "retainedRevisions": [
+      "92c19844-8b7b-44ad-8759-571e93211bb9",
       "24f7f237-9ca9-4460-aa5c-45ded9d54ee4"
     ]
   },
