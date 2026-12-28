@@ -22,6 +22,7 @@ autopilot-work/
 /tmp/
 /output/
 /renders/
+.thumbnails/
 
 # README showcase demos (outside skill design references)
 assets/readme/*.mp4
