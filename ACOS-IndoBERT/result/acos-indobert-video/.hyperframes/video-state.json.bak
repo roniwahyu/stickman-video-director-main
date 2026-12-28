@@ -360,16 +360,12 @@
     ]
   },
   "snapshots": {
-    "latest": {
-      "revision": "55da2ff8-4b9d-493e-b465-62b73f0f48f6",
-      "id": "c7c7af9c-e335-4acf-9456-206328de74f6-6"
-    },
+    "latest": null,
     "revisions": {
       "f41221a8-820d-4611-84da-303d5214f948": [
         {
           "scope": "full",
           "id": "d2e7e72b-2d12-4b81-b8c0-5bb56dd8a471-0",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\705d9112-64de-4a1a-923f-791a2869402e\\frame-00-at-36s.png",
           "time": 36,
           "metadata": {
             "width": 1920,
@@ -384,12 +380,13 @@
           "revision": "f41221a8-820d-4611-84da-303d5214f948",
           "inputFingerprint": "e929ccdb0a434abc30c11b875253a243bb2314d8873a2ddc9f468e2aa6adb99b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "d2e7e72b-2d12-4b81-b8c0-5bb56dd8a471-1",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\705d9112-64de-4a1a-923f-791a2869402e\\frame-01-at-110s.png",
           "time": 110,
           "metadata": {
             "width": 1920,
@@ -404,12 +401,13 @@
           "revision": "f41221a8-820d-4611-84da-303d5214f948",
           "inputFingerprint": "e929ccdb0a434abc30c11b875253a243bb2314d8873a2ddc9f468e2aa6adb99b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "d2e7e72b-2d12-4b81-b8c0-5bb56dd8a471-2",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\705d9112-64de-4a1a-923f-791a2869402e\\frame-02-at-195s.png",
           "time": 195,
           "metadata": {
             "width": 1920,
@@ -424,12 +422,13 @@
           "revision": "f41221a8-820d-4611-84da-303d5214f948",
           "inputFingerprint": "e929ccdb0a434abc30c11b875253a243bb2314d8873a2ddc9f468e2aa6adb99b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "d2e7e72b-2d12-4b81-b8c0-5bb56dd8a471-3",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\705d9112-64de-4a1a-923f-791a2869402e\\frame-03-at-295s.png",
           "time": 295,
           "metadata": {
             "width": 1920,
@@ -444,12 +443,13 @@
           "revision": "f41221a8-820d-4611-84da-303d5214f948",
           "inputFingerprint": "e929ccdb0a434abc30c11b875253a243bb2314d8873a2ddc9f468e2aa6adb99b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "d2e7e72b-2d12-4b81-b8c0-5bb56dd8a471-4",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\705d9112-64de-4a1a-923f-791a2869402e\\frame-04-at-390s.png",
           "time": 390,
           "metadata": {
             "width": 1920,
@@ -464,12 +464,13 @@
           "revision": "f41221a8-820d-4611-84da-303d5214f948",
           "inputFingerprint": "e929ccdb0a434abc30c11b875253a243bb2314d8873a2ddc9f468e2aa6adb99b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "d2e7e72b-2d12-4b81-b8c0-5bb56dd8a471-5",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\705d9112-64de-4a1a-923f-791a2869402e\\frame-05-at-485s.png",
           "time": 485,
           "metadata": {
             "width": 1920,
@@ -484,12 +485,13 @@
           "revision": "f41221a8-820d-4611-84da-303d5214f948",
           "inputFingerprint": "e929ccdb0a434abc30c11b875253a243bb2314d8873a2ddc9f468e2aa6adb99b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "d2e7e72b-2d12-4b81-b8c0-5bb56dd8a471-6",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\705d9112-64de-4a1a-923f-791a2869402e\\frame-06-at-545s.png",
           "time": 545,
           "metadata": {
             "width": 1920,
@@ -504,12 +506,13 @@
           "revision": "f41221a8-820d-4611-84da-303d5214f948",
           "inputFingerprint": "e929ccdb0a434abc30c11b875253a243bb2314d8873a2ddc9f468e2aa6adb99b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "d2e7e72b-2d12-4b81-b8c0-5bb56dd8a471-7",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\705d9112-64de-4a1a-923f-791a2869402e\\frame-07-at-635s.png",
           "time": 635,
           "metadata": {
             "width": 1920,
@@ -524,12 +527,13 @@
           "revision": "f41221a8-820d-4611-84da-303d5214f948",
           "inputFingerprint": "e929ccdb0a434abc30c11b875253a243bb2314d8873a2ddc9f468e2aa6adb99b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "d2e7e72b-2d12-4b81-b8c0-5bb56dd8a471-8",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\705d9112-64de-4a1a-923f-791a2869402e\\frame-08-at-662.35s.png",
           "time": 662.35,
           "metadata": {
             "width": 1920,
@@ -544,14 +548,15 @@
           "revision": "f41221a8-820d-4611-84da-303d5214f948",
           "inputFingerprint": "e929ccdb0a434abc30c11b875253a243bb2314d8873a2ddc9f468e2aa6adb99b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         }
       ],
       "55da2ff8-4b9d-493e-b465-62b73f0f48f6": [
         {
           "scope": "full",
           "id": "c7c7af9c-e335-4acf-9456-206328de74f6-0",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\1fb73aa9-e7c1-4743-957d-135240f04a1f\\frame-00-at-15s.png",
           "time": 15,
           "metadata": {
             "width": 1920,
@@ -566,12 +571,13 @@
           "revision": "55da2ff8-4b9d-493e-b465-62b73f0f48f6",
           "inputFingerprint": "327c46bd3e18b41179abe734f1934a6ae3979ad3ea3af350498a8e03c5405722",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "c7c7af9c-e335-4acf-9456-206328de74f6-1",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\1fb73aa9-e7c1-4743-957d-135240f04a1f\\frame-01-at-110s.png",
           "time": 110,
           "metadata": {
             "width": 1920,
@@ -586,12 +592,13 @@
           "revision": "55da2ff8-4b9d-493e-b465-62b73f0f48f6",
           "inputFingerprint": "327c46bd3e18b41179abe734f1934a6ae3979ad3ea3af350498a8e03c5405722",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "c7c7af9c-e335-4acf-9456-206328de74f6-2",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\1fb73aa9-e7c1-4743-957d-135240f04a1f\\frame-02-at-330s.png",
           "time": 330,
           "metadata": {
             "width": 1920,
@@ -606,12 +613,13 @@
           "revision": "55da2ff8-4b9d-493e-b465-62b73f0f48f6",
           "inputFingerprint": "327c46bd3e18b41179abe734f1934a6ae3979ad3ea3af350498a8e03c5405722",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "c7c7af9c-e335-4acf-9456-206328de74f6-3",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\1fb73aa9-e7c1-4743-957d-135240f04a1f\\frame-03-at-455s.png",
           "time": 455,
           "metadata": {
             "width": 1920,
@@ -626,12 +634,13 @@
           "revision": "55da2ff8-4b9d-493e-b465-62b73f0f48f6",
           "inputFingerprint": "327c46bd3e18b41179abe734f1934a6ae3979ad3ea3af350498a8e03c5405722",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "c7c7af9c-e335-4acf-9456-206328de74f6-4",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\1fb73aa9-e7c1-4743-957d-135240f04a1f\\frame-04-at-565s.png",
           "time": 565,
           "metadata": {
             "width": 1920,
@@ -646,12 +655,13 @@
           "revision": "55da2ff8-4b9d-493e-b465-62b73f0f48f6",
           "inputFingerprint": "327c46bd3e18b41179abe734f1934a6ae3979ad3ea3af350498a8e03c5405722",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "c7c7af9c-e335-4acf-9456-206328de74f6-5",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\1fb73aa9-e7c1-4743-957d-135240f04a1f\\frame-05-at-635s.png",
           "time": 635,
           "metadata": {
             "width": 1920,
@@ -666,12 +676,13 @@
           "revision": "55da2ff8-4b9d-493e-b465-62b73f0f48f6",
           "inputFingerprint": "327c46bd3e18b41179abe734f1934a6ae3979ad3ea3af350498a8e03c5405722",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         },
         {
           "scope": "full",
           "id": "c7c7af9c-e335-4acf-9456-206328de74f6-6",
-          "image": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\.hyperframes\\artifacts\\snapshots\\1fb73aa9-e7c1-4743-957d-135240f04a1f\\frame-06-at-662.35s.png",
           "time": 662.35,
           "metadata": {
             "width": 1920,
@@ -686,10 +697,25 @@
           "revision": "55da2ff8-4b9d-493e-b465-62b73f0f48f6",
           "inputFingerprint": "327c46bd3e18b41179abe734f1934a6ae3979ad3ea3af350498a8e03c5405722",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "403b19ed-8680-451e-9be8-17680b545990"
         }
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "403b19ed-8680-451e-9be8-17680b545990",
+      "completedAt": 1798439311168,
+      "output": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\renders\\scene-01.mp4",
+      "status": "completed",
+      "revision": "24f7f237-9ca9-4460-aa5c-45ded9d54ee4"
+    },
+    "retainedRevisions": [
+      "24f7f237-9ca9-4460-aa5c-45ded9d54ee4"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
