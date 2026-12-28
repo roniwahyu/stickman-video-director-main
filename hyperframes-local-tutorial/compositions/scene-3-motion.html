@@ -1,0 +1,277 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f4f1ea;
+      font-family: "Inter", sans-serif;
+      color: #14171c;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #e3dfd6 1px, transparent 1px),
+        linear-gradient(to bottom, #e3dfd6 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+    .stage {
+      position: absolute;
+      inset: 0;
+      padding: 96px 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .step-num {
+      background: #2346e6;
+      color: #ffffff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 10px;
+    }
+    .step-label {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #4b5360;
+    }
+    .hero-title {
+      margin-top: 22px;
+      font-size: 84px;
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #14171c;
+    }
+    .motion-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+    .code-box {
+      background: #141821;
+      border: 2px solid #262d3d;
+      border-radius: 20px;
+      padding: 36px 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .code-head {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      color: #9aa5b8;
+      margin-bottom: 16px;
+    }
+    .code-pre {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      line-height: 1.55;
+      color: #e6edf7;
+      white-space: pre-wrap;
+    }
+    .formula-bar {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .stat-tile {
+      background: #1e2534;
+      border-radius: 14px;
+      padding: 18px 22px;
+    }
+    .stat-k {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      color: #9aa5b8;
+    }
+    .stat-v {
+      margin-top: 6px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 38px;
+      font-weight: 700;
+      color: #68d391;
+    }
+    .graph-card {
+      background: #ffffff;
+      border: 2px solid #dcd7cd;
+      border-radius: 20px;
+      padding: 32px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .graph-title {
+      font-size: 30px;
+      font-weight: 700;
+      color: #14171c;
+    }
+    .track-lane {
+      height: 108px;
+      background: #f4f1ea;
+      border-radius: 16px;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+    }
+    .mover-box {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      background: #2346e6;
+      color: #ffffff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .curve-stroke {
+      /* Revealed via horizontal clipPath synchronized with dot X */
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-3-motion" data-width="1920" data-height="1080">
+    <div class="grid-bg"></div>
+    <div class="stage">
+      <div id="s3-header" class="clip" data-start="0" data-duration="5" data-track-index="0">
+        <div class="header-inner">
+          <div class="tag-row">
+            <span class="step-num">03</span>
+            <span class="step-label">Motion Deterministik</span>
+          </div>
+          <h1 class="hero-title">Animasi Per-Frame: interpolate()</h1>
+        </div>
+      </div>
+
+      <div class="motion-grid">
+        <div id="s3-code" class="clip" data-start="0.2" data-duration="4.8" data-track-index="1">
+          <div class="code-box">
+            <div>
+              <div class="code-head">Gunakan hook Remotion, bukan CSS transition</div>
+              <pre class="code-pre">const frame = useCurrentFrame();
+const { fps } = useVideoConfig();
+
+const progress = interpolate(
+  frame,
+  [0, 3 * fps],
+  [0, 1],
+  { easing: Easing.bezier(0.16, 1, 0.3, 1) }
+);</pre>
+            </div>
+            <div class="formula-bar">
+              <div class="stat-tile">
+                <div class="stat-k">fps</div>
+                <div class="stat-v">30</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-k">easing</div>
+                <div class="stat-v" style="color: #5b7cfa">expo.out</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="s3-graph" class="clip" data-start="0.4" data-duration="4.6" data-track-index="2">
+          <div class="graph-card">
+            <div class="graph-title">Kurva Easing &amp; Target Motion</div>
+            <svg width="700" height="310" viewBox="0 0 700 310">
+              <line x1="50" y1="270" x2="650" y2="270" stroke="#cbd5e1" stroke-width="3" />
+              <line x1="50" y1="40" x2="50" y2="270" stroke="#cbd5e1" stroke-width="3" />
+              <path
+                id="s3-curve"
+                class="curve-stroke"
+                pathLength="100"
+                d="M 50 270 C 130 65, 250 55, 650 55"
+                fill="none"
+                stroke="#2346e6"
+                stroke-width="6"
+                stroke-linecap="round"
+              />
+              <g id="s3-dot-x">
+                <circle id="s3-dot" cx="50" cy="270" r="14" fill="#d9482b" />
+              </g>
+            </svg>
+            <div class="track-lane">
+              <div id="s3-mover" class="mover-box" data-layout-ignore>UI</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo(
+      "#s3-header .header-inner",
+      { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power4.out" },
+      0,
+    );
+
+    tl.fromTo(
+      "#s3-code .code-box",
+      { opacity: 0, y: 24 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" },
+      0.2,
+    );
+
+    tl.fromTo(
+      "#s3-graph .graph-card",
+      { opacity: 0, y: 24 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" },
+      0.4,
+    );
+
+    tl.fromTo(
+      "#s3-curve",
+      { clipPath: "inset(0 100% 0 0)" },
+      { clipPath: "inset(0 0% 0 0)", duration: 2.8, ease: "none" },
+      0.9,
+    );
+
+    tl.fromTo(
+      "#s3-dot-x",
+      { x: 0 },
+      { x: 600, duration: 2.8, ease: "none" },
+      0.9,
+    );
+
+    tl.fromTo(
+      "#s3-dot",
+      { y: 0 },
+      { y: -215, duration: 2.8, ease: "expo.out" },
+      0.9,
+    );
+
+    tl.fromTo(
+      "#s3-mover",
+      { x: 0, scale: 0.85 },
+      { x: 540, scale: 1.1, duration: 2.8, ease: "expo.out" },
+      0.9,
+    );
+
+    tl.to(
+      ["#s3-header .header-inner", "#s3-code .code-box", "#s3-graph .graph-card"],
+      { opacity: 0, duration: 0.2, ease: "power2.in" },
+      4.75,
+    );
+
+    window.__timelines["scene-3-motion"] = tl;
+  </script>
+</template>

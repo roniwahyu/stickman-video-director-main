@@ -1,0 +1,198 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #091018;
+      font-family: 'Montserrat', sans-serif;
+      color: #F8FAFC;
+    }
+    .s4-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 77, 90, 0.08) 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, rgba(255, 77, 90, 0.08) 1.5px, transparent 1.5px);
+      background-size: 72px 72px;
+    }
+    .s4-head {
+      position: absolute;
+      left: 96px;
+      right: 96px;
+      top: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .s4-pill {
+      background: rgba(255, 77, 90, 0.16);
+      border: 2px solid #FF4D5A;
+      border-radius: 999px;
+      padding: 10px 26px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #FF8A9E;
+    }
+    .s4-left {
+      position: absolute;
+      left: 96px;
+      top: 145px;
+      width: 820px;
+      height: 855px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s4-bug-card {
+      background: #111B27;
+      border: 2.5px solid #FF4D5A;
+      border-radius: 20px;
+      padding: 18px 24px;
+    }
+    .s4-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #FF8A9E;
+      background: #091018;
+      border-radius: 12px;
+      padding: 10px 16px;
+      margin-top: 8px;
+    }
+    .s4-right-comic {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3px solid #FF4D5A;
+      background: #0D1622;
+    }
+    .s4-vid-stage {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3.5px solid #FBBF24;
+      background: #091018;
+      z-index: 5;
+    }
+    .s4-vid-cap {
+      position: absolute;
+      right: 96px;
+      top: 660px;
+      width: 870px;
+      background: #111B27;
+      border: 2.5px solid #FBBF24;
+      border-radius: 20px;
+      padding: 24px 28px;
+      z-index: 5;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="scene-04"
+    data-start="0"
+    data-duration="104"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="s4-bg" class="clip" data-start="0" data-duration="104" data-track-index="0" style="position:absolute;inset:0;">
+      <div class="s4-grid" data-layout-ignore></div>
+
+      <div id="s4-head" class="s4-head">
+        <div class="s4-pill">AUDIT FORENSIK KODE HULU</div>
+        <div class="s4-pill" style="border-color:#FBBF24;color:#FBBF24;background:rgba(251,191,36,0.14);">EXTRACT-CLASSIFY-ACOS (2021)</div>
+      </div>
+
+      <div class="s4-left">
+        <div id="s4-title" style="font-family:'Oswald',sans-serif;font-size:60px;font-weight:700;line-height:1.02;">
+          JEBAKAN SENYAP YANG <span style="color:#FF4D5A;">MENGACAK MODEL</span>
+        </div>
+
+        <div id="s4-bug-1" class="s4-bug-card">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FF4D5A;">CACAT 1 · PREFIX PARAMETER</div>
+          <div class="s4-code">start_prefix = &quot;bert.&quot;  // GAGAL COCOK!</div>
+          <div style="font-size:28px;font-weight:700;color:#FFFFFF;margin-top:8px;">
+            199/199 tensor bobot IndoBERT diacak ulang dari nol!
+          </div>
+        </div>
+
+        <div id="s4-bug-2" class="s4-bug-card" style="border-color:#FBBF24;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FBBF24;">CACAT 2 · TOKENIZER &amp; KATEGORI LAMA</div>
+          <div style="font-size:28px;font-weight:700;color:#FFFFFF;margin-top:8px;">
+            &gt; 4.200 kata jadi [UNK] &amp; kategori terkunci Restoran/Laptop.
+          </div>
+        </div>
+
+        <div id="s4-bug-3" class="s4-bug-card" style="border-color:#38BDF8;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#7DD3FC;">CACAT 3 · PARSER EVALUATOR</div>
+          <div style="font-size:28px;font-weight:700;color:#FFFFFF;margin-top:8px;">
+            Pemisah koma pada read_pair_gold() memicu penalti palsu -1,69 F1!
+          </div>
+        </div>
+      </div>
+
+      <div id="s4-comic-5" class="s4-right-comic" data-layout-ignore>
+        <img id="s4-comic-5-img" src="assets/images/Membedah_Keluhan_Tersembunyi_Bank_Digital_5.jpg" alt="Komik Halaman 5" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+
+      <div id="s4-vid-cap" class="s4-vid-cap">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FBBF24;">
+          TEMUAN AUDIT KODE
+        </div>
+        <div style="font-size:30px;font-weight:700;color:#FFFFFF;margin-top:6px;">
+          Pelatihan berjalan tanpa error, tetapi otak bahasa IndoBERT kosong!
+        </div>
+      </div>
+    </div>
+
+    <div id="s4-vid-stage" class="s4-vid-stage" data-layout-ignore>
+      <video
+        id="s4-ai-vid"
+        class="clip"
+        src="assets/video/Dungeon_Ulasan_Perbankan.mp4"
+        muted
+        playsinline
+        data-start="46"
+        data-duration="28"
+        data-media-start="186"
+        data-hf-media-start-basis="local"
+        data-track-index="1"
+        style="width:100%;height:100%;object-fit:cover;display:block;"
+      ></video>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      gsap.set(["#s4-vid-stage"], { opacity: 0 });
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#s4-title", { opacity: 1, y: 0 }, { opacity: 1, y: 0, duration: 0.4 }, 0);
+      tl.fromTo("#s4-bug-1", { opacity: 0, x: -35 }, { opacity: 1, x: 0, duration: 0.65, ease: "back.out(1.4)" }, 14.0);
+      tl.fromTo("#s4-bug-2", { opacity: 0, x: -35 }, { opacity: 1, x: 0, duration: 0.65, ease: "back.out(1.4)" }, 48.0);
+      tl.fromTo("#s4-bug-3", { opacity: 0, x: -35 }, { opacity: 1, x: 0, duration: 0.65, ease: "back.out(1.4)" }, 76.0);
+
+      tl.fromTo("#s4-comic-5-img", { scale: 1.0 }, { scale: 1.05, duration: 45, ease: "none" }, 0);
+      tl.fromTo("#s4-vid-cap", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 2.0);
+
+      tl.to("#s4-comic-5", { opacity: 0, duration: 0.5 }, 45.5);
+      tl.fromTo("#s4-vid-stage", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 46.0);
+
+      tl.to("#s4-vid-stage", { opacity: 0, duration: 0.5 }, 74.0);
+      tl.to("#s4-comic-5", { opacity: 1, duration: 0.6 }, 74.5);
+
+      window.__timelines["scene-04"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

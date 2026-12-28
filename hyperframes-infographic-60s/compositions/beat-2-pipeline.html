@@ -1,0 +1,211 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #080D12;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #14222D 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, #14222D 1.5px, transparent 1.5px);
+      background-size: 72px 72px;
+    }
+    .b2-header {
+      position: absolute;
+      left: 100px;
+      right: 100px;
+      top: 86px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .b2-pill {
+      background: #FF3456;
+      border: 3px solid #FF8A9E;
+      border-radius: 999px;
+      padding: 14px 32px;
+      color: #FFFFFF;
+      font-size: 32px;
+      font-weight: 800;
+    }
+    .b2-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 84px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .b2-terminal {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 235px;
+      height: 195px;
+      background: rgba(14, 23, 32, 0.95);
+      border: 3px solid #FF3456;
+      border-radius: 24px;
+      padding: 28px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 20px 55px rgba(255, 52, 86, 0.25);
+    }
+    .b2-cards {
+      position: absolute;
+      left: 100px;
+      right: 100px;
+      top: 565px;
+      display: flex;
+      gap: 36px;
+    }
+    .b2-card {
+      flex: 1;
+      background: rgba(16, 26, 36, 0.95);
+      border-radius: 24px;
+      padding: 32px 34px;
+    }
+    .b2-card-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .b2-card-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 64px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .b2-card-metric {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+    .b2-track {
+      height: 18px;
+      border-radius: 999px;
+      background: #0B131B;
+      border: 1.5px solid #263B4D;
+      overflow: hidden;
+    }
+    .b2-bar {
+      height: 100%;
+      width: 100%;
+      transform-origin: left center;
+      border-radius: 999px;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="beat-2"
+    data-start="0"
+    data-duration="10"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="b2-scene" class="clip" data-start="0" data-duration="10" data-track-index="0" style="position:absolute;inset:0;">
+      <div class="grid-bg" data-layout-ignore></div>
+
+      <svg width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;inset:0;pointer-events:none;" data-layout-ignore>
+        <path id="b2-line-1" d="M 960 430 L 960 500 L 360 500 L 360 565" fill="none" stroke="#FF3456" stroke-width="5" stroke-dasharray="760" stroke-dashoffset="760" />
+        <path id="b2-line-2" d="M 960 430 L 960 565" fill="none" stroke="#4299FF" stroke-width="5" stroke-dasharray="160" stroke-dashoffset="160" />
+        <path id="b2-line-3" d="M 960 430 L 960 500 L 1560 500 L 1560 565" fill="none" stroke="#B8FF28" stroke-width="5" stroke-dasharray="760" stroke-dashoffset="760" />
+        <circle id="b2-pkt-1" cx="960" cy="500" r="10" fill="#FF3456" stroke="#FFFFFF" stroke-width="3" />
+        <circle id="b2-pkt-2" cx="960" cy="435" r="10" fill="#4299FF" stroke="#FFFFFF" stroke-width="3" />
+        <circle id="b2-pkt-3" cx="960" cy="500" r="10" fill="#B8FF28" stroke="#FFFFFF" stroke-width="3" />
+      </svg>
+
+      <div id="b2-header" class="b2-header">
+        <div style="display:flex;align-items:center;gap:16px;">
+          <div class="b2-pill">1 PROMPT -&gt; 3 SKILLS</div>
+          <div style="display:flex;align-items:center;gap:12px;background:rgba(16,26,36,0.94);border:2.5px solid #4299FF;border-radius:999px;padding:8px 22px 8px 10px;">
+            <div style="width:46px;height:46px;border-radius:12px;background:#FFFFFF;padding:5px;display:flex;align-items:center;justify-content:center;" data-layout-ignore>
+              <img src="assets/antigravity-logo.png" alt="Antigravity Logo" style="width:100%;height:100%;object-fit:contain;" />
+            </div>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#7CC4FF;">ANTIGRAVITY LOKAL</span>
+          </div>
+        </div>
+        <div class="b2-title">MULTI-SKILL <span style="color:#B8FF28;">PIPELINE</span></div>
+      </div>
+
+      <div id="b2-term" class="b2-terminal">
+        <div style="max-width:1320px;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FF8A9E;margin-bottom:10px;">USER PROMPT + INFOGRAPHIC.JPG</div>
+          <div style="font-size:38px;font-weight:700;color:#FFFFFF;">&ldquo;Animasikan infografis ini 60 detik, excited motion graphics, rame!&rdquo;</div>
+        </div>
+        <div id="b2-run-btn" style="background:#B8FF28;color:#080D12;border-radius:18px;padding:22px 34px;font-family:'Oswald',sans-serif;font-size:44px;font-weight:700;">ACTIVE!</div>
+      </div>
+
+      <div class="b2-cards">
+        <div id="b2-c1" class="b2-card" style="border:3px solid #FF3456;">
+          <div class="b2-card-tag" style="color:#FF8A9E;">STEP 01 // PARSE</div>
+          <div class="b2-card-title">GEMINI VISION</div>
+          <div class="b2-card-metric" style="color:#FF3456;">14 LAYERS EXTRACTED</div>
+          <div class="b2-track"><div id="b2-bar-1" class="b2-bar" style="background:#FF3456;"></div></div>
+        </div>
+        <div id="b2-c2" class="b2-card" style="border:3px solid #4299FF;">
+          <div class="b2-card-tag" style="color:#7CC4FF;">STEP 02 // SPRINGS</div>
+          <div class="b2-card-title">REMOTION TSX</div>
+          <div class="b2-card-metric" style="color:#4299FF;">1,800 FRAMES @ 30FPS</div>
+          <div class="b2-track"><div id="b2-bar-2" class="b2-bar" style="background:#4299FF;"></div></div>
+        </div>
+        <div id="b2-c3" class="b2-card" style="border:3px solid #B8FF28;">
+          <div class="b2-card-tag" style="color:#2EE58B;">STEP 03 // GSAP</div>
+          <div class="b2-card-title">HYPERFRAMES</div>
+          <div class="b2-card-metric" style="color:#B8FF28;">6 SCENES SYNCHRONIZED</div>
+          <div class="b2-track"><div id="b2-bar-3" class="b2-bar" style="background:#B8FF28;"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#b2-header", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0);
+      tl.fromTo("#b2-term", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.4)" }, 0.25);
+      tl.fromTo("#b2-run-btn", { scale: 0.85 }, { scale: 1.12, duration: 0.4, ease: "back.out(2)" }, 1.1);
+      tl.to("#b2-run-btn", { scale: 1.0, duration: 0.35, ease: "power2.out" }, 1.55);
+
+      tl.fromTo("#b2-line-1", { strokeDashoffset: 760 }, { strokeDashoffset: 0, duration: 1.0, ease: "power2.out" }, 1.4);
+      tl.fromTo("#b2-line-2", { strokeDashoffset: 160 }, { strokeDashoffset: 0, duration: 0.6, ease: "power2.out" }, 1.55);
+      tl.fromTo("#b2-line-3", { strokeDashoffset: 760 }, { strokeDashoffset: 0, duration: 1.0, ease: "power2.out" }, 1.7);
+
+      tl.fromTo("#b2-c1", { opacity: 0, y: 55, scale: 0.88 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "back.out(1.5)" }, 2.1);
+      tl.fromTo("#b2-c2", { opacity: 0, y: 55, scale: 0.88 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "back.out(1.5)" }, 2.45);
+      tl.fromTo("#b2-c3", { opacity: 0, y: 55, scale: 0.88 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "back.out(1.5)" }, 2.8);
+
+      tl.fromTo("#b2-bar-1", { scaleX: 0.08 }, { scaleX: 1, duration: 2.2, ease: "power3.out" }, 2.6);
+      tl.fromTo("#b2-bar-2", { scaleX: 0.08 }, { scaleX: 1, duration: 2.2, ease: "power3.out" }, 2.95);
+      tl.fromTo("#b2-bar-3", { scaleX: 0.08 }, { scaleX: 1, duration: 2.2, ease: "power3.out" }, 3.3);
+
+      // Finite traveling packet pulses
+      tl.fromTo("#b2-pkt-1", { x: 0 }, { x: -600, duration: 1.5, ease: "power2.inOut" }, 2.4);
+      tl.fromTo("#b2-pkt-2", { y: 0 }, { y: 120, duration: 1.5, ease: "power2.inOut" }, 2.4);
+      tl.fromTo("#b2-pkt-3", { x: 0 }, { x: 600, duration: 1.5, ease: "power2.inOut" }, 2.4);
+
+      tl.fromTo("#b2-pkt-1", { x: 0 }, { x: -600, duration: 1.5, ease: "power2.inOut", immediateRender: false }, 5.2);
+      tl.fromTo("#b2-pkt-2", { y: 0 }, { y: 120, duration: 1.5, ease: "power2.inOut", immediateRender: false }, 5.2);
+      tl.fromTo("#b2-pkt-3", { x: 0 }, { x: 600, duration: 1.5, ease: "power2.inOut", immediateRender: false }, 5.2);
+
+      // Card hover energy wave
+      tl.to("#b2-c1", { y: -10, duration: 0.8, ease: "sine.inOut" }, 5.8);
+      tl.to("#b2-c1", { y: 0, duration: 0.8, ease: "sine.inOut" }, 6.6);
+      tl.to("#b2-c2", { y: -10, duration: 0.8, ease: "sine.inOut" }, 6.1);
+      tl.to("#b2-c2", { y: 0, duration: 0.8, ease: "sine.inOut" }, 6.9);
+      tl.to("#b2-c3", { y: -10, duration: 0.8, ease: "sine.inOut" }, 6.4);
+      tl.to("#b2-c3", { y: 0, duration: 0.8, ease: "sine.inOut" }, 7.2);
+
+      window.__timelines["beat-2"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

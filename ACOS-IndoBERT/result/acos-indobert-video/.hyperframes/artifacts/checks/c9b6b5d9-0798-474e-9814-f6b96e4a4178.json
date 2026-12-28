@@ -1,0 +1,262 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "info",
+        "message": "This HTML file has 9 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"global-progress\"> is a timeline element that contains nested <div id=\"global-progress-fill\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#global-progress",
+        "dataAttributes": {},
+        "sourceFile": "D:\\!!MYDOWNLOADS2026\\skills_stickman\\stickman-video-director-main\\ACOS-IndoBERT\\result\\acos-indobert-video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"global-progress\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "composition_unmounted",
+        "severity": "warning",
+        "message": "compositions/scene-01-hook.html is not mounted from index.html, so it is not in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-01-hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Mount it with data-composition-src, or delete it if unused."
+      },
+      {
+        "code": "composition_unmounted",
+        "severity": "warning",
+        "message": "compositions/scene-02-implicit.html is not mounted from index.html, so it is not in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-02-implicit.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Mount it with data-composition-src, or delete it if unused."
+      },
+      {
+        "code": "composition_unmounted",
+        "severity": "warning",
+        "message": "compositions/scene-03-corpus.html is not mounted from index.html, so it is not in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-03-corpus.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Mount it with data-composition-src, or delete it if unused."
+      },
+      {
+        "code": "composition_unmounted",
+        "severity": "warning",
+        "message": "compositions/scene-04-audit.html is not mounted from index.html, so it is not in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-04-audit.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Mount it with data-composition-src, or delete it if unused."
+      },
+      {
+        "code": "composition_unmounted",
+        "severity": "warning",
+        "message": "compositions/scene-05-gates.html is not mounted from index.html, so it is not in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-05-gates.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Mount it with data-composition-src, or delete it if unused."
+      },
+      {
+        "code": "composition_unmounted",
+        "severity": "warning",
+        "message": "compositions/scene-06-architecture.html is not mounted from index.html, so it is not in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-06-architecture.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Mount it with data-composition-src, or delete it if unused."
+      },
+      {
+        "code": "composition_unmounted",
+        "severity": "warning",
+        "message": "compositions/scene-07-results.html is not mounted from index.html, so it is not in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-07-results.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Mount it with data-composition-src, or delete it if unused."
+      },
+      {
+        "code": "composition_unmounted",
+        "severity": "warning",
+        "message": "compositions/scene-08-neutral-closing.html is not mounted from index.html, so it is not in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-08-neutral-closing.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Mount it with data-composition-src, or delete it if unused."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "check_deadline",
+        "severity": "error",
+        "message": "Check did not finish within its deadline (no progress for 120 s after Chrome was ready), while analyzing the samples (captureFrame). Seconds per phase: making video copies 0.0 (before the deadline), starting Chrome 7.0, loading the page 0.3, waiting for the page to be ready 0.3, checking samples 1.1, running the overlap pass 6.6, analyzing the samples 26534.1.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 0,
+    "samples": [],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": false,
+      "reason": "the check stopped before looking for faces under text"
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [],
+    "checked": 0,
+    "passed": 0
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "step": 0,
+    "samples": 0
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

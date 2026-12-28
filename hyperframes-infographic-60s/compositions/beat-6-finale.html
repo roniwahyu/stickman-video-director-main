@@ -1,0 +1,242 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #080D12;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #14222D 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, #14222D 1.5px, transparent 1.5px);
+      background-size: 72px 72px;
+    }
+    .b6-left {
+      position: absolute;
+      left: 105px;
+      top: 195px;
+      width: 960px;
+    }
+    .b6-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: #FF3456;
+      border: 3px solid #FF8A9E;
+      border-radius: 999px;
+      padding: 14px 34px;
+      color: #FFFFFF;
+      font-size: 32px;
+      font-weight: 800;
+      margin-bottom: 28px;
+      box-shadow: 0 0 30px rgba(255, 52, 86, 0.72);
+    }
+    .b6-title {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+    }
+    .b6-top {
+      font-size: 132px;
+      line-height: 0.96;
+    }
+    .b6-bottom {
+      font-size: 176px;
+      line-height: 0.92;
+      color: #B8FF28;
+      text-shadow: 0 16px 42px rgba(0, 0, 0, 0.8), 0 0 32px rgba(184, 255, 40, 0.35);
+    }
+    .b6-pip {
+      position: absolute;
+      left: 105px;
+      bottom: 72px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      background: rgba(14, 22, 30, 0.94);
+      border: 2.5px solid #4299FF;
+      border-radius: 18px;
+      padding: 12px 24px 12px 12px;
+    }
+    .b6-star {
+      position: absolute;
+      left: 1125px;
+      top: 270px;
+      width: 540px;
+      height: 540px;
+    }
+    .b6-hud-1 {
+      position: absolute;
+      left: 1095px;
+      top: 245px;
+      background: rgba(18, 28, 38, 0.94);
+      border: 2.5px solid #48647A;
+      border-radius: 18px;
+      padding: 14px 26px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 36px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .b6-hud-2 {
+      position: absolute;
+      left: 1515px;
+      top: 145px;
+      background: rgba(18, 28, 38, 0.94);
+      border: 2.5px solid #48647A;
+      border-radius: 18px;
+      padding: 18px 22px;
+      color: #C4D4E0;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .b6-hud-3 {
+      position: absolute;
+      left: 1595px;
+      top: 660px;
+      background: rgba(18, 28, 38, 0.94);
+      border: 2.5px solid #2EE58B;
+      border-radius: 18px;
+      padding: 18px 30px;
+      text-align: center;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="beat-6"
+    data-start="0"
+    data-duration="8"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="b6-scene" class="clip" data-start="0" data-duration="8" data-track-index="0" style="position:absolute;inset:0;">
+      <div class="grid-bg" data-layout-ignore></div>
+
+      <svg width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;inset:0;pointer-events:none;" data-layout-ignore>
+        <circle id="b6-wave" cx="1395" cy="540" r="180" fill="none" stroke="#B8FF28" stroke-width="5" opacity="0.55" />
+        <path id="b6-w1" d="M 1190 325 L 1190 420 L 1265 460" fill="none" stroke="#B8FF28" stroke-width="3.5" stroke-dasharray="220" stroke-dashoffset="220" />
+        <path id="b6-w2" d="M 1640 205 L 1490 205 L 1435 280" fill="none" stroke="#B8FF28" stroke-width="3.5" stroke-dasharray="260" stroke-dashoffset="260" />
+        <path id="b6-w3" d="M 1690 770 L 1690 845 L 1470 845 L 1410 740" fill="none" stroke="#B8FF28" stroke-width="3.5" stroke-dasharray="360" stroke-dashoffset="360" />
+      </svg>
+
+      <div id="b6-left" class="b6-left" data-layout-allow-overlap>
+        <div id="b6-pill" class="b6-pill">
+          <svg width="28" height="34" viewBox="0 0 24 30" data-layout-ignore>
+            <path d="M13 1L2 16h8l-2 13 14-16h-8z" fill="#FFFFFF" />
+          </svg>
+          <span>1 PROMPT JADI VIDEO</span>
+        </div>
+        <div id="b6-title" class="b6-title">
+          <div class="b6-top"><span style="color:#FFFFFF;">GEMINI + </span><span style="color:#B8FF28;">SKILLS</span></div>
+          <div class="b6-bottom">AUTO PRO!</div>
+        </div>
+        <div id="b6-cta" style="margin-top:42px;display:flex;gap:18px;align-items:center;">
+          <div style="background:#B8FF28;color:#080D12;border-radius:16px;padding:16px 30px;font-size:30px;font-weight:800;">60s HYPERFRAMES EDITION</div>
+          <div style="background:rgba(18,28,38,0.94);border:2.5px solid #2EE58B;border-radius:16px;padding:16px 26px;font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FFFFFF;">ALL SYSTEMS PASS</div>
+        </div>
+      </div>
+
+      <div id="b6-star" class="b6-star" data-layout-ignore>
+        <svg width="540" height="540" viewBox="0 0 600 600" style="overflow:visible;">
+          <defs>
+            <clipPath id="hf6-star-clip">
+              <path d="M 300 56 C 324 220, 380 276, 544 300 C 380 324, 324 380, 300 544 C 276 380, 220 324, 56 300 C 220 276, 276 220, 300 56 Z" />
+            </clipPath>
+            <radialGradient id="hf6-coral" cx="50%" cy="16%" r="54%"><stop offset="0%" stop-color="#FF4F5A" stop-opacity="1"/><stop offset="70%" stop-color="#FF525A" stop-opacity="0.45"/><stop offset="100%" stop-color="#FF525A" stop-opacity="0"/></radialGradient>
+            <radialGradient id="hf6-gold" cx="15%" cy="50%" r="52%"><stop offset="0%" stop-color="#FFC22B" stop-opacity="1"/><stop offset="65%" stop-color="#FFB020" stop-opacity="0.55"/><stop offset="100%" stop-color="#FFC22B" stop-opacity="0"/></radialGradient>
+            <radialGradient id="hf6-blue" cx="85%" cy="50%" r="54%"><stop offset="0%" stop-color="#3B93FF" stop-opacity="1"/><stop offset="65%" stop-color="#4299FF" stop-opacity="0.65"/><stop offset="100%" stop-color="#4299FF" stop-opacity="0"/></radialGradient>
+            <radialGradient id="hf6-mint" cx="50%" cy="86%" r="54%"><stop offset="0%" stop-color="#2EE58B" stop-opacity="1"/><stop offset="65%" stop-color="#22D47E" stop-opacity="0.6"/><stop offset="100%" stop-color="#2EE58B" stop-opacity="0"/></radialGradient>
+          </defs>
+          <g id="b6-ring" style="transform-origin:300px 300px;">
+            <ellipse cx="300" cy="300" rx="255" ry="112" fill="none" stroke="#B8FF28" stroke-width="7" stroke-dasharray="340 180 90 120" stroke-linecap="round" />
+          </g>
+          <g clip-path="url(#hf6-star-clip)">
+            <rect x="40" y="40" width="520" height="520" fill="#4D7CFE" />
+            <rect x="40" y="40" width="520" height="520" fill="url(#hf6-blue)" />
+            <rect x="40" y="40" width="520" height="520" fill="url(#hf6-mint)" />
+            <rect x="40" y="40" width="520" height="520" fill="url(#hf6-gold)" />
+            <rect x="40" y="40" width="520" height="520" fill="url(#hf6-coral)" />
+          </g>
+        </svg>
+      </div>
+
+      <div id="b6-hud-1" class="b6-hud-1">0.25s</div>
+      <div id="b6-hud-2" class="b6-hud-2">
+        <div style="margin-bottom:8px;">EASING</div>
+        <svg width="205" height="118" viewBox="0 0 210 125" data-layout-ignore>
+          <line x1="15" y1="108" x2="195" y2="108" stroke="#364B5C" stroke-width="2" />
+          <line x1="15" y1="14" x2="15" y2="108" stroke="#364B5C" stroke-width="2" />
+          <path id="b6-curve" d="M 22 100 C 92 100, 96 22, 186 22" fill="none" stroke="#B8FF28" stroke-width="6" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260" />
+          <circle cx="22" cy="100" r="7" fill="#B8FF28" />
+          <circle cx="186" cy="22" r="7" fill="#B8FF28" />
+        </svg>
+      </div>
+      <div id="b6-hud-3" class="b6-hud-3">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:44px;font-weight:700;color:#FFFFFF;line-height:1;">6/6</div>
+        <div style="font-size:28px;font-weight:800;color:#B8FF28;margin-top:4px;">PASS</div>
+      </div>
+
+      <div id="b6-pip" class="b6-pip" style="gap:20px;background:transparent;border:none;padding:0;">
+        <div style="display:flex;align-items:center;gap:16px;background:rgba(14,22,30,0.94);border:2.5px solid #4299FF;border-radius:18px;padding:10px 20px 10px 10px;">
+          <div style="width:156px;height:88px;border-radius:10px;overflow:hidden;border:2px solid #B8FF28;">
+            <img src="assets/infographic.jpg" alt="Original Infographic" style="width:100%;height:100%;object-fit:cover;display:block;" />
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#7CC4FF;">SOURCE</div>
+            <div style="font-size:28px;font-weight:800;color:#FFFFFF;">60s VIDEO</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;background:rgba(14,22,30,0.94);border:2.5px solid #B8FF28;border-radius:18px;padding:12px 22px 12px 14px;">
+          <div style="width:58px;height:58px;border-radius:14px;background:#FFFFFF;padding:7px;display:flex;align-items:center;justify-content:center;" data-layout-ignore>
+            <img src="assets/antigravity-logo.png" alt="Antigravity Logo" style="width:100%;height:100%;object-fit:contain;" />
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#B8FF28;">LOCAL IN</div>
+            <div style="font-size:28px;font-weight:800;color:#FFFFFF;">ANTIGRAVITY</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#b6-pill", { opacity: 0, y: -28, rotation: -3.5, scale: 0.78 }, { opacity: 1, y: 0, rotation: -3.5, scale: 1, duration: 0.55, ease: "back.out(1.7)" }, 0);
+      tl.fromTo("#b6-title", { opacity: 0, x: -75, rotation: -4, scale: 0.82 }, { opacity: 1, x: 0, rotation: -4, scale: 1, duration: 0.65, ease: "back.out(1.5)" }, 0.2);
+      tl.fromTo("#b6-cta", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.75);
+
+      tl.fromTo("#b6-star", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.7, ease: "back.out(1.6)" }, 0.15);
+      tl.fromTo("#b6-ring", { rotation: 0 }, { rotation: 520, duration: 8, ease: "none", svgOrigin: "300 300" }, 0);
+
+      tl.fromTo("#b6-w1", { strokeDashoffset: 220 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.out" }, 0.7);
+      tl.fromTo("#b6-w2", { strokeDashoffset: 260 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.out" }, 0.85);
+      tl.fromTo("#b6-w3", { strokeDashoffset: 360 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.out" }, 1.0);
+
+      tl.fromTo("#b6-hud-1", { opacity: 0, scale: 0.75 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 0.85);
+      tl.fromTo("#b6-hud-2", { opacity: 0, scale: 0.75 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 1.05);
+      tl.fromTo("#b6-curve", { strokeDashoffset: 260 }, { strokeDashoffset: 0, duration: 1.0, ease: "power3.out" }, 1.25);
+      tl.fromTo("#b6-hud-3", { opacity: 0, scale: 0.75 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 1.25);
+
+      tl.fromTo("#b6-pip", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.65, ease: "back.out(1.5)" }, 1.65);
+
+      // Finite climax pulse waves
+      tl.fromTo("#b6-wave", { scale: 0.7, opacity: 0.65 }, { scale: 2.8, opacity: 0, duration: 2.0, ease: "power2.out", svgOrigin: "1395 540" }, 1.8);
+      tl.fromTo("#b6-wave", { scale: 0.7, opacity: 0.65 }, { scale: 2.8, opacity: 0, duration: 2.0, ease: "power2.out", immediateRender: false, svgOrigin: "1395 540" }, 4.6);
+
+      tl.to("#b6-star", { scale: 1.07, duration: 1.0, ease: "sine.inOut" }, 3.2);
+      tl.to("#b6-star", { scale: 1.0, duration: 1.0, ease: "sine.inOut" }, 4.2);
+      tl.to("#b6-star", { scale: 1.07, duration: 1.0, ease: "sine.inOut" }, 5.4);
+      tl.to("#b6-star", { scale: 1.0, duration: 1.0, ease: "sine.inOut" }, 6.4);
+
+      window.__timelines["beat-6"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

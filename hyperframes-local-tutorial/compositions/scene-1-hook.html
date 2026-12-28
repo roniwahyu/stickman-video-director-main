@@ -1,0 +1,251 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f4f1ea;
+      font-family: "Inter", sans-serif;
+      color: #14171c;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #e3dfd6 1px, transparent 1px),
+        linear-gradient(to bottom, #e3dfd6 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+    .stage {
+      position: absolute;
+      inset: 0;
+      padding: 96px 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .step-num {
+      background: #2346e6;
+      color: #ffffff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 10px;
+    }
+    .step-label {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #4b5360;
+    }
+    .hero-title {
+      margin-top: 22px;
+      font-size: 86px;
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #14171c;
+    }
+    .hero-sub {
+      margin-top: 18px;
+      font-size: 38px;
+      font-weight: 500;
+      color: #4b5360;
+    }
+    .terminal {
+      background: #141821;
+      border: 2px solid #262d3d;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 24px 56px rgba(20, 23, 28, 0.16);
+    }
+    .term-bar {
+      background: #1c2230;
+      padding: 16px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #2a3244;
+    }
+    .dots {
+      display: flex;
+      gap: 10px;
+    }
+    .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 99px;
+    }
+    .term-title {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: #9aa5b8;
+    }
+    .term-body {
+      padding: 32px 36px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 30px;
+      line-height: 1.6;
+      color: #f3f5f8;
+    }
+    .cmd-line {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .prompt {
+      color: #68d391;
+      font-weight: 700;
+    }
+    .term-out {
+      margin-top: 18px;
+      font-size: 28px;
+      color: #68d391;
+    }
+    .badges {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .badge-card {
+      background: #ffffff;
+      border: 2px solid #dcd7cd;
+      border-radius: 16px;
+      padding: 22px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .badge-name {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #14171c;
+    }
+    .badge-pill {
+      font-size: 28px;
+      font-weight: 700;
+      color: #ffffff;
+      padding: 6px 16px;
+      border-radius: 99px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-1-hook" data-width="1920" data-height="1080">
+    <div class="grid-bg"></div>
+    <div class="stage">
+      <div id="s1-header" class="clip" data-start="0" data-duration="5" data-track-index="0">
+        <div class="header-inner">
+          <div class="tag-row">
+            <span class="step-num">01</span>
+            <span class="step-label">Instalasi Lokal</span>
+          </div>
+          <h1 class="hero-title" data-var-text="headline">Mulai Remotion di Lokal</h1>
+          <p class="hero-sub">Satu perintah CLI untuk membuat proyek video berbasis React.</p>
+        </div>
+      </div>
+
+      <div id="s1-terminal" class="clip" data-start="0.35" data-duration="4.65" data-track-index="1">
+        <div class="terminal">
+          <div class="term-bar">
+            <div class="dots">
+              <span class="dot" style="background: #d9482b"></span>
+              <span class="dot" style="background: #e5a93b"></span>
+              <span class="dot" style="background: #26a269"></span>
+            </div>
+            <span class="term-title" data-layout-ignore>powershell — lokal</span>
+            <span style="width: 62px"></span>
+          </div>
+          <div class="term-body">
+            <div class="cmd-line">
+              <span class="prompt">$</span>
+              <span id="s1-cmd-text">npx create-video@latest --blank my-video</span>
+            </div>
+            <div id="s1-out-1" class="term-out">✓ Template React + TypeScript siap di my-video/</div>
+            <div id="s1-out-2" class="term-out" style="color: #b5c0d4">
+              ✓ Jalankan: cd my-video &amp;&amp; npm run dev
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="s1-badges" class="clip" data-start="1.8" data-duration="3.2" data-track-index="2">
+        <div class="badges">
+          <div id="s1-b1" class="badge-card">
+            <span class="badge-name">Node.js 20+</span>
+            <span class="badge-pill" style="background: #15803d">Siap</span>
+          </div>
+          <div id="s1-b2" class="badge-card">
+            <span class="badge-name">FFmpeg 9.1</span>
+            <span class="badge-pill" style="background: #2346e6">Aktif</span>
+          </div>
+          <div id="s1-b3" class="badge-card">
+            <span class="badge-name">React TSX</span>
+            <span class="badge-pill" style="background: #d9482b">Terpasang</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo(
+      "#s1-header .header-inner",
+      { opacity: 1, y: 0 },
+      { opacity: 1, y: 0, duration: 0.25, ease: "power4.out" },
+      0,
+    );
+
+    tl.fromTo(
+      "#s1-terminal .terminal",
+      { opacity: 0, y: 28, scale: 0.97 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "power4.out" },
+      0.35,
+    );
+
+    tl.fromTo(
+      "#s1-cmd-text",
+      { clipPath: "inset(0 100% 0 0)" },
+      { clipPath: "inset(0 0% 0 0)", duration: 1.0, ease: "none" },
+      0.65,
+    );
+
+    tl.fromTo(
+      "#s1-out-1",
+      { opacity: 0, y: 12 },
+      { opacity: 1, y: 0, duration: 0.25, ease: "power3.out" },
+      1.75,
+    );
+
+    tl.fromTo(
+      "#s1-out-2",
+      { opacity: 0, y: 12 },
+      { opacity: 1, y: 0, duration: 0.25, ease: "power3.out" },
+      2.05,
+    );
+
+    tl.fromTo(
+      ["#s1-b1", "#s1-b2", "#s1-b3"],
+      { opacity: 0, y: 20, scale: 0.9 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.45, stagger: 0.14, ease: "back.out(1.4)" },
+      2.1,
+    );
+
+    tl.to(
+      ["#s1-header .header-inner", "#s1-terminal .terminal", "#s1-badges .badges"],
+      { opacity: 0, duration: 0.2, ease: "power2.in" },
+      4.75,
+    );
+
+    window.__timelines["scene-1-hook"] = tl;
+  </script>
+</template>

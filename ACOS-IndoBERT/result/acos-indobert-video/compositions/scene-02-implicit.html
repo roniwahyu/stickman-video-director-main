@@ -1,0 +1,232 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #091018;
+      font-family: 'Montserrat', sans-serif;
+      color: #F8FAFC;
+    }
+    .s2-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(56, 189, 248, 0.08) 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.08) 1.5px, transparent 1.5px);
+      background-size: 72px 72px;
+    }
+    .s2-head {
+      position: absolute;
+      left: 96px;
+      right: 96px;
+      top: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .s2-pill {
+      background: rgba(255, 77, 90, 0.16);
+      border: 2px solid #FF4D5A;
+      border-radius: 999px;
+      padding: 10px 26px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #FF8A9E;
+    }
+    .s2-left {
+      position: absolute;
+      left: 96px;
+      top: 145px;
+      width: 820px;
+      height: 855px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s2-big {
+      font-family: 'Oswald', sans-serif;
+      font-size: 118px;
+      font-weight: 700;
+      line-height: 0.92;
+      color: #FF4D5A;
+    }
+    .s2-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .s2-bar-card {
+      background: #111B27;
+      border: 2px solid #263A4E;
+      border-radius: 16px;
+      padding: 14px 20px;
+    }
+    .s2-track {
+      margin-top: 8px;
+      height: 16px;
+      border-radius: 999px;
+      background: #091018;
+      overflow: hidden;
+    }
+    .s2-fill {
+      width: 100%;
+      height: 100%;
+      transform-origin: left center;
+      border-radius: 999px;
+    }
+    .s2-quad {
+      background: #111B27;
+      border: 2.5px solid #2EE58B;
+      border-radius: 20px;
+      padding: 16px 22px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .s2-q-item {
+      background: #091018;
+      border: 2px solid #263A4E;
+      border-radius: 12px;
+      padding: 10px 14px;
+    }
+    .s2-right-stage {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+    }
+    .s2-vid-stage {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3.5px solid #38BDF8;
+      background: #091018;
+      z-index: 5;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="scene-02"
+    data-start="0"
+    data-duration="84"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="s2-bg" class="clip" data-start="0" data-duration="84" data-track-index="0" style="position:absolute;inset:0;">
+      <div class="s2-grid" data-layout-ignore></div>
+
+      <div id="s2-head" class="s2-head">
+        <div class="s2-pill">TEMUAN UTAMA · KELUHAN TERSIRAT</div>
+        <div class="s2-pill" style="border-color:#38BDF8;color:#7DD3FC;background:rgba(56,189,248,0.14);">CORPUS APPS-ACOS</div>
+      </div>
+
+      <div class="s2-left">
+        <div id="s2-stat">
+          <div class="s2-big">70,60%</div>
+          <div style="font-family:'Oswald',sans-serif;font-size:46px;font-weight:700;color:#FFFFFF;margin-top:4px;">
+            ELEMEN KELUHAN BERSIFAT IMPLISIT
+          </div>
+        </div>
+
+        <div class="s2-bars">
+          <div id="s2-b1" class="s2-bar-card" style="border-color:#FF4D5A;">
+            <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:700;">
+              <span>Opini Implisit (Tersirat)</span>
+              <span style="color:#FF4D5A;font-family:'JetBrains Mono',monospace;">40,48%</span>
+            </div>
+            <div class="s2-track"><div id="s2-f1" class="s2-fill" style="background:#FF4D5A;"></div></div>
+          </div>
+          <div id="s2-b2" class="s2-bar-card" style="border-color:#FBBF24;">
+            <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:700;">
+              <span>Aspek Implisit (Fitur Tersembunyi)</span>
+              <span style="color:#FBBF24;font-family:'JetBrains Mono',monospace;">30,11%</span>
+            </div>
+            <div class="s2-track"><div id="s2-f2" class="s2-fill" style="background:#FBBF24;"></div></div>
+          </div>
+          <div id="s2-b3" class="s2-bar-card" style="border-color:#38BDF8;">
+            <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:700;">
+              <span>Eksplisit Penuh (Gamblang)</span>
+              <span style="color:#38BDF8;font-family:'JetBrains Mono',monospace;">29,40%</span>
+            </div>
+            <div class="s2-track"><div id="s2-f3" class="s2-fill" style="background:#38BDF8;"></div></div>
+          </div>
+        </div>
+
+        <div id="s2-quad" class="s2-quad">
+          <div class="s2-q-item"><div style="font-family:'JetBrains Mono',monospace;font-size:28px;color:#38BDF8;">A · ASPEK</div><div style="font-size:28px;font-weight:700;">tampilan / NULL</div></div>
+          <div class="s2-q-item"><div style="font-family:'JetBrains Mono',monospace;font-size:28px;color:#FBBF24;">C · KATEGORI</div><div style="font-size:28px;font-weight:700;">13 Layanan Bank</div></div>
+          <div class="s2-q-item"><div style="font-family:'JetBrains Mono',monospace;font-size:28px;color:#FF4D5A;">O · OPINI</div><div style="font-size:28px;font-weight:700;">gagal terus / NULL</div></div>
+          <div class="s2-q-item"><div style="font-family:'JetBrains Mono',monospace;font-size:28px;color:#2EE58B;">S · SENTIMEN</div><div style="font-size:28px;font-weight:700;">Pos / Neg / Netral</div></div>
+        </div>
+      </div>
+
+      <div id="s2-neg-card" class="s2-right-stage" style="top:660px;height:310px;background:#111B27;border:2.5px solid #FBBF24;border-radius:22px;padding:24px 30px;">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FBBF24;">
+          16,68% MENGANDUNG NEGASI &amp; BAHASA GAUL
+        </div>
+        <div style="font-size:30px;font-weight:700;color:#FFFFFF;margin-top:10px;line-height:1.35;">
+          &ldquo;tidak bisa&rdquo;, &ldquo;belum masuk&rdquo;, &ldquo;saldo kepotong&rdquo;, typo &amp; campur kode.
+        </div>
+        <div style="font-size:28px;font-weight:600;color:#2EE58B;margin-top:10px;">
+          Solusi Resmi: Elemen kosong ditandai eksplisit sebagai NULL.
+        </div>
+      </div>
+
+      <div id="s2-comic-2" class="s2-right-stage" style="border-radius:24px;overflow:hidden;border:3px solid #FBBF24;z-index:4;" data-layout-ignore>
+        <img src="assets/images/Membedah_Keluhan_Tersembunyi_Bank_Digital_2.jpg" alt="Komik Halaman 2" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+      <div id="s2-comic-3" class="s2-right-stage" style="border-radius:24px;overflow:hidden;border:3px solid #2EE58B;z-index:6;" data-layout-ignore>
+        <img id="s2-comic-3-img" src="assets/images/Membedah_Keluhan_Tersembunyi_Bank_Digital_3.jpg" alt="Komik Halaman 3" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+    </div>
+
+    <div id="s2-vid-stage" class="s2-vid-stage" data-layout-ignore>
+      <video
+        id="s2-ai-vid"
+        class="clip"
+        src="assets/video/animasi_bank_digital_imrad.mp4"
+        muted
+        playsinline
+        data-start="6"
+        data-duration="32"
+        data-media-start="64"
+        data-hf-media-start-basis="local"
+        data-track-index="1"
+        style="width:100%;height:100%;object-fit:cover;display:block;"
+      ></video>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      gsap.set(["#s2-comic-2", "#s2-comic-3", "#s2-vid-stage"], { opacity: 0 });
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#s2-stat", { opacity: 1, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.4)" }, 0);
+      tl.fromTo("#s2-f1", { scaleX: 0.05 }, { scaleX: 0.405, duration: 1.4, ease: "power3.out" }, 4.0);
+      tl.fromTo("#s2-f2", { scaleX: 0.05 }, { scaleX: 0.301, duration: 1.4, ease: "power3.out" }, 8.0);
+      tl.fromTo("#s2-f3", { scaleX: 0.05 }, { scaleX: 0.294, duration: 1.4, ease: "power3.out" }, 12.0);
+
+      tl.fromTo("#s2-vid-stage", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 6.0);
+      tl.fromTo("#s2-neg-card", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 28.0);
+      tl.to("#s2-vid-stage", { opacity: 0, duration: 0.5 }, 37.5);
+      tl.fromTo("#s2-comic-2", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 38.0);
+      tl.to("#s2-comic-2", { opacity: 0, duration: 0.5 }, 55.0);
+
+      tl.fromTo("#s2-quad", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.65, ease: "back.out(1.4)" }, 55.0);
+      tl.fromTo("#s2-comic-3", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power3.out" }, 55.5);
+      tl.fromTo("#s2-comic-3-img", { scale: 1.0 }, { scale: 1.05, duration: 28, ease: "none" }, 55.5);
+
+      window.__timelines["scene-02"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #091018;
+        --ink: #F8FAFC;
+        --accent: #38BDF8;
+        --font-display: 'Oswald', sans-serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+      }
+      .scene-slot {
+        position: absolute;
+        inset: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="662.6"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="scene-01"
+        class="clip scene-slot"
+        data-composition-id="scene-01"
+        data-composition-src="compositions/scene-01-hook.html"
+        data-start="0"
+        data-duration="68"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="scene-02"
+        class="clip scene-slot"
+        data-composition-id="scene-02"
+        data-composition-src="compositions/scene-02-implicit.html"
+        data-start="68"
+        data-duration="84"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="scene-03"
+        class="clip scene-slot"
+        data-composition-id="scene-03"
+        data-composition-src="compositions/scene-03-corpus.html"
+        data-start="152"
+        data-duration="89"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="scene-04"
+        class="clip scene-slot"
+        data-composition-id="scene-04"
+        data-composition-src="compositions/scene-04-audit.html"
+        data-start="241"
+        data-duration="104"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="scene-05"
+        class="clip scene-slot"
+        data-composition-id="scene-05"
+        data-composition-src="compositions/scene-05-gates.html"
+        data-start="345"
+        data-duration="77"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="scene-06"
+        class="clip scene-slot"
+        data-composition-id="scene-06"
+        data-composition-src="compositions/scene-06-architecture.html"
+        data-start="422"
+        data-duration="103"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="scene-07"
+        class="clip scene-slot"
+        data-composition-id="scene-07"
+        data-composition-src="compositions/scene-07-results.html"
+        data-start="525"
+        data-duration="60"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="scene-08"
+        class="clip scene-slot"
+        data-composition-id="scene-08"
+        data-composition-src="compositions/scene-08-neutral-closing.html"
+        data-start="585"
+        data-duration="77.6"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="progress-bar"
+        class="clip scene-slot"
+        data-composition-id="progress-bar"
+        data-composition-src="compositions/progress-bar.html"
+        data-start="0"
+        data-duration="662.6"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="pointer-events:none;z-index:20;"
+      ></div>
+
+      <audio
+        id="vo-main"
+        class="clip"
+        src="assets/voiceover/Cara_AI_Membaca_Keluhan_Tersirat_Nasabah.m4a"
+        data-start="0"
+        data-duration="662.6"
+        data-track-index="2"
+        data-volume="1"
+        data-fade-out="1.2"
+      ></audio>
+    </div>
+
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,242 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f4f1ea;
+      font-family: "Inter", sans-serif;
+      color: #14171c;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #e3dfd6 1px, transparent 1px),
+        linear-gradient(to bottom, #e3dfd6 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+    .stage {
+      position: absolute;
+      inset: 0;
+      padding: 96px 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .step-num {
+      background: #d9482b;
+      color: #ffffff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 10px;
+    }
+    .step-label {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #4b5360;
+    }
+    .hero-title {
+      margin-top: 22px;
+      font-size: 84px;
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #14171c;
+    }
+    .anatomy-grid {
+      display: grid;
+      grid-template-columns: 1fr 120px 1fr;
+      align-items: center;
+      gap: 12px;
+    }
+    .tree-col {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .file-card {
+      background: #ffffff;
+      border: 2px solid #dcd7cd;
+      border-left: 10px solid #2346e6;
+      border-radius: 16px;
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 12px 28px rgba(20, 23, 28, 0.06);
+    }
+    .file-name {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 30px;
+      font-weight: 700;
+      color: #14171c;
+    }
+    .file-desc {
+      margin-top: 6px;
+      font-size: 28px;
+      color: #4b5360;
+    }
+    .file-role {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 10px;
+      background: #f4f1ea;
+      color: #2346e6;
+    }
+    .code-box {
+      background: #141821;
+      border: 2px solid #262d3d;
+      border-radius: 20px;
+      padding: 36px 38px;
+      box-shadow: 0 24px 56px rgba(20, 23, 28, 0.16);
+    }
+    .code-head {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      color: #9aa5b8;
+      margin-bottom: 18px;
+    }
+    .code-pre {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      line-height: 1.65;
+      color: #e6edf7;
+      white-space: pre-wrap;
+    }
+    .draw-line {
+      stroke-dasharray: 100 120;
+      stroke-dashoffset: 110;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-2-anatomy" data-width="1920" data-height="1080">
+    <div class="grid-bg"></div>
+    <div class="stage">
+      <div id="s2-header" class="clip" data-start="0" data-duration="5" data-track-index="0">
+        <div class="header-inner">
+          <div class="tag-row">
+            <span class="step-num">02</span>
+            <span class="step-label">Struktur Proyek</span>
+          </div>
+          <h1 class="hero-title">4 File Utama Proyek Remotion</h1>
+        </div>
+      </div>
+
+      <div class="anatomy-grid">
+        <div id="s2-tree" class="clip" data-start="0.2" data-duration="4.8" data-track-index="1">
+          <div class="tree-col">
+            <div id="s2-c1" class="file-card" style="border-left-color: #2346e6">
+              <div>
+                <div class="file-name">src/index.ts</div>
+                <div class="file-desc">Entry point registerRoot()</div>
+              </div>
+              <span class="file-role" style="color: #2346e6">Entry</span>
+            </div>
+            <div id="s2-c2" class="file-card" style="border-left-color: #d9482b">
+              <div>
+                <div class="file-name">src/Root.tsx</div>
+                <div class="file-desc">Daftar Composition &amp; Still</div>
+              </div>
+              <span class="file-role" style="color: #d9482b">Registry</span>
+            </div>
+            <div id="s2-c3" class="file-card" style="border-left-color: #15803d">
+              <div>
+                <div class="file-name">src/Composition.tsx</div>
+                <div class="file-desc">Komponen animasi per frame</div>
+              </div>
+              <span class="file-role" style="color: #15803d">Visual</span>
+            </div>
+            <div id="s2-c4" class="file-card" style="border-left-color: #6d28d9">
+              <div>
+                <div class="file-name">public/</div>
+                <div class="file-desc">Aset media via staticFile()</div>
+              </div>
+              <span class="file-role" style="color: #6d28d9">Assets</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="s2-arrow" class="clip" data-start="0.9" data-duration="4.1" data-track-index="2">
+          <svg width="120" height="80" viewBox="0 0 120 80">
+            <path
+              id="s2-arrow-path"
+              class="draw-line"
+              pathLength="100"
+              d="M 10 40 L 96 40 M 82 26 L 98 40 L 82 54"
+              fill="none"
+              stroke="#d9482b"
+              stroke-width="6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+
+        <div id="s2-code" class="clip" data-start="1.1" data-duration="3.9" data-track-index="3">
+          <div class="code-box">
+            <div class="code-head">src/Root.tsx</div>
+            <pre class="code-pre">&lt;Composition
+  id="TutorialVideo"
+  component={TutorialVideo}
+  durationInFrames={750}
+  fps={30}
+  width={1920}
+  height={1080}
+/&gt;</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo(
+      "#s2-header .header-inner",
+      { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power4.out" },
+      0,
+    );
+
+    tl.fromTo(
+      ["#s2-c1", "#s2-c2", "#s2-c3", "#s2-c4"],
+      { opacity: 0, x: -36 },
+      { opacity: 1, x: 0, duration: 0.42, stagger: 0.16, ease: "power4.out" },
+      0.2,
+    );
+
+    tl.to(
+      "#s2-arrow-path",
+      { strokeDashoffset: 0, autoRound: false, duration: 0.45, ease: "power3.out" },
+      0.95,
+    );
+
+    tl.fromTo(
+      "#s2-code .code-box",
+      { opacity: 0, x: 40 },
+      { opacity: 1, x: 0, duration: 0.45, ease: "power4.out" },
+      1.15,
+    );
+
+    tl.to(
+      ["#s2-header .header-inner", "#s2-tree .tree-col", "#s2-arrow svg", "#s2-code .code-box"],
+      { opacity: 0, duration: 0.2, ease: "power2.in" },
+      4.75,
+    );
+
+    window.__timelines["scene-2-anatomy"] = tl;
+  </script>
+</template>

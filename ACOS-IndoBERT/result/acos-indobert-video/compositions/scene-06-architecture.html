@@ -1,0 +1,193 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #091018;
+      font-family: 'Montserrat', sans-serif;
+      color: #F8FAFC;
+    }
+    .s6-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(56, 189, 248, 0.08) 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.08) 1.5px, transparent 1.5px);
+      background-size: 72px 72px;
+    }
+    .s6-head {
+      position: absolute;
+      left: 96px;
+      right: 96px;
+      top: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .s6-pill {
+      background: rgba(56, 189, 248, 0.16);
+      border: 2px solid #38BDF8;
+      border-radius: 999px;
+      padding: 10px 26px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #7DD3FC;
+    }
+    .s6-left {
+      position: absolute;
+      left: 96px;
+      top: 145px;
+      width: 820px;
+      height: 855px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s6-stage-card {
+      background: #111B27;
+      border: 2.5px solid #38BDF8;
+      border-radius: 22px;
+      padding: 20px 24px;
+    }
+    .s6-right-comic {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3px solid #38BDF8;
+      background: #0D1622;
+    }
+    .s6-vid-stage {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3.5px solid #2EE58B;
+      background: #091018;
+      z-index: 5;
+    }
+    .s6-vid-cap {
+      position: absolute;
+      right: 96px;
+      top: 660px;
+      width: 870px;
+      background: #111B27;
+      border: 2.5px solid #2EE58B;
+      border-radius: 20px;
+      padding: 24px 28px;
+      z-index: 5;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="scene-06"
+    data-start="0"
+    data-duration="103"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="s6-bg" class="clip" data-start="0" data-duration="103" data-track-index="0" style="position:absolute;inset:0;">
+      <div class="s6-grid" data-layout-ignore></div>
+
+      <div id="s6-head" class="s6-head">
+        <div class="s6-pill">ARSITEKTUR INDOBERT DUA TAHAP</div>
+        <div class="s6-pill" style="border-color:#2EE58B;color:#2EE58B;background:rgba(46,229,139,0.14);">ANTI TABRAKAN SINYAL</div>
+      </div>
+
+      <div class="s6-left">
+        <div id="s6-title" style="font-family:'Oswald',sans-serif;font-size:60px;font-weight:700;line-height:1.02;">
+          PISAH <span style="color:#38BDF8;">EKSTRAKSI</span> DARI <span style="color:#2EE58B;">KLASIFIKASI</span>
+        </div>
+
+        <div id="s6-st1" class="s6-stage-card">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#7DD3FC;">
+            TAHAP 1 · BERTFORQUADABSA
+          </div>
+          <div style="font-size:28px;font-weight:700;color:#FFFFFF;margin-top:8px;">
+            &bull; BIO-CRF 6-Tag (ekstrak frasa aspek &amp; opini eksplisit)
+          </div>
+          <div style="font-size:28px;font-weight:700;color:#FBBF24;margin-top:6px;">
+            &bull; 2 Radar Biner [CLS] (deteksi Aspek &amp; Opini Tersirat / NULL)
+          </div>
+        </div>
+
+        <div id="s6-bridge" class="s6-stage-card" style="border-color:#FBBF24;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FBBF24;">
+            JEMBATAN KARTESIUS
+          </div>
+          <div style="font-size:30px;font-weight:700;color:#FFFFFF;margin-top:8px;">
+            10.735 Kandidat &rarr; <span style="color:#2EE58B;">92,66% Recall Ceiling</span>
+          </div>
+        </div>
+
+        <div id="s6-st2" class="s6-stage-card" style="border-color:#2EE58B;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#2EE58B;">
+            TAHAP 2 · CATEGORYSENTICLASSIFICATION
+          </div>
+          <div style="font-size:28px;font-weight:700;color:#FFFFFF;margin-top:8px;">
+            13 Kategori &times; 3 Sentimen (+1 Non-ACOS) = 39 Kelas Gabungan
+          </div>
+        </div>
+      </div>
+
+      <div id="s6-comic-6" class="s6-right-comic" data-layout-ignore>
+        <img id="s6-comic-6-img" src="assets/images/Membedah_Keluhan_Tersembunyi_Bank_Digital_6.jpg" alt="Komik Halaman 6" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+
+      <div id="s6-vid-cap" class="s6-vid-cap">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#2EE58B;">
+          JEMBATAN KARTESIUS &rarr; 39 KELAS
+        </div>
+        <div style="font-size:30px;font-weight:700;color:#FFFFFF;margin-top:6px;">
+          Cari buktinya dulu di Tahap 1, baru putuskan kategori &amp; nada di Tahap 2.
+        </div>
+      </div>
+    </div>
+
+    <div id="s6-vid-stage" class="s6-vid-stage" data-layout-ignore>
+      <video
+        id="s6-ai-vid"
+        class="clip"
+        src="assets/video/animasi_bank_digital_imrad.mp4"
+        muted
+        playsinline
+        data-start="56"
+        data-duration="38"
+        data-media-start="202"
+        data-hf-media-start-basis="local"
+        data-track-index="1"
+        style="width:100%;height:100%;object-fit:cover;display:block;"
+      ></video>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      gsap.set(["#s6-vid-stage"], { opacity: 0 });
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#s6-title", { opacity: 1, y: 0 }, { opacity: 1, y: 0, duration: 0.4 }, 0);
+      tl.fromTo("#s6-comic-6-img", { scale: 1.0 }, { scale: 1.05, duration: 54, ease: "none" }, 0);
+      tl.fromTo("#s6-vid-cap", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 2.0);
+      tl.fromTo("#s6-st1", { opacity: 0, x: -35 }, { opacity: 1, x: 0, duration: 0.65, ease: "back.out(1.4)" }, 26.0);
+      tl.fromTo("#s6-bridge", { opacity: 0, x: -35 }, { opacity: 1, x: 0, duration: 0.65, ease: "back.out(1.4)" }, 56.0);
+      tl.fromTo("#s6-st2", { opacity: 0, x: -35 }, { opacity: 1, x: 0, duration: 0.65, ease: "back.out(1.4)" }, 76.0);
+
+      tl.to("#s6-comic-6", { opacity: 0, duration: 0.5 }, 55.5);
+      tl.fromTo("#s6-vid-stage", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 56.0);
+      tl.to("#s6-vid-stage", { opacity: 0, duration: 0.5 }, 94.0);
+
+      window.__timelines["scene-06"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

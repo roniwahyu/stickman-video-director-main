@@ -1,0 +1,197 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #080D12;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #14222D 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, #14222D 1.5px, transparent 1.5px);
+      background-size: 72px 72px;
+    }
+    .b4-head {
+      position: absolute;
+      left: 100px;
+      right: 100px;
+      top: 82px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .b4-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 84px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .b4-badge {
+      background: rgba(46, 229, 139, 0.18);
+      border: 3.5px solid #B8FF28;
+      border-radius: 22px;
+      padding: 16px 38px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .b4-card {
+      position: absolute;
+      width: 530px;
+      height: 156px;
+      background: rgba(16, 26, 36, 0.94);
+      border: 3px solid #B8FF28;
+      border-radius: 22px;
+      padding: 20px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 14px 36px rgba(46, 229, 139, 0.18);
+    }
+    .b4-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #2EE58B;
+    }
+    .b4-lbl {
+      font-family: 'Oswald', sans-serif;
+      font-size: 42px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .b4-chk {
+      width: 54px;
+      height: 54px;
+      border-radius: 999px;
+      background: #B8FF28;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .b4-star {
+      position: absolute;
+      left: 730px;
+      top: 380px;
+      width: 460px;
+      height: 460px;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="beat-4"
+    data-start="0"
+    data-duration="12"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="b4-scene" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0;">
+      <div class="grid-bg" data-layout-ignore></div>
+
+      <svg width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;inset:0;pointer-events:none;" data-layout-ignore>
+        <path id="b4-w1" d="M 630 338 L 960 610" fill="none" stroke="#2EE58B" stroke-width="4" stroke-dasharray="520" stroke-dashoffset="520" />
+        <path id="b4-w2" d="M 630 573 L 960 610" fill="none" stroke="#2EE58B" stroke-width="4" stroke-dasharray="420" stroke-dashoffset="420" />
+        <path id="b4-w3" d="M 630 808 L 960 610" fill="none" stroke="#2EE58B" stroke-width="4" stroke-dasharray="520" stroke-dashoffset="520" />
+        <path id="b4-w4" d="M 1290 338 L 960 610" fill="none" stroke="#2EE58B" stroke-width="4" stroke-dasharray="520" stroke-dashoffset="520" />
+        <path id="b4-w5" d="M 1290 573 L 960 610" fill="none" stroke="#2EE58B" stroke-width="4" stroke-dasharray="420" stroke-dashoffset="420" />
+        <path id="b4-w6" d="M 1290 808 L 960 610" fill="none" stroke="#2EE58B" stroke-width="4" stroke-dasharray="520" stroke-dashoffset="520" />
+      </svg>
+
+      <div id="b4-head" class="b4-head">
+        <div class="b4-title">AUTOMATED <span style="color:#B8FF28;">QUALITY GATE</span></div>
+        <div id="b4-badge" class="b4-badge">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:52px;font-weight:700;color:#FFFFFF;">6/6</span>
+          <span style="font-size:38px;font-weight:800;color:#B8FF28;">PASS</span>
+        </div>
+      </div>
+
+      <div id="b4-star" class="b4-star" data-layout-ignore>
+        <svg width="460" height="460" viewBox="0 0 600 600" style="overflow:visible;">
+          <defs>
+            <clipPath id="hf4-star-clip">
+              <path d="M 300 56 C 324 220, 380 276, 544 300 C 380 324, 324 380, 300 544 C 276 380, 220 324, 56 300 C 220 276, 276 220, 300 56 Z" />
+            </clipPath>
+            <radialGradient id="hf4-coral" cx="50%" cy="16%" r="54%"><stop offset="0%" stop-color="#FF4F5A" stop-opacity="1"/><stop offset="70%" stop-color="#FF525A" stop-opacity="0.45"/><stop offset="100%" stop-color="#FF525A" stop-opacity="0"/></radialGradient>
+            <radialGradient id="hf4-gold" cx="15%" cy="50%" r="52%"><stop offset="0%" stop-color="#FFC22B" stop-opacity="1"/><stop offset="65%" stop-color="#FFB020" stop-opacity="0.55"/><stop offset="100%" stop-color="#FFC22B" stop-opacity="0"/></radialGradient>
+            <radialGradient id="hf4-blue" cx="85%" cy="50%" r="54%"><stop offset="0%" stop-color="#3B93FF" stop-opacity="1"/><stop offset="65%" stop-color="#4299FF" stop-opacity="0.65"/><stop offset="100%" stop-color="#4299FF" stop-opacity="0"/></radialGradient>
+            <radialGradient id="hf4-mint" cx="50%" cy="86%" r="54%"><stop offset="0%" stop-color="#2EE58B" stop-opacity="1"/><stop offset="65%" stop-color="#22D47E" stop-opacity="0.6"/><stop offset="100%" stop-color="#2EE58B" stop-opacity="0"/></radialGradient>
+          </defs>
+          <g id="b4-ring" style="transform-origin:300px 300px;">
+            <ellipse cx="300" cy="300" rx="250" ry="110" fill="none" stroke="#B8FF28" stroke-width="7" stroke-dasharray="320 180" stroke-linecap="round" />
+          </g>
+          <g clip-path="url(#hf4-star-clip)">
+            <rect x="40" y="40" width="520" height="520" fill="#4D7CFE" />
+            <rect x="40" y="40" width="520" height="520" fill="url(#hf4-blue)" />
+            <rect x="40" y="40" width="520" height="520" fill="url(#hf4-mint)" />
+            <rect x="40" y="40" width="520" height="520" fill="url(#hf4-gold)" />
+            <rect x="40" y="40" width="520" height="520" fill="url(#hf4-coral)" />
+          </g>
+        </svg>
+      </div>
+
+      <div id="b4-g1" class="b4-card" style="left:100px;top:260px;">
+        <div><div class="b4-tag">GATE 01</div><div class="b4-lbl">ZERO FRAME DROPS</div></div>
+        <div class="b4-chk" data-layout-ignore><svg width="30" height="30" viewBox="0 0 24 24"><path d="M 5 13 L 10 18 L 19 7" fill="none" stroke="#080D12" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+      </div>
+      <div id="b4-g2" class="b4-card" style="left:100px;top:495px;">
+        <div><div class="b4-tag">GATE 02</div><div class="b4-lbl">1920x1080 LOCKED</div></div>
+        <div class="b4-chk" data-layout-ignore><svg width="30" height="30" viewBox="0 0 24 24"><path d="M 5 13 L 10 18 L 19 7" fill="none" stroke="#080D12" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+      </div>
+      <div id="b4-g3" class="b4-card" style="left:100px;top:730px;">
+        <div><div class="b4-tag">GATE 03</div><div class="b4-lbl">SPRING PHYSICS OK</div></div>
+        <div class="b4-chk" data-layout-ignore><svg width="30" height="30" viewBox="0 0 24 24"><path d="M 5 13 L 10 18 L 19 7" fill="none" stroke="#080D12" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+      </div>
+      <div id="b4-g4" class="b4-card" style="left:1290px;top:260px;">
+        <div><div class="b4-tag">GATE 04</div><div class="b4-lbl">CIRCUIT SYNC PASS</div></div>
+        <div class="b4-chk" data-layout-ignore><svg width="30" height="30" viewBox="0 0 24 24"><path d="M 5 13 L 10 18 L 19 7" fill="none" stroke="#080D12" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+      </div>
+      <div id="b4-g5" class="b4-card" style="left:1290px;top:495px;">
+        <div><div class="b4-tag">GATE 05</div><div class="b4-lbl">SAFE MARGINS OK</div></div>
+        <div class="b4-chk" data-layout-ignore><svg width="30" height="30" viewBox="0 0 24 24"><path d="M 5 13 L 10 18 L 19 7" fill="none" stroke="#080D12" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+      </div>
+      <div id="b4-g6" class="b4-card" style="left:1290px;top:730px;">
+        <div><div class="b4-tag">GATE 06</div><div class="b4-lbl">DUAL ENGINE READY</div></div>
+        <div class="b4-chk" data-layout-ignore><svg width="30" height="30" viewBox="0 0 24 24"><path d="M 5 13 L 10 18 L 19 7" fill="none" stroke="#080D12" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#b4-head", { opacity: 0, y: -28 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0);
+      tl.fromTo("#b4-ring", { rotation: 0 }, { rotation: 720, duration: 12, ease: "none", svgOrigin: "300 300" }, 0);
+
+      const gates = [
+        { card: "#b4-g1", wire: "#b4-w1", len: 520, t: 0.9 },
+        { card: "#b4-g2", wire: "#b4-w2", len: 420, t: 1.9 },
+        { card: "#b4-g3", wire: "#b4-w3", len: 520, t: 2.9 },
+        { card: "#b4-g4", wire: "#b4-w4", len: 520, t: 3.9 },
+        { card: "#b4-g5", wire: "#b4-w5", len: 420, t: 4.9 },
+        { card: "#b4-g6", wire: "#b4-w6", len: 520, t: 5.9 },
+      ];
+      gates.forEach((g) => {
+        tl.fromTo(g.card, { opacity: 0, scale: 0.82 }, { opacity: 1, scale: 1, duration: 0.55, ease: "back.out(1.6)" }, g.t);
+        tl.fromTo(g.wire, { strokeDashoffset: g.len }, { strokeDashoffset: 0, duration: 0.8, ease: "power2.out" }, g.t + 0.15);
+      });
+
+      tl.fromTo("#b4-badge", { scale: 0.88 }, { scale: 1.12, duration: 0.45, ease: "back.out(2)" }, 6.7);
+      tl.to("#b4-badge", { scale: 1, duration: 0.4, ease: "power2.out" }, 7.25);
+
+      tl.to("#b4-star", { scale: 1.09, duration: 1.1, ease: "sine.inOut" }, 7.5);
+      tl.to("#b4-star", { scale: 1.0, duration: 1.1, ease: "sine.inOut" }, 8.6);
+      tl.to("#b4-star", { scale: 1.09, duration: 1.1, ease: "sine.inOut" }, 9.7);
+      tl.to("#b4-star", { scale: 1.0, duration: 1.0, ease: "sine.inOut" }, 10.8);
+
+      window.__timelines["beat-4"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

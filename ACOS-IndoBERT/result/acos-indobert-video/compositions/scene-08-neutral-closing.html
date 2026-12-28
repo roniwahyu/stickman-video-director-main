@@ -1,0 +1,208 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #091018;
+      font-family: 'Montserrat', sans-serif;
+      color: #F8FAFC;
+    }
+    .s8-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(251, 191, 36, 0.08) 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, rgba(251, 191, 36, 0.08) 1.5px, transparent 1.5px);
+      background-size: 72px 72px;
+    }
+    .s8-head {
+      position: absolute;
+      left: 96px;
+      right: 96px;
+      top: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .s8-pill {
+      background: rgba(251, 191, 36, 0.16);
+      border: 2px solid #FBBF24;
+      border-radius: 999px;
+      padding: 10px 26px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #FBBF24;
+    }
+    .s8-left {
+      position: absolute;
+      left: 96px;
+      top: 145px;
+      width: 820px;
+      height: 855px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s8-card {
+      background: #111B27;
+      border: 2.5px solid #263A4E;
+      border-radius: 20px;
+      padding: 20px 26px;
+    }
+    .s8-sub-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .s8-mini {
+      background: #091018;
+      border: 2px solid #2EE58B;
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .s8-vid-stage {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3.5px solid #FBBF24;
+      background: #091018;
+      z-index: 5;
+    }
+    .s8-vid-cap {
+      position: absolute;
+      right: 96px;
+      top: 660px;
+      width: 870px;
+      background: #111B27;
+      border: 2.5px solid #FBBF24;
+      border-radius: 20px;
+      padding: 24px 28px;
+      z-index: 5;
+    }
+    .s8-right-comic {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3px solid #2EE58B;
+      background: #0D1622;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="scene-08"
+    data-start="0"
+    data-duration="77.6"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="s8-bg" class="clip" data-start="0" data-duration="77.6" data-track-index="0" style="position:absolute;inset:0;">
+      <div class="s8-grid" data-layout-ignore></div>
+
+      <div id="s8-head" class="s8-head">
+        <div class="s8-pill">IV · DISKUSI · BOTTLENECK &amp; DAMPAK</div>
+        <div class="s8-pill" style="border-color:#2EE58B;color:#2EE58B;background:rgba(46,229,139,0.14);">PETA PERBAIKAN BANK DIGITAL</div>
+      </div>
+
+      <div class="s8-left">
+        <div id="s8-c1" class="s8-card" style="border-color:#FF4D5A;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FF4D5A;">
+            DEKOMPOSISI 15 SUB-TUGAS
+          </div>
+          <div class="s8-sub-grid">
+            <div class="s8-mini" style="color:#2EE58B;">Aspek: 92,40%</div>
+            <div class="s8-mini" style="color:#2EE58B;">Kategori: 93,18%</div>
+            <div class="s8-mini" style="color:#2EE58B;">Opini: 91,95%</div>
+            <div class="s8-mini" style="border-color:#FF4D5A;color:#FF4D5A;">Sentimen: 86,84%</div>
+          </div>
+        </div>
+
+        <div id="s8-c2" class="s8-card" style="border-color:#FBBF24;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FBBF24;">
+            KELAS NETRAL (11,30%) + FOCAL LOSS
+          </div>
+          <div style="font-size:32px;font-weight:700;color:#FFFFFF;margin-top:8px;">
+            F1 Netral: <span style="color:#FF4D5A;">29,52%</span> &rarr; <span style="color:#2EE58B;">&ge; 45%</span>
+          </div>
+        </div>
+
+        <div id="s8-c3" class="s8-card" style="border-color:#38BDF8;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#7DD3FC;">
+            KESIMPULAN IMRAD · FSTI UWG MALANG
+          </div>
+          <div style="font-size:29px;font-weight:700;color:#FFFFFF;margin-top:8px;line-height:1.35;">
+            1. Pecah per klausa &middot; 2. 6 Gerbang bersihkan kode &middot; 3. Ekstraksi &amp; sentimen bertahap &rarr; Peta perbaikan nyata.
+          </div>
+        </div>
+      </div>
+
+      <div id="s8-comic-9" class="s8-right-comic" data-layout-ignore>
+        <img src="assets/images/Membedah_Keluhan_Tersembunyi_Bank_Digital_9.jpg" alt="Komik Halaman 9" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+      <div id="s8-comic-12" class="s8-right-comic" data-layout-ignore>
+        <img id="s8-comic-12-img" src="assets/images/Membedah_Keluhan_Tersembunyi_Bank_Digital_12.jpg" alt="Komik Halaman 12 Penutup" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+
+      <div id="s8-vid-cap" class="s8-vid-cap">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FBBF24;">
+          TITIK LEMAH SENTIMEN NETRAL
+        </div>
+        <div style="font-size:30px;font-weight:700;color:#FFFFFF;margin-top:6px;">
+          Pembobotan kelas minoritas &amp; Focal Loss mendongkrak skor menjadi &ge; 45%.
+        </div>
+      </div>
+    </div>
+
+    <div id="s8-vid-stage" class="s8-vid-stage" data-layout-ignore>
+      <video
+        id="s8-ai-vid"
+        class="clip"
+        src="assets/video/animasi_bank_digital_imrad.mp4"
+        muted
+        playsinline
+        data-start="2"
+        data-duration="24"
+        data-media-start="274"
+        data-hf-media-start-basis="local"
+        data-track-index="1"
+        style="width:100%;height:100%;object-fit:cover;display:block;"
+      ></video>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      gsap.set(["#s8-comic-9", "#s8-comic-12", "#s8-vid-stage"], { opacity: 0 });
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#s8-c1", { opacity: 1, y: 0 }, { opacity: 1, y: 0, duration: 0.4 }, 0);
+      tl.fromTo("#s8-vid-stage", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 2.0);
+      tl.fromTo("#s8-vid-cap", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 2.3);
+      tl.fromTo("#s8-c2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: "back.out(1.3)" }, 11.0);
+
+      tl.to("#s8-vid-stage", { opacity: 0, duration: 0.5 }, 25.5);
+      tl.fromTo("#s8-comic-9", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 26.0);
+      tl.fromTo("#s8-c3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.65, ease: "back.out(1.4)" }, 41.0);
+      tl.to("#s8-comic-9", { opacity: 0, duration: 0.5 }, 43.0);
+      tl.fromTo("#s8-comic-12", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power3.out" }, 43.5);
+      tl.fromTo("#s8-comic-12-img", { scale: 1.0 }, { scale: 1.04, duration: 33, ease: "none" }, 44.0);
+
+      window.__timelines["scene-08"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

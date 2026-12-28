@@ -1,0 +1,268 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f4f1ea;
+      font-family: "Inter", sans-serif;
+      color: #14171c;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #e3dfd6 1px, transparent 1px),
+        linear-gradient(to bottom, #e3dfd6 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+    .stage {
+      position: absolute;
+      inset: 0;
+      padding: 96px 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .step-num {
+      background: #15803d;
+      color: #ffffff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 10px;
+    }
+    .step-label {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #4b5360;
+    }
+    .hero-title {
+      margin-top: 22px;
+      font-size: 84px;
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #14171c;
+    }
+    .studio-win {
+      background: #141821;
+      border: 2px solid #2a3244;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 28px 64px rgba(20, 23, 28, 0.18);
+    }
+    .studio-bar {
+      background: #1c2230;
+      border-bottom: 1px solid #2a3244;
+      padding: 18px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .studio-url {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #68d391;
+    }
+    .studio-sub {
+      font-size: 22px;
+      color: #9aa5b8;
+    }
+    .studio-body {
+      display: grid;
+      grid-template-columns: 340px 1fr 380px;
+      height: 390px;
+      border-bottom: 1px solid #2a3244;
+    }
+    .sidebar {
+      padding: 24px;
+      border-right: 1px solid #2a3244;
+    }
+    .panel-k {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 20px;
+      color: #9aa5b8;
+      margin-bottom: 16px;
+    }
+    .comp-item {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 21px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-bottom: 8px;
+      color: #c4cddd;
+    }
+    .comp-active {
+      background: #2346e6;
+      color: #ffffff;
+    }
+    .canvas-view {
+      background: #0e1117;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+    }
+    .preview-card {
+      width: 88%;
+      height: 86%;
+      background: #f4f1ea;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    .preview-h {
+      font-size: 38px;
+      font-weight: 900;
+      color: #14171c;
+    }
+    .preview-m {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      color: #2346e6;
+    }
+    .props-col {
+      padding: 24px;
+      border-left: 1px solid #2a3244;
+    }
+    .prop-val {
+      background: #1e2534;
+      border: 1px solid #39445e;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 21px;
+      color: #e6edf7;
+      margin-bottom: 16px;
+    }
+    .timeline-area {
+      position: relative;
+      background: #181d27;
+      padding: 22px 32px;
+    }
+    .tracks {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+    }
+    .track-chip {
+      height: 50px;
+      border-radius: 10px;
+      background: #2d3748;
+      color: #ffffff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .playhead {
+      position: absolute;
+      top: 8px;
+      bottom: 8px;
+      left: 100px;
+      width: 4px;
+      background: #d9482b;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-4-studio" data-width="1920" data-height="1080">
+    <div class="grid-bg"></div>
+    <div class="stage">
+      <div id="s4-header" class="clip" data-start="0" data-duration="5" data-track-index="0">
+        <div class="header-inner">
+          <div class="tag-row">
+            <span class="step-num">04</span>
+            <span class="step-label">Pratinjau Interaktif</span>
+          </div>
+          <h1 class="hero-title">Edit Langsung di Remotion Studio</h1>
+        </div>
+      </div>
+
+      <div id="s4-studio" class="clip" data-start="0.25" data-duration="4.75" data-track-index="1">
+        <div class="studio-win">
+          <div class="studio-bar">
+            <span class="studio-url">npm run dev → http://localhost:3000</span>
+            <span class="studio-sub" data-layout-ignore>Hot Reload Aktif</span>
+          </div>
+          <div class="studio-body">
+            <div class="sidebar" data-layout-ignore>
+              <div class="panel-k">COMPOSITIONS</div>
+              <div class="comp-item comp-active">RemotionLocalTutorial</div>
+              <div class="comp-item">Scenes / Scene01</div>
+              <div class="comp-item">Scenes / Scene02</div>
+              <div class="comp-item">Presentasi / Slide01</div>
+            </div>
+            <div class="canvas-view">
+              <div class="preview-card">
+                <div class="preview-h">Live Canvas Preview</div>
+                <div class="preview-m">1920 × 1080 · 30 fps</div>
+              </div>
+            </div>
+            <div class="props-col" data-layout-ignore>
+              <div class="panel-k">PROPS EDITOR</div>
+              <div class="prop-val">title: "Remotion Lokal"</div>
+              <div class="prop-val">accentColor: #2346E6</div>
+            </div>
+          </div>
+          <div class="timeline-area" data-layout-ignore>
+            <div class="tracks">
+              <div class="track-chip" style="background: #2346e6">01 Install</div>
+              <div class="track-chip">02 Anatomi</div>
+              <div class="track-chip" style="background: #2346e6">03 Motion</div>
+              <div class="track-chip">04 Studio</div>
+              <div class="track-chip" style="background: #2346e6">05 Render</div>
+            </div>
+            <div id="s4-playhead" class="playhead"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo(
+      "#s4-header .header-inner",
+      { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power4.out" },
+      0,
+    );
+
+    tl.fromTo(
+      "#s4-studio .studio-win",
+      { opacity: 0, scale: 0.94, y: 24 },
+      { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "power4.out" },
+      0.25,
+    );
+
+    tl.fromTo(
+      "#s4-playhead",
+      { x: 0 },
+      { x: 1380, duration: 3.3, ease: "power2.inOut" },
+      0.85,
+    );
+
+    tl.to(
+      ["#s4-header .header-inner", "#s4-studio .studio-win"],
+      { opacity: 0, duration: 0.2, ease: "power2.in" },
+      4.75,
+    );
+
+    window.__timelines["scene-4-studio"] = tl;
+  </script>
+</template>

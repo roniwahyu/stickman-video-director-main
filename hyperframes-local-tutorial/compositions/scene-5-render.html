@@ -1,0 +1,214 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f4f1ea;
+      font-family: "Inter", sans-serif;
+      color: #14171c;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #e3dfd6 1px, transparent 1px),
+        linear-gradient(to bottom, #e3dfd6 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+    .stage {
+      position: absolute;
+      inset: 0;
+      padding: 96px 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .step-num {
+      background: #d9482b;
+      color: #ffffff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 10px;
+    }
+    .step-label {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #4b5360;
+    }
+    .hero-title {
+      margin-top: 22px;
+      font-size: 84px;
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #14171c;
+    }
+    .cmd-box {
+      background: #141821;
+      border: 2px solid #262d3d;
+      border-radius: 18px;
+      padding: 28px 34px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      line-height: 1.65;
+      color: #f3f5f8;
+    }
+    .pipe-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+    .pipe-card {
+      background: #ffffff;
+      border: 2px solid #2346e6;
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .pipe-k {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #2346e6;
+    }
+    .pipe-v {
+      margin-top: 8px;
+      font-size: 28px;
+      color: #4b5360;
+    }
+    .progress-card {
+      background: #ffffff;
+      border: 2px solid #dcd7cd;
+      border-radius: 16px;
+      padding: 22px 28px;
+    }
+    .progress-row {
+      display: flex;
+      justify-content: space-between;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .bar-track {
+      height: 20px;
+      border-radius: 99px;
+      background: #e5e0d6;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      width: 100%;
+      background: #15803d;
+      border-radius: 99px;
+      transform-origin: left center;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-5-render" data-width="1920" data-height="1080">
+    <div class="grid-bg"></div>
+    <div class="stage">
+      <div id="s5-header" class="clip" data-start="0" data-duration="5" data-track-index="0">
+        <div class="header-inner">
+          <div class="tag-row">
+            <span class="step-num">05</span>
+            <span class="step-label">Ekspor Video Lokal</span>
+          </div>
+          <h1 class="hero-title">Render MP4 &amp; Slide Siap Pakai</h1>
+        </div>
+      </div>
+
+      <div id="s5-cmd" class="clip" data-start="0.25" data-duration="4.75" data-track-index="1">
+        <div class="cmd-box">
+          <div><span style="color: #68d391">$</span> npx remotion render RemotionLocalTutorial out/video.mp4</div>
+          <div style="color: #9aa5b8; margin-top: 10px">
+            $ npx remotion still Slide01-Cover out/slide01.png
+          </div>
+        </div>
+      </div>
+
+      <div id="s5-pipe" class="clip" data-start="0.6" data-duration="4.4" data-track-index="2">
+        <div class="pipe-grid">
+          <div id="s5-p1" class="pipe-card" style="border-color: #2346e6">
+            <div class="pipe-k" style="color: #2346e6">React TSX</div>
+            <div class="pipe-v">Hitung per frame</div>
+          </div>
+          <div id="s5-p2" class="pipe-card" style="border-color: #6d28d9">
+            <div class="pipe-k" style="color: #6d28d9">Chrome</div>
+            <div class="pipe-v">Capture DOM &amp; SVG</div>
+          </div>
+          <div id="s5-p3" class="pipe-card" style="border-color: #d9482b">
+            <div class="pipe-k" style="color: #d9482b">FFmpeg 9.1</div>
+            <div class="pipe-v">Encode H.264</div>
+          </div>
+          <div id="s5-p4" class="pipe-card" style="border-color: #15803d">
+            <div class="pipe-k" style="color: #15803d">out/video.mp4</div>
+            <div class="pipe-v">1920×1080 · 30fps</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="s5-progress" class="clip" data-start="1.0" data-duration="4" data-track-index="3">
+        <div class="progress-card">
+          <div class="progress-row">
+            <span>Status Render Lokal</span>
+            <span style="color: #15803d">100% Selesai</span>
+          </div>
+          <div class="bar-track">
+            <div id="s5-fill" class="bar-fill"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo(
+      "#s5-header .header-inner",
+      { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power4.out" },
+      0,
+    );
+
+    tl.fromTo(
+      "#s5-cmd .cmd-box",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.35, ease: "power4.out" },
+      0.25,
+    );
+
+    tl.fromTo(
+      ["#s5-p1", "#s5-p2", "#s5-p3", "#s5-p4"],
+      { opacity: 0, y: 18, scale: 0.9 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.4, stagger: 0.14, ease: "back.out(1.4)" },
+      0.6,
+    );
+
+    tl.fromTo(
+      "#s5-progress .progress-card",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" },
+      1.0,
+    );
+
+    tl.fromTo(
+      "#s5-fill",
+      { scaleX: 0 },
+      { scaleX: 1, duration: 1.6, ease: "power4.out" },
+      1.2,
+    );
+
+    window.__timelines["scene-5-render"] = tl;
+  </script>
+</template>

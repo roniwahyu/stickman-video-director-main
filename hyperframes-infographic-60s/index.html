@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #080D12;
+        --ink: #FFFFFF;
+        --accent: #B8FF28;
+        --font-display: 'Oswald', sans-serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+      }
+      .scene-slot {
+        position: absolute;
+        inset: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="60"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="beat-1"
+        class="clip scene-slot"
+        data-composition-id="beat-1"
+        data-composition-src="compositions/beat-1-hook.html"
+        data-start="0"
+        data-duration="8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="beat-2"
+        class="clip scene-slot"
+        data-composition-id="beat-2"
+        data-composition-src="compositions/beat-2-pipeline.html"
+        data-start="8"
+        data-duration="10"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="beat-3"
+        class="clip scene-slot"
+        data-composition-id="beat-3"
+        data-composition-src="compositions/beat-3-speed.html"
+        data-start="18"
+        data-duration="12"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="beat-4"
+        class="clip scene-slot"
+        data-composition-id="beat-4"
+        data-composition-src="compositions/beat-4-pass.html"
+        data-start="30"
+        data-duration="12"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="beat-5"
+        class="clip scene-slot"
+        data-composition-id="beat-5"
+        data-composition-src="compositions/beat-5-dual.html"
+        data-start="42"
+        data-duration="10"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="beat-6"
+        class="clip scene-slot"
+        data-composition-id="beat-6"
+        data-composition-src="compositions/beat-6-finale.html"
+        data-start="52"
+        data-duration="8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="hud-progress"
+        class="clip scene-slot"
+        data-composition-id="hud-progress"
+        data-composition-src="compositions/hud-progress.html"
+        data-start="0"
+        data-duration="60"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        data-layout-ignore
+      ></div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

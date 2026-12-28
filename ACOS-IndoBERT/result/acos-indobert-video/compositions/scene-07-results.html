@@ -1,0 +1,215 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #091018;
+      font-family: 'Montserrat', sans-serif;
+      color: #F8FAFC;
+    }
+    .s7-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(46, 229, 139, 0.08) 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, rgba(46, 229, 139, 0.08) 1.5px, transparent 1.5px);
+      background-size: 72px 72px;
+    }
+    .s7-head {
+      position: absolute;
+      left: 96px;
+      right: 96px;
+      top: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .s7-pill {
+      background: rgba(46, 229, 139, 0.16);
+      border: 2px solid #2EE58B;
+      border-radius: 999px;
+      padding: 10px 26px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #2EE58B;
+    }
+    .s7-left {
+      position: absolute;
+      left: 96px;
+      top: 145px;
+      width: 820px;
+      height: 855px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s7-bar-card {
+      background: #111B27;
+      border: 2px solid #263A4E;
+      border-radius: 16px;
+      padding: 16px 22px;
+    }
+    .s7-track {
+      margin-top: 8px;
+      height: 16px;
+      background: #091018;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .s7-fill {
+      width: 100%;
+      height: 100%;
+      transform-origin: left center;
+      border-radius: 999px;
+    }
+    .s7-vid-stage {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3.5px solid #2EE58B;
+      background: #091018;
+      z-index: 5;
+    }
+    .s7-vid-cap {
+      position: absolute;
+      right: 96px;
+      top: 660px;
+      width: 870px;
+      background: #111B27;
+      border: 2.5px solid #2EE58B;
+      border-radius: 20px;
+      padding: 24px 28px;
+      z-index: 5;
+    }
+    .s7-right-comic {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3px solid #2EE58B;
+      background: #0D1622;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="scene-07"
+    data-start="0"
+    data-duration="60"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="s7-bg" class="clip" data-start="0" data-duration="60" data-track-index="0" style="position:absolute;inset:0;">
+      <div class="s7-grid" data-layout-ignore></div>
+
+      <div id="s7-head" class="s7-head">
+        <div class="s7-pill">III · HASIL EMPIRIS MICRO-F1</div>
+        <div class="s7-pill" style="border-color:#FBBF24;color:#FBBF24;background:rgba(251,191,36,0.14);">LOSS: 0,6412 &rarr; 0,0999</div>
+      </div>
+
+      <div class="s7-left">
+        <div id="s7-stage1">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#2EE58B;">
+            TAHAP 1 MICRO-F1 (VS REST16 81,27%)
+          </div>
+          <div style="font-family:'Oswald',sans-serif;font-size:112px;font-weight:700;color:#2EE58B;line-height:0.95;">
+            97,94%
+          </div>
+        </div>
+
+        <div id="s7-r1" class="s7-bar-card">
+          <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:700;">
+            <span>Kontrol Baseline (Restaurant-ACOS)</span>
+            <span style="font-family:'JetBrains Mono',monospace;color:#94A3B8;">48,24%</span>
+          </div>
+          <div class="s7-track"><div id="s7-f1" class="s7-fill" style="background:#64748B;"></div></div>
+        </div>
+
+        <div id="s7-r2" class="s7-bar-card" style="border-color:#38BDF8;">
+          <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:700;">
+            <span>Tahap 2 Exact-Match (Koreksi G5)</span>
+            <span style="font-family:'JetBrains Mono',monospace;color:#38BDF8;">70,69%</span>
+          </div>
+          <div class="s7-track"><div id="s7-f2" class="s7-fill" style="background:#38BDF8;"></div></div>
+        </div>
+
+        <div id="s7-r3" class="s7-bar-card" style="border-color:#2EE58B;">
+          <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:700;">
+            <span>Clause-Set Deduplikasi</span>
+            <span style="font-family:'JetBrains Mono',monospace;color:#2EE58B;">80,52%</span>
+          </div>
+          <div class="s7-track"><div id="s7-f3" class="s7-fill" style="background:#2EE58B;"></div></div>
+        </div>
+
+        <div id="s7-r4" class="s7-bar-card" style="border-color:#FBBF24;">
+          <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:700;">
+            <span>Generalisasi Unseen Clauses</span>
+            <span style="font-family:'JetBrains Mono',monospace;color:#FBBF24;">79,72%</span>
+          </div>
+          <div class="s7-track"><div id="s7-f4" class="s7-fill" style="background:#FBBF24;"></div></div>
+        </div>
+      </div>
+
+      <div id="s7-comic-8" class="s7-right-comic" data-layout-ignore>
+        <img id="s7-comic-8-img" src="assets/images/Membedah_Keluhan_Tersembunyi_Bank_Digital_8.jpg" alt="Komik Halaman 8" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+
+      <div id="s7-vid-cap" class="s7-vid-cap">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#2EE58B;">
+          PROGRESI TRAINING LOSS &amp; F1
+        </div>
+        <div style="font-size:30px;font-weight:700;color:#FFFFFF;margin-top:6px;">
+          Training loss menukik tajam ke 0,0999 dengan stabilitas unseen clauses 79,72%.
+        </div>
+      </div>
+    </div>
+
+    <div id="s7-vid-stage" class="s7-vid-stage" data-layout-ignore>
+      <video
+        id="s7-ai-vid"
+        class="clip"
+        src="assets/video/Dungeon_Ulasan_Perbankan.mp4"
+        muted
+        playsinline
+        data-start="6"
+        data-duration="22"
+        data-media-start="282"
+        data-hf-media-start-basis="local"
+        data-track-index="1"
+        style="width:100%;height:100%;object-fit:cover;display:block;"
+      ></video>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      gsap.set(["#s7-vid-stage"], { opacity: 0 });
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#s7-stage1", { opacity: 1, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.4)" }, 0);
+      tl.fromTo("#s7-vid-cap", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 1.5);
+      tl.fromTo("#s7-f1", { scaleX: 0.08 }, { scaleX: 0.482, duration: 1.4, ease: "power3.out" }, 28.0);
+      tl.fromTo("#s7-f2", { scaleX: 0.08 }, { scaleX: 0.707, duration: 1.4, ease: "power3.out" }, 31.0);
+      tl.fromTo("#s7-f3", { scaleX: 0.08 }, { scaleX: 0.805, duration: 1.4, ease: "power3.out" }, 40.0);
+      tl.fromTo("#s7-f4", { scaleX: 0.08 }, { scaleX: 0.797, duration: 1.4, ease: "power3.out" }, 48.0);
+
+      tl.to("#s7-comic-8", { opacity: 0, duration: 0.5 }, 5.5);
+      tl.fromTo("#s7-vid-stage", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 6.0);
+      tl.to("#s7-vid-stage", { opacity: 0, duration: 0.5 }, 27.5);
+      tl.to("#s7-comic-8", { opacity: 1, duration: 0.6 }, 28.0);
+      tl.fromTo("#s7-comic-8-img", { scale: 1.0 }, { scale: 1.05, duration: 30, ease: "none" }, 28.5);
+
+      window.__timelines["scene-07"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

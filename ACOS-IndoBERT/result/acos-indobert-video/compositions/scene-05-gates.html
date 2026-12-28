@@ -1,0 +1,211 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #091018;
+      font-family: 'Montserrat', sans-serif;
+      color: #F8FAFC;
+    }
+    .s5-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(46, 229, 139, 0.08) 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, rgba(46, 229, 139, 0.08) 1.5px, transparent 1.5px);
+      background-size: 72px 72px;
+    }
+    .s5-head {
+      position: absolute;
+      left: 96px;
+      right: 96px;
+      top: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .s5-pill {
+      background: rgba(46, 229, 139, 0.16);
+      border: 2px solid #2EE58B;
+      border-radius: 999px;
+      padding: 10px 26px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #2EE58B;
+    }
+    .s5-left {
+      position: absolute;
+      left: 96px;
+      top: 145px;
+      width: 820px;
+      height: 855px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s5-gates {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .s5-gate {
+      background: #111B27;
+      border: 2.5px solid #2EE58B;
+      border-radius: 18px;
+      padding: 18px 20px;
+    }
+    .s5-g-id {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #2EE58B;
+    }
+    .s5-g-lbl {
+      font-size: 28px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-top: 6px;
+      line-height: 1.28;
+    }
+    .s5-right-summary {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 855px;
+      background: #111B27;
+      border: 3px solid #38BDF8;
+      border-radius: 24px;
+      padding: 34px 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s5-vid-stage {
+      position: absolute;
+      right: 96px;
+      top: 145px;
+      width: 870px;
+      height: 490px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3.5px solid #2EE58B;
+      background: #091018;
+      z-index: 5;
+    }
+    .s5-vid-cap {
+      position: absolute;
+      right: 96px;
+      top: 660px;
+      width: 870px;
+      background: #111B27;
+      border: 2.5px solid #2EE58B;
+      border-radius: 20px;
+      padding: 24px 28px;
+      z-index: 5;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="scene-05"
+    data-start="0"
+    data-duration="77"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="s5-bg" class="clip" data-start="0" data-duration="77" data-track-index="0" style="position:absolute;inset:0;">
+      <div class="s5-grid" data-layout-ignore></div>
+
+      <div id="s5-head" class="s5-head">
+        <div class="s5-pill">SOLUSI ACOS-ID · 6 GERBANG VERIFIKASI</div>
+        <div class="s5-pill" style="border-color:#38BDF8;color:#7DD3FC;background:rgba(56,189,248,0.14);">G0 &rarr; G5 PASS</div>
+      </div>
+
+      <div class="s5-left">
+        <div id="s5-title" style="font-family:'Oswald',sans-serif;font-size:62px;font-weight:700;line-height:1.02;">
+          ENAM GERBANG <span style="color:#2EE58B;">PENYELAMAT MODEL</span>
+        </div>
+
+        <div class="s5-gates">
+          <div id="s5-g0" class="s5-gate"><div class="s5-g-id">G0 · ISOLASI</div><div class="s5-g-lbl">Dual-root DATA vs WORK, cegah timpa</div></div>
+          <div id="s5-g1" class="s5-gate"><div class="s5-g-id">G1 · 199 TENSOR</div><div class="s5-g-lbl">Prefix dipulihkan, selisih bobot |&Delta;| = 0</div></div>
+          <div id="s5-g2" class="s5-gate"><div class="s5-g-id">G2 · TOKENIZER</div><div class="s5-g-lbl">WordPiece 30.522 kata, 0 [UNK]</div></div>
+          <div id="s5-g3" class="s5-gate"><div class="s5-g-id">G3 · 39 KELAS</div><div class="s5-g-lbl">13 kategori bank &times; 3 sentimen</div></div>
+          <div id="s5-g4" class="s5-gate"><div class="s5-g-id">G4 · CAKUPAN</div><div class="s5-g-lbl">Pemetaan batas klausa 100,0%</div></div>
+          <div id="s5-g5" class="s5-gate"><div class="s5-g-id">G5 · EVALUATOR</div><div class="s5-g-lbl">Parser spasi pulihkan +1,69 F1</div></div>
+        </div>
+      </div>
+
+      <div id="s5-summary" class="s5-right-summary">
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#2EE58B;">
+            PEMULIHAN TOTAL MEMORI BAHASA
+          </div>
+          <div style="font-family:'Oswald',sans-serif;font-size:96px;font-weight:700;color:#FFFFFF;line-height:1;margin-top:12px;">
+            199 / 199 TENSOR
+          </div>
+          <div style="font-size:34px;font-weight:700;color:#7DD3FC;margin-top:14px;">
+            |&Delta;| = 0,00000000 &middot; Nol Bobot Acak
+          </div>
+        </div>
+        <div style="background:#091018;border:2px solid #263A4E;border-radius:18px;padding:24px 28px;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#FBBF24;">HASIL VERIFIKASI</div>
+          <div style="font-size:32px;font-weight:700;color:#FFFFFF;margin-top:8px;line-height:1.35;">
+            Semua skor akhir kini lahir murni dari kecerdasan bahasa IndoBERT.
+          </div>
+        </div>
+      </div>
+
+      <div id="s5-vid-cap" class="s5-vid-cap">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#2EE58B;">
+          ARSITEKTUR MLOPS DUAL-ROOT
+        </div>
+        <div style="font-size:30px;font-weight:700;color:#FFFFFF;margin-top:6px;">
+          Menjaga integritas data, tokenizer, dan evaluasi otomatis.
+        </div>
+      </div>
+    </div>
+
+    <div id="s5-vid-stage" class="s5-vid-stage" data-layout-ignore>
+      <video
+        id="s5-ai-vid"
+        class="clip"
+        src="assets/video/Dungeon_Ulasan_Perbankan.mp4"
+        muted
+        playsinline
+        data-start="38"
+        data-duration="34"
+        data-media-start="212"
+        data-hf-media-start-basis="local"
+        data-track-index="1"
+        style="width:100%;height:100%;object-fit:cover;display:block;"
+      ></video>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      gsap.set(["#s5-vid-stage", "#s5-vid-cap"], { opacity: 0 });
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#s5-summary", { opacity: 1, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0);
+      tl.fromTo("#s5-g1", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.4)" }, 14.0);
+      tl.fromTo("#s5-g2", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.4)" }, 26.0);
+      tl.fromTo("#s5-g0", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.4)" }, 40.0);
+      tl.fromTo("#s5-g3", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.4)" }, 47.0);
+      tl.fromTo("#s5-g4", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.4)" }, 52.0);
+      tl.fromTo("#s5-g5", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.4)" }, 57.0);
+
+      tl.to("#s5-summary", { opacity: 0, duration: 0.5 }, 37.5);
+      tl.fromTo("#s5-vid-stage", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 38.0);
+      tl.fromTo("#s5-vid-cap", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 38.3);
+      tl.to(["#s5-vid-stage", "#s5-vid-cap"], { opacity: 0, duration: 0.5 }, 72.0);
+
+      window.__timelines["scene-05"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>
